@@ -37,7 +37,7 @@ class EmailsTest extends TestCase
         $mail->assertSeeInHtml('2 adultes, 1 enfant');
         $mail->assertSeeInHtml('10 mai 2027');
         // the deposit is explained, but its amount and link only come with the team's confirmation
-        $mail->assertSeeInHtml('acompte par PayPal');
+        $mail->assertSeeInHtml('PayPal, Wise ou virement bancaire');
         $mail->assertDontSeeInHtml('paypal.me', false);
     }
 
