@@ -162,6 +162,12 @@ export interface AdminReview {
   created_at: string | null;
 }
 
+export interface PaymentOptions {
+  paypal_url: string;
+  wise_url: string;
+  bank: { bank: string; holder: string; currency: string; iban: string; swift: string };
+}
+
 export interface EngagementData {
   days: number;
   totals: { visits: number; whatsapp: number; phone: number; email: number; requests: number };

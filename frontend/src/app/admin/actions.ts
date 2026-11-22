@@ -116,9 +116,9 @@ export async function changeBookingStatus(reference: string, _prev: ActionState,
     emailed = res.customer_emailed ?? null;
   }, "Status updated");
   if (result.status !== "ok") return result;
-  // confirming sends the customer the PayPal deposit link
-  if (emailed === true) return { status: "ok", message: "Confirmed: the customer received the PayPal deposit email" };
-  if (emailed === false) return { status: "error", message: "Confirmed, but the deposit email could not be sent: send the PayPal link yourself" };
+  // confirming sends the customer the ways to pay the deposit
+  if (emailed === true) return { status: "ok", message: "Confirmed: the customer received the deposit email (PayPal, Wise, bank transfer)" };
+  if (emailed === false) return { status: "error", message: "Confirmed, but the deposit email could not be sent: send the payment details yourself" };
   return result;
 }
 
@@ -338,6 +338,26 @@ export async function deleteBooking(reference: string): Promise<ActionState> {
 }
 
 // --- site settings -------------------------------------------------------------------
+
+/** Wise link and bank account of the deposit email (admin only; the API checks the IBAN and the BIC). */
+export async function savePayments(_prev: ActionState, form: FormData): Promise<ActionState> {
+  const result = await attempt(
+    () =>
+      adminApi("/payments", {
+        method: "PUT",
+        body: JSON.stringify({
+          wise_url: text(form, "wise_url"),
+          bank: { bank: text(form, "bank_bank"), holder: text(form, "bank_holder"), currency: text(form, "bank_currency"), iban: text(form, "bank_iban"), swift: text(form, "bank_swift") },
+        }),
+      }),
+    "Payment options saved",
+  );
+  // the API names the bank fields "bank.iban"...; the form names them "bank_iban"
+  if (result.status === "error" && result.errors) {
+    result.errors = Object.fromEntries(Object.entries(result.errors).map(([k, v]) => [k.replace(/^bank\./, "bank_"), v]));
+  }
+  return result;
+}
 
 export async function saveSettings(changes: { copy_protection?: boolean }): Promise<ActionState> {
   const result = await attempt(() => adminApi("/settings", { method: "PUT", body: JSON.stringify(changes) }), "Saved: the website updates within a minute");

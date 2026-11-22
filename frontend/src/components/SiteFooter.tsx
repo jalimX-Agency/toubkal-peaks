@@ -104,6 +104,9 @@ export async function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionar
               <a href={depositLink()} target="_blank" rel="noopener noreferrer" className={linkClass}>
                 {dict.footer.depositLink}
               </a>
+              <a href={site.wise} target="_blank" rel="noopener noreferrer" className={`${linkClass} mt-1 block`}>
+                {dict.footer.wiseLink}
+              </a>
             </li>
             <li>
               <a href={whatsappLink(dict.whatsapp.message)} target="_blank" rel="noopener noreferrer" className={linkClass}>

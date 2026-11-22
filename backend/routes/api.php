@@ -86,6 +86,8 @@ Route::prefix('v1')->group(function () {
 
             Route::get('/settings', [Admin\SettingController::class, 'index']);
             Route::put('/settings', [Admin\SettingController::class, 'update']);
+            Route::get('/payments', [Admin\PaymentController::class, 'index']);
+            Route::put('/payments', [Admin\PaymentController::class, 'update']);
 
             Route::get('/team-members', [Admin\TeamMemberController::class, 'index']);
             Route::post('/team-members', [Admin\TeamMemberController::class, 'store']);

@@ -203,7 +203,7 @@ const de: Dictionary = {
       },
       {
         q: "Wie buche ich, und wann bezahle ich?",
-        a: "Senden Sie uns Ihre Termine und Wünsche über das Buchungsformular oder WhatsApp. Wir antworten innerhalb von 24 Stunden mit einem Reiseplan und einem klaren Preis. Jetzt wird nichts berechnet: Sobald wir die Verfügbarkeit bestätigt haben, sichern Sie Ihre Termine mit einer Anzahlung per PayPal, die vom Gesamtpreis abgezogen wird.",
+        a: "Senden Sie uns Ihre Termine und Wünsche über das Buchungsformular oder WhatsApp. Wir antworten innerhalb von 24 Stunden mit einem Reiseplan und einem klaren Preis. Jetzt wird nichts berechnet: Sobald wir die Verfügbarkeit bestätigt haben, sichern Sie Ihre Termine mit einer Anzahlung (PayPal, Wise oder Banküberweisung), die vom Gesamtpreis abgezogen wird.",
       },
       {
         q: "Holen Sie uns in Marrakesch ab?",
@@ -289,6 +289,7 @@ const de: Dictionary = {
   footer: {
     deposit: "Buchungsanzahlung",
     depositLink: "Mit PayPal zahlen",
+    wiseLink: "Mit Wise zahlen",
     reservations: "Buchungen",
     tagline: "Marokko anders entdecken.",
     trips: "Reisen",
@@ -506,7 +507,7 @@ const de: Dictionary = {
     },
     success: {
       depositTitle: "Termine sichern",
-      deposit: "Sobald wir die Verfügbarkeit bestätigt haben, senden wir Ihnen die Anzahlung für Ihre Reise und den PayPal-Link, um Ihre Termine zu sichern. Sie wird vom Gesamtpreis abgezogen.",
+      deposit: "Sobald wir die Verfügbarkeit bestätigt haben, senden wir Ihnen die Anzahlung für Ihre Reise und die Zahlungsmöglichkeiten (PayPal, Wise oder Banküberweisung), um Ihre Termine zu sichern. Sie wird vom Gesamtpreis abgezogen.",
       title: "Vielen Dank, {name}!",
       text: "Ihre Anfrage {reference} ist unterwegs.",
       next: "So geht es weiter",

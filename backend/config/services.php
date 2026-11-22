@@ -44,9 +44,11 @@ return [
         'key' => env('BLOG_API_KEY'),
     ],
 
-    // Deposits are paid by PayPal; the amount is set per booking by the team when it confirms.
+    // Deposits are paid by PayPal, Wise or bank transfer; the amount is set per booking by the team when it confirms.
+    // The Wise link and the bank account are edited in the admin (see App\Support\Payments); WISE_URL only sets the first value.
     'payments' => [
         'paypal_url' => env('PAYPAL_URL', 'https://paypal.me/OmarAitlmouden'),
+        'wise_url' => env('WISE_URL'),
     ],
 
     'slack' => [

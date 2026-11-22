@@ -203,7 +203,7 @@ const es: Dictionary = {
       },
       {
         q: "¿Cómo reservo y cuándo pago?",
-        a: "Envíanos tus fechas y lo que te gustaría hacer por el formulario de reserva o WhatsApp. Respondemos en 24 horas con un itinerario y un precio claro. No se cobra nada por ahora: cuando confirmamos la disponibilidad, reservas tus fechas con un depósito por PayPal, que se descuenta del precio total.",
+        a: "Envíanos tus fechas y lo que te gustaría hacer por el formulario de reserva o WhatsApp. Respondemos en 24 horas con un itinerario y un precio claro. No se cobra nada por ahora: cuando confirmamos la disponibilidad, reservas tus fechas con un depósito (PayPal, Wise o transferencia bancaria), que se descuenta del precio total.",
       },
       {
         q: "¿Nos recogéis en Marrakech?",
@@ -289,6 +289,7 @@ const es: Dictionary = {
   footer: {
     deposit: "Depósito de reserva",
     depositLink: "Pagar con PayPal",
+    wiseLink: "Pagar con Wise",
     reservations: "Reservas",
     tagline: "Explora Marruecos de otra manera.",
     trips: "Viajes",
@@ -506,7 +507,7 @@ const es: Dictionary = {
     },
     success: {
       depositTitle: "Reservar tus fechas",
-      deposit: "Cuando confirmemos la disponibilidad, te enviamos el importe del depósito de tu viaje y el enlace de PayPal para reservar tus fechas. Se descuenta del precio total.",
+      deposit: "Cuando confirmemos la disponibilidad, te enviamos el importe del depósito de tu viaje y las formas de pagarlo (PayPal, Wise o transferencia bancaria) para reservar tus fechas. Se descuenta del precio total.",
       title: "¡Gracias, {name}!",
       text: "Tu solicitud {reference} está en camino.",
       next: "Próximos pasos",

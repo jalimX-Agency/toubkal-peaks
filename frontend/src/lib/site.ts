@@ -7,6 +7,8 @@ export const site = {
   reservationsEmail: "reservations@toubkal-peaks.com",
   /** PayPal page for deposits; the amount differs per customer and is sent with the team's confirmation. */
   paypal: "https://paypal.me/OmarAitlmouden",
+  /** Wise payment page for deposits (its QR code is public/brand/wise-qr.jpg). */
+  wise: "https://wise.com/pay/me/omara1819",
   whatsapp: "+212670414623",
   whatsappDisplay: "+212 670 414 623",
   phones: ["+212 670 414 623"],

@@ -35,6 +35,7 @@ class BookingConfirmed extends Mailable
             'rows' => $this->bookingRows(),
             'deposit' => $this->deposit(),
             'depositUrl' => $this->depositUrl(),
+            'payments' => $this->paymentOptions(),
         ]);
     }
 }

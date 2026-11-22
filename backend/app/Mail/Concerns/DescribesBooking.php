@@ -3,6 +3,7 @@
 namespace App\Mail\Concerns;
 
 use App\Support\Money;
+use App\Support\Payments;
 
 /** What the customer emails share: the booking summary in the booking's language, and the deposit. */
 trait DescribesBooking
@@ -33,6 +34,14 @@ trait DescribesBooking
         $amount = (float) $this->booking->deposit_amount;
 
         return $amount > 0 ? Money::format($amount, $this->booking->currency ?: 'EUR', $this->booking->locale ?: 'en') : null;
+    }
+
+    /** Wise link, bank account and the QR code of the Wise page, for the deposit email. */
+    protected function paymentOptions(): array
+    {
+        $site = rtrim(trim(explode(',', (string) config('services.frontend.url'))[0]), '/');
+
+        return Payments::options() + ['wise_qr' => $site ? "{$site}/brand/wise-qr.jpg" : null];
     }
 
     /** PayPal.me link, with this customer's deposit filled in when there is one. */

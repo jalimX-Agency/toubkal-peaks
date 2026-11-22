@@ -201,7 +201,7 @@ const en = {
       },
       {
         q: "How do I book, and when do I pay?",
-        a: "Send us your dates and wishes by the booking form or WhatsApp. We reply within 24 hours with an itinerary and a clear price. Nothing is charged at this stage: once we confirm availability, you secure your dates with a deposit by PayPal, deducted from the total price.",
+        a: "Send us your dates and wishes by the booking form or WhatsApp. We reply within 24 hours with an itinerary and a clear price. Nothing is charged at this stage: once we confirm availability, you secure your dates with a deposit (PayPal, Wise or bank transfer), deducted from the total price.",
       },
       {
         q: "Do you pick us up in Marrakech?",
@@ -287,6 +287,7 @@ const en = {
   footer: {
     deposit: "Booking deposit",
     depositLink: "Pay by PayPal",
+    wiseLink: "Pay with Wise",
     reservations: "Reservations",
     tagline: "Explore Morocco differently.",
     trips: "Trips",
@@ -504,7 +505,7 @@ const en = {
     },
     success: {
       depositTitle: "Securing your dates",
-      deposit: "Once we have confirmed availability, we send you the deposit for your trip and the PayPal link to secure your dates. It is deducted from the total price.",
+      deposit: "Once we have confirmed availability, we send you the deposit for your trip and the ways to pay it (PayPal, Wise or bank transfer) to secure your dates. It is deducted from the total price.",
       title: "Thank you, {name}!",
       text: "Your request {reference} is on its way.",
       next: "What happens next",

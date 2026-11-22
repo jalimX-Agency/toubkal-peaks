@@ -203,7 +203,7 @@ const fr: Dictionary = {
       },
       {
         q: "Comment réserver, et quand payer ?",
-        a: "Envoyez-nous vos dates et vos envies par le formulaire de réservation ou WhatsApp. Nous répondons sous 24 heures avec un itinéraire et un prix clair. Rien n'est débité à ce stade : une fois la disponibilité confirmée, vous bloquez vos dates avec un acompte par PayPal, déduit du prix total.",
+        a: "Envoyez-nous vos dates et vos envies par le formulaire de réservation ou WhatsApp. Nous répondons sous 24 heures avec un itinéraire et un prix clair. Rien n'est débité à ce stade : une fois la disponibilité confirmée, vous bloquez vos dates avec un acompte (PayPal, Wise ou virement bancaire), déduit du prix total.",
       },
       {
         q: "Venez-vous nous chercher à Marrakech ?",
@@ -289,6 +289,7 @@ const fr: Dictionary = {
   footer: {
     deposit: "Acompte de réservation",
     depositLink: "Payer par PayPal",
+    wiseLink: "Payer avec Wise",
     reservations: "Réservations",
     tagline: "Explorez le Maroc autrement.",
     trips: "Voyages",
@@ -506,7 +507,7 @@ const fr: Dictionary = {
     },
     success: {
       depositTitle: "Bloquer vos dates",
-      deposit: "Une fois la disponibilité confirmée, nous vous envoyons le montant de l'acompte pour votre voyage et le lien PayPal pour bloquer vos dates. Il est déduit du prix total.",
+      deposit: "Une fois la disponibilité confirmée, nous vous envoyons le montant de l'acompte pour votre voyage et les moyens de le régler (PayPal, Wise ou virement bancaire) pour bloquer vos dates. Il est déduit du prix total.",
       title: "Merci, {name} !",
       text: "Votre demande {reference} est bien envoyée.",
       next: "La suite",

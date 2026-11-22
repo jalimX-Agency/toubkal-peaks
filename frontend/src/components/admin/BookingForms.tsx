@@ -17,7 +17,7 @@ const LABEL: Record<BookingStatus, string> = {
 };
 const HINT: Record<BookingStatus, string> = {
   pending: "",
-  confirmed: "Trip available: the customer receives the PayPal link for their deposit.",
+  confirmed: "Trip available: the customer receives the ways to pay their deposit (PayPal, Wise, bank transfer).",
   paid: "Deposit or full payment received.",
   completed: "The trip has taken place.",
   cancelled: "The customer or the team cancelled.",
@@ -101,7 +101,7 @@ export function BookingStatusActions({ reference, current, next, deposit, curren
       </p>
       {choice === "confirmed" && (
         <Field label={`Deposit for this customer (${currency})`} name="deposit_amount" type="number" min={0} step="1" required autoFocus
-          defaultValue={deposit ?? ""} state={state} hint="Sent with the PayPal link in the confirmation email. 0 = no deposit (the email then just confirms)." />
+          defaultValue={deposit ?? ""} state={state} hint="Sent with the payment options (PayPal, Wise, bank transfer) in the confirmation email. 0 = no deposit (the email then just confirms)." />
       )}
       <label className="block text-sm">
         <span className="font-medium text-navy">Note (optional)</span>
