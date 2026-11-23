@@ -45,10 +45,18 @@ return [
     ],
 
     // Deposits are paid by PayPal, Wise or bank transfer; the amount is set per booking by the team when it confirms.
-    // The Wise link and the bank account are edited in the admin (see App\Support\Payments); WISE_URL only sets the first value.
+    // The Wise link and the bank account can be edited in the admin (Settings > Payment options, see App\Support\Payments):
+    // what is saved there replaces these values, which the owner gave for the deposit email (BANK_* in .env override them).
     'payments' => [
         'paypal_url' => env('PAYPAL_URL', 'https://paypal.me/OmarAitlmouden'),
         'wise_url' => env('WISE_URL'),
+        'bank' => [
+            'bank' => env('BANK_NAME', 'Société Générale & Saham Maroc'),
+            'holder' => env('BANK_HOLDER', 'OMAR AIT LMOUDEN'),
+            'currency' => env('BANK_CURRENCY', 'Moroccan Dirham (MAD)'),
+            'iban' => env('BANK_IBAN', 'MA64022450000384002886031553'),
+            'swift' => env('BANK_SWIFT', 'SGMBMAMC'),
+        ],
     ],
 
     'slack' => [

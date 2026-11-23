@@ -5,9 +5,10 @@ namespace App\Support;
 use App\Models\Setting;
 
 /**
- * How a customer can pay the deposit: PayPal (from .env), Wise (a payment link) and a bank transfer. The Wise link and the
- * bank details are filled in by the team in the admin (Settings > Payment options) and live in the database, never in the
- * code: the public settings endpoint does not send them. A bank transfer is offered only once its details are complete.
+ * How a customer can pay the deposit: PayPal (from .env), Wise (a payment link) and a bank transfer. The values start from
+ * config/services.php (the owner's account) and the team can replace them in the admin (Settings > Payment options): what is
+ * saved there is kept in the database and wins, and clearing the bank fields there switches the bank transfer off. The public
+ * settings endpoint never sends them. A bank transfer is offered only when its details are complete.
  */
 class Payments
 {
@@ -18,7 +19,7 @@ class Payments
     {
         $stored = (array) (Setting::query()->whereKey('payments')->value('value') ?? []);
         $wise = array_key_exists('wise_url', $stored) ? $stored['wise_url'] : (config('services.payments.wise_url') ?: self::WISE_DEFAULT);
-        $bank = (array) ($stored['bank'] ?? []);
+        $bank = array_key_exists('bank', $stored) ? (array) $stored['bank'] : (array) config('services.payments.bank', []);
 
         $complete = collect(['bank', 'holder', 'iban'])->every(fn ($k) => filled($bank[$k] ?? null));
 
@@ -39,7 +40,7 @@ class Payments
     public static function forAdmin(): array
     {
         $stored = (array) (Setting::query()->whereKey('payments')->value('value') ?? []);
-        $bank = (array) ($stored['bank'] ?? []);
+        $bank = array_key_exists('bank', $stored) ? (array) $stored['bank'] : (array) config('services.payments.bank', []);
 
         return [
             'paypal_url' => rtrim((string) config('services.payments.paypal_url'), '/'),

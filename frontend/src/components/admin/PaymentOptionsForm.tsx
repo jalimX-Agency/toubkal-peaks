@@ -27,6 +27,7 @@ export function PaymentOptionsForm({ payments }: { payments: PaymentOptions }) {
 
         <fieldset className="rounded-md border border-line p-4">
           <legend className="px-1 text-sm font-semibold text-navy">Bank transfer</legend>
+          <p className="mb-3 text-xs text-muted">These are the account details sent to customers now. Saving other values replaces them; empty the fields and save to stop offering the bank transfer.</p>
           <div className="grid gap-4 sm:grid-cols-2">
             <Field label="Bank" name="bank_bank" defaultValue={payments.bank.bank} state={state} />
             <Field label="Account holder" name="bank_holder" defaultValue={payments.bank.holder} state={state} />
