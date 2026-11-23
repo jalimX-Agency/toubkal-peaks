@@ -1,4 +1,4 @@
-import type { Locale } from "@/i18n/config";
+import { fillLocales, type PartialLocales } from "@/i18n/config";
 
 /** Category of the trips the conditions apply to (the Mount Toubkal treks). */
 export const TOUBKAL_CATEGORY = "treks.toubkal";
@@ -19,7 +19,7 @@ export interface TrekkingConditions {
  * The API stores which version the customer accepted (Tour::CONDITIONS_VERSION in the backend): change
  * that constant whenever the text below changes.
  */
-export const trekkingConditions: Record<Locale, TrekkingConditions> = {
+const trekkingConditionsRaw: PartialLocales<TrekkingConditions> = {
   en: {
     title: "Important information: Mount Toubkal trekking conditions",
     intro: "Please read the following information carefully before confirming your Mount Toubkal trekking reservation.",
@@ -116,6 +116,38 @@ export const trekkingConditions: Record<Locale, TrekkingConditions> = {
     acceptRequired: "Acepta las condiciones del trekking para enviar tu solicitud.",
     read: "Leer las condiciones del trekking al Toubkal",
   },
+  it: {
+    title: "Informazioni importanti: condizioni del trekking al Toubkal",
+    intro: "Leggi attentamente le seguenti informazioni prima di confermare la prenotazione del trekking al Toubkal.",
+    sections: [
+      {
+        heading: "Condizioni meteorologiche e sicurezza",
+        body: [
+          "Non è possibile garantire il raggiungimento della vetta del Toubkal (4.167 m).",
+          "Le condizioni meteorologiche nell'Alto Atlante possono cambiare in modo imprevisto. In caso di maltempo, forti nevicate, vento forte o altre condizioni pericolose, le autorità locali possono decidere di chiudere i sentieri, tra cui:",
+        ],
+        list: ["Il sentiero tra Imlil e il rifugio del Toubkal.", "Il sentiero tra il rifugio del Toubkal e la vetta del Toubkal."],
+      },
+      {
+        heading: "La sicurezza prima di tutto",
+        body: ["La sicurezza dei nostri ospiti, delle guide e del personale è sempre la nostra priorità assoluta. Rispettiamo rigorosamente tutte le decisioni e le istruzioni delle autorità locali."],
+      },
+      {
+        heading: "Itinerario alternativo e politica di rimborso",
+        body: [
+          "Se il tempo peggiora o le autorità chiudono uno di questi percorsi, ci riserviamo il diritto di modificare l'itinerario originale e di organizzare un altro trekking o un'altra attività, in base al meteo e alla sicurezza.",
+          "Raggiungere il rifugio o la vetta può diventare impossibile per motivi indipendenti dalla nostra volontà. Queste circostanze non danno automaticamente diritto a un rimborso. Non verrà concesso alcun rimborso unicamente a causa di condizioni meteorologiche avverse, chiusure ufficiali dei sentieri o dell'impossibilità di raggiungere la vetta.",
+        ],
+      },
+      {
+        heading: "Conferma dell'accordo",
+        body: ["Confermando la prenotazione, dichiari di aver letto, compreso e accettato queste condizioni del trekking."],
+      },
+    ],
+    accept: "Ho letto e accetto le condizioni del trekking al Toubkal.",
+    acceptRequired: "Accetta le condizioni del trekking per inviare la richiesta.",
+    read: "Leggi le condizioni del trekking al Toubkal",
+  },
   de: {
     title: "Wichtige Informationen: Bedingungen für die Toubkal-Trekkingtour",
     intro: "Bitte lesen Sie die folgenden Informationen sorgfältig, bevor Sie Ihre Toubkal-Trekkingtour verbindlich buchen.",
@@ -149,3 +181,5 @@ export const trekkingConditions: Record<Locale, TrekkingConditions> = {
     read: "Trekkingbedingungen für den Toubkal lesen",
   },
 };
+
+export const trekkingConditions = fillLocales(trekkingConditionsRaw);

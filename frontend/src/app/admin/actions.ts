@@ -198,7 +198,7 @@ export async function saveReview(id: number | null, _prev: ActionState, form: Fo
 
 // --- team page (people on the website's About page) -----------------------------
 
-const LOCALES: AdminLocale[] = ["en", "fr", "es", "de"];
+const LOCALES: AdminLocale[] = ["en", "fr", "es", "de", "it"];
 
 /** Biography fields hold paragraphs separated by an empty line. */
 const paragraphs = (value: string) => value.split(/\n\s*\n/).map((p) => p.replace(/\s+/g, " ").trim()).filter(Boolean);

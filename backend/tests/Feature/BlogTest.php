@@ -73,7 +73,7 @@ class BlogTest extends TestCase
         Sanctum::actingAs(User::factory()->create(['role' => 'staff']));
 
         $id = $this->postJson('/api/v1/admin/blog-posts', [
-            'slug' => 'imlil-guide', 'title' => ['en' => 'Imlil guide', 'it' => 'ignored'],
+            'slug' => 'imlil-guide', 'title' => ['en' => 'Imlil guide', 'nl' => 'ignored'],
             'content' => ['en' => '<p>Text</p><iframe src="x"></iframe>'], 'category' => 'atlas',
         ])->assertCreated()->assertJsonPath('data.published_at', null)->json('data.id');
         $this->assertSame(['en' => '<p>Text</p>'], BlogPost::find($id)->content);

@@ -9,6 +9,7 @@ const TEXT = {
   en: { title: "This page could not load", text: "Our booking system did not answer in time. Please try again in a moment.", retry: "Try again", retrying: "Trying again…", whatsapp: "Ask us on WhatsApp" },
   fr: { title: "Cette page n'a pas pu s'afficher", text: "Notre système de réservation n'a pas répondu à temps. Réessayez dans un instant.", retry: "Réessayer", retrying: "Nouvel essai…", whatsapp: "Nous écrire sur WhatsApp" },
   es: { title: "No se ha podido cargar esta página", text: "Nuestro sistema de reservas no ha respondido a tiempo. Inténtalo de nuevo en un momento.", retry: "Reintentar", retrying: "Reintentando…", whatsapp: "Escríbenos por WhatsApp" },
+  it: { title: "Impossibile caricare questa pagina", text: "Il nostro sistema di prenotazione non ha risposto in tempo. Riprova tra un momento.", retry: "Riprova", retrying: "Nuovo tentativo…", whatsapp: "Scrivici su WhatsApp" },
   de: { title: "Diese Seite konnte nicht geladen werden", text: "Unser Buchungssystem hat nicht rechtzeitig geantwortet. Bitte versuchen Sie es gleich noch einmal.", retry: "Erneut versuchen", retrying: "Neuer Versuch…", whatsapp: "Fragen Sie uns per WhatsApp" },
 } as const;
 

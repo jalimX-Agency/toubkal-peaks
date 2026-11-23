@@ -1,4 +1,4 @@
-export const locales = ["en", "fr", "es", "de"] as const;
+export const locales = ["en", "fr", "es", "de", "it"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
 
@@ -7,6 +7,7 @@ export const localeNames: Record<Locale, string> = {
   fr: "Français",
   es: "Español",
   de: "Deutsch",
+  it: "Italiano",
 };
 
 export const hasLocale = (value: string): value is Locale =>
@@ -23,4 +24,11 @@ export function localePath(locale: Locale, path = "/"): string {
 export function stripLocale(pathname: string): string {
   const [, first, ...rest] = pathname.split("/");
   return hasLocale(first ?? "") ? `/${rest.join("/")}` : pathname || "/";
+}
+
+/** A text record that may lack some languages: English is required and fills the gaps (a language not translated yet shows English). */
+export type PartialLocales<T> = Partial<Record<Locale, T>> & { en: T };
+
+export function fillLocales<T>(record: PartialLocales<T>): Record<Locale, T> {
+  return Object.fromEntries(locales.map((l) => [l, record[l] ?? record.en])) as Record<Locale, T>;
 }

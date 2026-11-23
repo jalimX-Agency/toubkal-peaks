@@ -1,7 +1,9 @@
+import { fillLocales } from "@/i18n/config";
+import type { RawPlace } from "@/content/destinations";
 import type { Place } from "@/content/destinations";
 
 /** Ways to travel (/activities/[slug]), each with the trips built around it. Same shape as a destination. */
-export const activities: Place[] = [
+const activitiesRaw: RawPlace[] = [
   {
     slug: "trekking",
     image: "o83-trekkers-on-a-rocky-path-in-the-toubkal-massif.jpg",
@@ -280,3 +282,5 @@ export const activities: Place[] = [
 ];
 
 export const activityBySlug = (slug: string) => activities.find((a) => a.slug === slug);
+
+export const activities: Place[] = activitiesRaw.map((p) => ({ ...p, text: fillLocales(p.text) }));

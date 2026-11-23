@@ -6,6 +6,7 @@ const dictionaries: Record<Locale, () => Promise<Dictionary>> = {
   fr: () => import("./dictionaries/fr").then((m) => m.default),
   es: () => import("./dictionaries/es").then((m) => m.default),
   de: () => import("./dictionaries/de").then((m) => m.default),
+  it: () => import("./dictionaries/it").then((m) => m.default),
 };
 
 export const getDictionary = (locale: Locale) => dictionaries[locale]();

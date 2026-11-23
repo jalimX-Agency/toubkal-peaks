@@ -1,4 +1,4 @@
-import type { Locale } from "@/i18n/config";
+import { fillLocales, type PartialLocales } from "@/i18n/config";
 
 export interface GuideSection {
   heading: string;
@@ -22,7 +22,7 @@ export interface GuidePage {
  * The Mount Toubkal climbing guide (/toubkal-guide): the company's signature climb, written as a
  * practical guide for people preparing the ascent. Altitudes and times are those of the classic route.
  */
-export const toubkalGuide: Record<Locale, GuidePage> = {
+const toubkalGuideRaw: PartialLocales<GuidePage> = {
   en: {
     title: "Mount Toubkal climbing guide: route, seasons and practical advice",
     description: "How to climb Mount Toubkal (4,167 m): the classic route from Imlil, two or three days, the best season, difficulty and altitude, guides and refuges, and what to pack.",
@@ -356,3 +356,5 @@ export const toubkalGuide: Record<Locale, GuidePage> = {
     cta: { title: "Bereit für den Toubkal?", text: "Wählen Sie einen Aufstieg in zwei oder drei Tagen oder ein längeres Trekking rund um das Massiv. Wir organisieren Guide, Maultiere, Hütte und Ihren Transfer ab Marrakesch.", button: "Toubkal-Trekkings ansehen" },
   },
 };
+
+export const toubkalGuide = fillLocales(toubkalGuideRaw);

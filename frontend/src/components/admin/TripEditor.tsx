@@ -8,8 +8,8 @@ import { TripPhotos } from "@/components/admin/TripPhotos";
 import { TranslationDot } from "@/components/admin/ui";
 import type { ActionState, AdminLocale, ItineraryDayInput, TourContent, TourDetail } from "@/lib/admin/types";
 
-const LOCALES: AdminLocale[] = ["en", "fr", "es", "de"];
-const LANGUAGE: Record<AdminLocale, string> = { en: "English", fr: "Français", es: "Español", de: "Deutsch" };
+const LOCALES: AdminLocale[] = ["en", "fr", "es", "de", "it"];
+const LANGUAGE: Record<AdminLocale, string> = { en: "English", fr: "Français", es: "Español", de: "Deutsch", it: "Italiano" };
 type Tab = "settings" | "categories" | "prices" | "photos" | AdminLocale;
 
 /** Trip editing: settings, price tiers, photos and the content of each language, one tab at a time. */

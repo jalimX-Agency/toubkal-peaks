@@ -1,4 +1,4 @@
-import type { Locale } from "@/i18n/config";
+import { fillLocales, type Locale, type PartialLocales } from "@/i18n/config";
 
 export interface PlaceText {
   name: string;
@@ -11,6 +11,10 @@ export interface PlaceText {
   bestTime: string;
 }
 
+export interface RawPlace extends Omit<Place, "text"> {
+  text: PartialLocales<PlaceText>;
+}
+
 export interface Place {
   slug: string;
   /** photo under site/trips/ on the CDN */
@@ -21,7 +25,7 @@ export interface Place {
 }
 
 /** The places our trips go to (/destinations/[slug]), each with the trips that pass through it. */
-export const destinations: Place[] = [
+const destinationsRaw: RawPlace[] = [
   {
     slug: "marrakech",
     image: "mk3-jemaa-el-fna-and-the-koutoubia-minaret-at-dusk.jpg",
@@ -465,3 +469,5 @@ export const destinations: Place[] = [
 ];
 
 export const destinationBySlug = (slug: string) => destinations.find((d) => d.slug === slug);
+
+export const destinations: Place[] = destinationsRaw.map((p) => ({ ...p, text: fillLocales(p.text) }));

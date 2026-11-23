@@ -1,4 +1,4 @@
-import type { Locale } from "@/i18n/config";
+import { fillLocales, type PartialLocales } from "@/i18n/config";
 
 export interface LegalSection {
   heading: string;
@@ -17,7 +17,7 @@ export interface LegalPage {
  * booking/contact form, and analytics and advertising measurement (Google) only after the visitor accepts the banner. "{registration}" is replaced by the company numbers.
  * To review with the client before launch: full postal address, legal form and ICE number, retention period.
  */
-export const legal: Record<Locale, { notice: LegalPage; privacy: LegalPage }> = {
+const legalRaw: PartialLocales<{ notice: LegalPage; privacy: LegalPage }> = {
   en: {
     notice: {
       title: "Legal notice",
@@ -99,6 +99,33 @@ export const legal: Record<Locale, { notice: LegalPage; privacy: LegalPage }> = 
       ],
     },
   },
+  it: {
+    notice: {
+      title: "Note legali",
+      description: "Editore, registrazione e hosting del sito web di Toubkal Peaks Travel.",
+      updated: "Ultimo aggiornamento: ottobre 2026",
+      sections: [
+        { heading: "Editore", body: ["Toubkal Peaks Travel, tour operator con sede a Marrakech, Marocco.", "Email: info@toubkal-peaks.com · Telefono e WhatsApp: +212 670 414 623.", "Ufficio: {address}, Marocco.", "Dati societari: {registration}."] },
+        { heading: "Hosting", body: ["Sito web: Vercel Inc. (vercel.com).", "Sistema di prenotazione e database: 20i Ltd (20i.com).", "Immagini e contenuti multimediali: Cloudflare, Inc. (cloudflare.com)."] },
+        { heading: "Proprietà intellettuale", body: ["I testi, il logo e le fotografie proprie appartengono a Toubkal Peaks Travel e non possono essere riutilizzati senza autorizzazione scritta.", "Alcune fotografie di paesaggi provengono da Pexels e sono usate secondo la licenza Pexels."] },
+        { heading: "Prezzi e prenotazioni", body: ["I prezzi indicati sono a persona per viaggi privati e possono cambiare. Una richiesta inviata tramite il sito non è una prenotazione confermata: la disponibilità e il prezzo finale vengono confermati via email."] },
+      ],
+    },
+    privacy: {
+      title: "Informativa sulla privacy",
+      description: "Quali dati personali raccoglie il sito di Toubkal Peaks Travel, perché e quali sono i tuoi diritti.",
+      updated: "Ultimo aggiornamento: ottobre 2026",
+      sections: [
+        { heading: "Titolare del trattamento", body: ["Toubkal Peaks Travel, Marrakech, Marocco (info@toubkal-peaks.com) è responsabile dei dati personali raccolti su questo sito.", "Dati societari: {registration}."] },
+        { heading: "Cosa raccogliamo", body: ["Solo ciò che ci invii tramite il modulo di prenotazione o di contatto: nome e cognome, email, telefono, paese, date preferite, numero di viaggiatori e il tuo messaggio.", "Se ci scrivi su WhatsApp o via email, riceviamo i dati che scegli di condividere in quei canali."] },
+        { heading: "Perché li usiamo", body: ["Per rispondere alla tua richiesta, preparare il tuo itinerario e il prezzo e organizzare il viaggio se prenoti. Non vendiamo i tuoi dati e non li usiamo per scopi pubblicitari.", "La base giuridica è il tuo consenso quando invii il modulo e, se prenoti, l'esecuzione del contratto di viaggio."] },
+        { heading: "Chi li riceve", body: ["Il nostro team e i fornitori che fanno funzionare il sito: Vercel (sito web), 20i (prenotazioni e database), Resend (invio delle email) e Cloudflare (contenuti multimediali). Trattano i dati solo per fornire il loro servizio.", "Alcuni di questi fornitori si trovano fuori dal Marocco e dall'Unione europea; applicano garanzie adeguate per i trasferimenti internazionali."] },
+        { heading: "Per quanto tempo li conserviamo", body: ["Le richieste che non diventano una prenotazione vengono eliminate dopo 3 anni. I dati delle prenotazioni sono conservati per il tempo richiesto dagli obblighi contabili e fiscali."] },
+        { heading: "Cookie", body: ["Usiamo Google Analytics e la misurazione di Google Ads (cookie e tecnologie simili) solo se li accetti nel banner mostrato alla prima visita. Ci dicono quante persone visitano il sito, da quale paese, quali pagine leggono e se una visita porta a una richiesta di prenotazione, così da migliorare il sito e la nostra pubblicità. Google può trattare questi dati su server situati fuori dall'Unione europea. Senza il tuo consenso non viene impostato alcun cookie di analisi o pubblicitario e non viene inviato nulla a Google. Puoi cambiare la tua scelta in qualsiasi momento da «Impostazioni dei cookie» nel piè di pagina. I nostri moduli di prenotazione usano anche Cloudflare Turnstile, un controllo di sicurezza che distingue le persone dai programmi automatici; si attiva solo quando viene mostrato un modulo e non è usato per scopi pubblicitari. Indipendentemente da questa scelta, il sito conta in modo anonimo le visite e i clic sui link WhatsApp, telefono ed email per le nostre statistiche: vengono conservati solo la pagina, la lingua, il tipo di dispositivo, il paese e il tipo di provenienza (per esempio motore di ricerca o annuncio), senza cookie, senza indirizzo IP e senza nulla che permetta di identificarti."] },
+        { heading: "I tuoi diritti", body: ["Puoi chiedere l'accesso, la rettifica o la cancellazione dei tuoi dati, oppure opporti al loro utilizzo, scrivendo a info@toubkal-peaks.com. Questi diritti sono previsti dalla legge marocchina 09-08 (CNDP) e, per i visitatori dell'Unione europea, dal GDPR. Puoi anche presentare un reclamo alla tua autorità per la protezione dei dati."] },
+      ],
+    },
+  },
   de: {
     notice: {
       title: "Impressum",
@@ -127,3 +154,5 @@ export const legal: Record<Locale, { notice: LegalPage; privacy: LegalPage }> = 
     },
   },
 };
+
+export const legal = fillLocales(legalRaw);

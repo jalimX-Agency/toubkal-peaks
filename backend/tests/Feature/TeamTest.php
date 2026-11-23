@@ -50,7 +50,7 @@ class TeamTest extends TestCase
         $this->signIn();
 
         $a = $this->postJson('/api/v1/admin/team-members', [
-            'name' => 'Aziz', 'role' => ['en' => 'Cook', 'fr' => 'Cuisinier', 'it' => 'ignored'], 'bio' => ['en' => ['Cooks.'], 'fr' => ['Cuisine.']],
+            'name' => 'Aziz', 'role' => ['en' => 'Cook', 'fr' => 'Cuisinier', 'nl' => 'ignored'], 'bio' => ['en' => ['Cooks.'], 'fr' => ['Cuisine.']],
         ])->assertCreated()->json('data.id');
         $b = $this->postJson('/api/v1/admin/team-members', ['name' => 'Said', 'role' => ['en' => 'Muleteer'], 'bio' => ['en' => ['Mules.']]])->json('data.id');
         $this->assertSame(['en' => 'Cook', 'fr' => 'Cuisinier'], TeamMember::find($a)->role);

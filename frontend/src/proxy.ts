@@ -6,7 +6,7 @@ import { NextResponse, type NextRequest } from "next/server";
  *   /fr/treks   -> French
  *   /en/treks   -> permanent redirect to /treks (one canonical URL per page)
  */
-const PREFIXED = ["fr", "es", "de"];
+const PREFIXED = ["fr", "es", "de", "it"];
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;

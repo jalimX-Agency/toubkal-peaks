@@ -1,0 +1,51 @@
+<?php
+
+// Customer emails (the language of the booking). Team emails stay in English.
+
+return [
+    'team' => 'Il tuo team di Toubkal Peaks',
+    'questions' => 'Domande? Rispondi semplicemente a questa email o scrivici su WhatsApp.',
+    'labels' => [
+        'reference' => 'Riferimento',
+        'trip' => 'Viaggio',
+        'date' => 'Data di partenza',
+        'travellers' => 'Viaggiatori',
+        'estimate' => 'Prezzo stimato',
+    ],
+    'custom_trip' => 'Viaggio su misura',
+    'no_date' => 'Da decidere',
+    'adults' => '{1} :count adulto|[2,*] :count adulti',
+    'children' => '{1} :count bambino|[2,*] :count bambini',
+    'estimate_value' => ':total (:per a persona, indicativo)',
+    'quote' => 'Ti invieremo un preventivo personalizzato.',
+    'received' => [
+        'subject' => 'Abbiamo ricevuto la tua richiesta :reference',
+        'preheader' => 'Rispondiamo entro 24 ore con disponibilità e prezzo finale.',
+        'eyebrow' => 'Richiesta di prenotazione',
+        'title' => 'Grazie, :name',
+        'intro' => 'Abbiamo ricevuto la tua richiesta. Un membro del nostro team verifica la disponibilità e ti risponde entro 24 ore con il prezzo finale. Per ora non viene addebitato nulla.',
+        'next' => 'Cosa succede ora',
+        'step1' => 'Verifichiamo la disponibilità e ti inviamo il prezzo finale, di solito entro 24 ore.',
+        'step2' => 'Per bloccare le tue date, dopo la nostra conferma versi un acconto (PayPal, Wise o bonifico bancario): ti inviamo l\'importo e i dati. Viene detratto dal prezzo totale.',
+        'step3' => 'Prepariamo il tuo viaggio e ti inviamo tutte le informazioni pratiche.',
+    ],
+    'confirmed' => [
+        'intro_no_deposit' => 'Abbiamo confermato la disponibilità del tuo viaggio. Ti contatteremo a breve con i prossimi passi.',
+        'subject' => 'Il tuo viaggio è disponibile: :reference',
+        'preheader' => 'Blocca le tue date con un acconto di :deposit: PayPal, Wise o bonifico bancario.',
+        'eyebrow' => 'Disponibilità confermata',
+        'title' => 'Buone notizie, :name: il tuo viaggio è disponibile',
+        'intro' => 'Abbiamo confermato la disponibilità del tuo viaggio. Per bloccare le tue date, versa un acconto di :deposit. Puoi pagare con PayPal, Wise o bonifico bancario: scegli ciò che ti è più comodo.',
+        'button' => 'Paga l\'acconto di :deposit con PayPal',
+        'note' => 'Indica il tuo riferimento :reference nel messaggio del pagamento (o nella causale del bonifico). L\'acconto viene detratto dal prezzo totale. Appena lo riceviamo, confermiamo la prenotazione e ti inviamo i dettagli del viaggio.',
+        'wise_title' => 'Oppure paga con Wise',
+        'wise_button' => 'Paga l\'acconto di :deposit con Wise',
+        'wise_note' => 'Apri la pagina di pagamento Wise (o inquadra il codice con il telefono) e indica il tuo riferimento :reference nel messaggio.',
+        'bank_title' => 'Oppure con bonifico bancario',
+        'bank_intro' => 'Usa questi dati e indica il tuo riferimento :reference nella causale.',
+        'bank_note' => 'Questo conto è in dirham marocchini (MAD): la tua banca potrebbe convertire l\'importo e applicare le proprie commissioni.',
+        'bank_labels' => ['bank' => 'Banca', 'holder' => 'Intestatario del conto', 'currency' => 'Valuta del conto', 'iban' => 'IBAN', 'swift' => 'SWIFT / BIC'],
+        'other' => 'Preferisci un altro metodo di pagamento? Rispondi a questa email e troveremo una soluzione.',
+    ],
+    'deposit_link' => 'Link PayPal per l\'acconto',
+];
