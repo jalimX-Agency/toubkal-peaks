@@ -85,12 +85,12 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 }
 
 /**
- * How long a successful read is kept: refreshed in the background once a day and kept up to a month,
+ * How long a successful read is kept: refreshed in the background once a week and kept up to a month,
  * so a page keeps showing its last good content while the API refuses requests. Content edits do not
  * wait for that: Laravel revalidates the matching tag at once (FrontendCache). A shorter refresh only
  * multiplied the requests to the API host, which then rate-limits the site.
  */
-const KEEP = { stale: 3600, revalidate: 24 * 3600, expire: 30 * 24 * 3600 };
+const KEEP = { stale: 3600, revalidate: 7 * 24 * 3600, expire: 30 * 24 * 3600 };
 
 /**
  * Cached read helpers. A failing API must not break the build or a page: they return an empty
