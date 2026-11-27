@@ -33,7 +33,10 @@
 # ran: toubkal:apply-corrections --locale=es
 # ran: toubkal:apply-corrections --locale=de
 # Then: Italian — the 60 trips, the team bios and the blog article (only the missing language is added).
+# ran: toubkal:import-translations --locale=it
+# ran: toubkal:import-team --add-locale=it
+# ran: toubkal:import-blog --add-locale=it
+# ran: toubkal:revalidate
+# Then: the Italian trips again (the first run failed on the --locale option).
 toubkal:import-translations --locale=it
-toubkal:import-team --add-locale=it
-toubkal:import-blog --add-locale=it
 toubkal:revalidate

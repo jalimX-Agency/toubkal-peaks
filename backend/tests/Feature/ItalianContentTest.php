@@ -17,14 +17,14 @@ class ItalianContentTest extends TestCase
     public function test_every_italian_trip_finds_its_trip_by_the_english_address(): void
     {
         $file = json_decode(file_get_contents(database_path('data/translations/it.json')), true);
-        // one trip per entry, with the English address the entry names
+        // one trip per entry, with the English address the entry names; the option is a plain string, as the server queue passes it
         $this->seed();
         foreach ($file['tours'] as $entry) {
             $tour = Tour::create(['category_id' => \App\Models\Category::query()->value('id'), 'status' => 'published', 'price_mode' => 'on_request', 'currency' => 'EUR', 'price_basis' => 'per_person']);
             $tour->translations()->create(['locale' => 'en', 'slug' => $entry['en_slug'], 'title' => $entry['en_slug'], 'translation_status' => 'source']);
         }
 
-        $this->artisan('toubkal:import-translations', ['--locale' => ['it']])->assertSuccessful();
+        $this->artisan('toubkal:import-translations', ['--locale' => 'it'])->assertSuccessful();
 
         $this->assertSame(count($file['tours']), TourTranslation::where('locale', 'it')->count());
     }

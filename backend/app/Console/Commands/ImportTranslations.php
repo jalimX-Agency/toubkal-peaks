@@ -23,7 +23,7 @@ class ImportTranslations extends Command
     public function handle(): int
     {
         $dir = rtrim($this->option('dir') ?: database_path('data/translations'), '/\\');
-        $locales = $this->option('locale') ?: array_map(fn ($f) => basename($f, '.json'), glob($dir.'/*.json') ?: []);
+        $locales = (array) $this->option('locale') ?: array_map(fn ($f) => basename($f, '.json'), glob($dir.'/*.json') ?: []);
         if ($locales === []) {
             $this->error("No translation files in {$dir}.");
 
