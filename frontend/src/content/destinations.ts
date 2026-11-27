@@ -43,6 +43,18 @@ const destinationsRaw: RawPlace[] = [
         highlights: ["Jemaa el-Fna square at dusk", "The souks and craftsmen of the medina", "The Koutoubia minaret", "Day trips to the Atlas, Agafay and Essaouira"],
         bestTime: "March to May and October to November; summer is very hot, winter days are mild and sunny.",
       },
+      it: {
+        name: "Marrakech",
+        title: "Marrakech, la città rossa e porta dell'Atlante",
+        description: "Scopri Marrakech: la medina, Jemaa el-Fna, la Koutoubia, i suk e i giardini, il periodo migliore per visitarla e le gite e i tour che partono dalla città rossa.",
+        lead: "Fondata nell'XI secolo ai piedi dell'Alto Atlante, Marrakech è il punto di partenza della maggior parte dei viaggi nel sud del Marocco, ed è qui che veniamo a prenderti per ogni nostro viaggio.",
+        body: [
+          "La sua medina, patrimonio mondiale UNESCO, è un labirinto di suk, riad e botteghe raccolti intorno a Jemaa el-Fna, la piazza dei cantastorie, dei musicisti e dei banchi di cibo che si anima al tramonto. Sopra la piazza svetta il minareto della Koutoubia, visibile da lontano.",
+          "Giardini e palazzi regalano un momento di calma tra una passeggiata e l'altra nei suk: il giardino Majorelle, il palazzo della Bahia, le tombe saadiane. E in una o due ore si raggiungono le valli dell'Atlante, il deserto di Agafay o la strada per il Sahara.",
+        ],
+        highlights: ["La piazza Jemaa el-Fna al tramonto", "I suk e gli artigiani della medina", "Il minareto della Koutoubia", "Gite in giornata sull'Atlante, ad Agafay e a Essaouira"],
+        bestTime: "Da marzo a maggio e da ottobre a novembre; l'estate è molto calda, le giornate invernali sono miti e soleggiate.",
+      },
       fr: {
         name: "Marrakech",
         title: "Marrakech, la ville rouge, porte de l'Atlas",
@@ -97,6 +109,18 @@ const destinationsRaw: RawPlace[] = [
         ],
         highlights: ["The ascent of Mount Toubkal (4,167 m)", "Aroumd and the villages of the Mizane valley", "The Tizi n’Tamatert pass and the Imnane valley", "Nights at Riad Berber Towers"],
         bestTime: "April to October for walking and the summit; December to March for snowy landscapes and winter climbs.",
+      },
+      it: {
+        name: "Imlil e Parco Nazionale del Toubkal",
+        title: "Imlil, il villaggio ai piedi del Toubkal",
+        description: "Imlil (1.740 m), porta del Parco Nazionale del Toubkal: villaggi berberi, noceti, mulattiere e la salita alla vetta più alta del Nord Africa.",
+        lead: "A 1.740 m, circa 65 km a sud di Marrakech, Imlil è il punto di partenza della salita al Toubkal e di innumerevoli camminate nell'Alto Atlante. È anche la nostra valle di casa.",
+        body: [
+          "Il villaggio si trova in una valle verde di noci e meli, campi a terrazze e case in pietra, circondato da cime che restano bianche fino a primavera inoltrata. Le mulattiere portano ad Aroumd, a Tamatert e nella valle dell'Imnane, oppure su ai rifugi sotto il Toubkal.",
+          "Puoi venire in giornata da Marrakech, camminare per qualche giorno di villaggio in villaggio o salire sul Toubkal (4.167 m) in due o tre giorni. Il Riad Berber Towers, il nostro riad a Imlil, è la base perfetta prima e dopo la salita.",
+        ],
+        highlights: ["La salita al Toubkal (4.167 m)", "Aroumd e i villaggi della valle del Mizane", "Il passo Tizi n'Tamatert e la valle dell'Imnane", "Notti al Riad Berber Towers"],
+        bestTime: "Da aprile a ottobre per le camminate e la vetta; da dicembre a marzo per i paesaggi innevati e le salite invernali.",
       },
       fr: {
         name: "Imlil et parc national du Toubkal",
@@ -153,6 +177,18 @@ const destinationsRaw: RawPlace[] = [
         highlights: ["The waterfalls above Setti Fatma", "Mint tea in a Berber home", "Lunch by the river", "Crafts and argan cooperatives"],
         bestTime: "All year; spring for the greenest landscapes and summer for a cool escape from Marrakech. Avoid stormy days, when the river can rise quickly.",
       },
+      it: {
+        name: "Valle dell'Ourika",
+        title: "La valle dell'Ourika, cascate e villaggi berberi vicino a Marrakech",
+        description: "La valle dell'Ourika, a un'ora da Marrakech: villaggi berberi, le cascate di Setti Fatma, pranzi in riva al fiume e facili passeggiate nell'Alto Atlante.",
+        lead: "A meno di un'ora da Marrakech, il fiume Ourika scava una valle verde nell'Alto Atlante: il modo più semplice per scoprire in un giorno le montagne e la vita dei villaggi berberi.",
+        body: [
+          "La strada segue il fiume tra villaggi in terra cruda, orti a terrazze e piccoli ristoranti sulla riva. In fondo alla valle, Setti Fatma è il punto di partenza della camminata verso una serie di cascate, con qualche facile passaggio sulle rocce per quelle più alte.",
+          "Lungo il percorso puoi fermarti in una casa berbera per un tè alla menta, visitare cooperative dell'olio di argan e dell'artigianato locale e pranzare con i piedi quasi nel fiume.",
+        ],
+        highlights: ["Le cascate sopra Setti Fatma", "Tè alla menta in una casa berbera", "Pranzo in riva al fiume", "Cooperative di artigianato e di argan"],
+        bestTime: "Tutto l'anno; la primavera per i paesaggi più verdi e l'estate per sfuggire al caldo di Marrakech. Meglio evitare i giorni di temporale, quando il fiume può salire in fretta.",
+      },
       fr: {
         name: "Vallée de l'Ourika",
         title: "La vallée de l'Ourika, cascades et villages berbères près de Marrakech",
@@ -207,6 +243,18 @@ const destinationsRaw: RawPlace[] = [
         ],
         highlights: ["The Tizi n’Tichka pass over the High Atlas", "The ksar of Aït Benhaddou", "The Taourirt kasbah in Ouarzazate", "The road of the kasbahs towards the Sahara"],
         bestTime: "October to May; summer days are very hot, and the Tichka pass can see snow in winter.",
+      },
+      it: {
+        name: "Aït Benhaddou e Ouarzazate",
+        title: "Aït Benhaddou, lo ksar di terra sulla via delle carovane",
+        description: "Aït Benhaddou, ksar patrimonio UNESCO sull'antica via carovaniera tra il Sahara e Marrakech, Ouarzazate e il passo Tizi n'Tichka: cosa vedere e i viaggi che ci portano.",
+        lead: "Oltre il passo Tizi n'Tichka, sull'antica via carovaniera tra il Sahara e Marrakech, lo ksar di Aït Benhaddou si alza sopra il fiume Ounila: uno dei più bei villaggi in terra cruda del Marocco.",
+        body: [
+          "Le sue case fortificate di terra rossa, patrimonio mondiale UNESCO, risalgono la collina fino a un antico granaio con vista sulla valle. Lo ksar ha fatto da scenario a molti film e serie, e alcune famiglie ci vivono ancora.",
+          "Poco lontano, Ouarzazate è la porta del sud, con la kasbah di Taourirt e i suoi studi cinematografici. Aït Benhaddou è una lunga gita in giornata da Marrakech o la prima tappa sulla strada per la valle del Dadès e il Sahara.",
+        ],
+        highlights: ["Il passo Tizi n'Tichka sull'Alto Atlante", "Lo ksar di Aït Benhaddou", "La kasbah di Taourirt a Ouarzazate", "La strada delle kasbah verso il Sahara"],
+        bestTime: "Da ottobre a maggio; le giornate estive sono molto calde e in inverno sul passo Tichka può nevicare.",
       },
       fr: {
         name: "Aït Benhaddou et Ouarzazate",
@@ -263,6 +311,18 @@ const destinationsRaw: RawPlace[] = [
         highlights: ["Camel trek into the dunes", "Sunset and sunrise from the crests", "A night in a desert camp", "The road through the Dades and Todra gorges"],
         bestTime: "October to April; nights are cold in December and January, and the heat is extreme from June to August.",
       },
+      it: {
+        name: "Merzouga ed Erg Chebbi",
+        title: "Merzouga e le dune dell'Erg Chebbi",
+        description: "Merzouga ed Erg Chebbi, le dune sahariane più famose del Marocco: giri in cammello, notti nei campi tendati, alba sulle dune e la stagione migliore per andarci.",
+        lead: "Ai margini del Sahara, vicino al confine algerino, le dune dorate dell'Erg Chebbi si alzano sopra il villaggio di Merzouga: l'immagine classica del deserto marocchino.",
+        body: [
+          "Il mare di sabbia si estende per oltre 20 km, con dune ben più alte di 100 m che durante il giorno passano dall'arancione al rosa. Nel tardo pomeriggio si entra tra le dune in cammello, si guarda il tramonto da una cresta e si dorme in un campo nel deserto sotto le stelle.",
+          "Merzouga è lontana da Marrakech, perciò di solito la si raggiunge con un viaggio di tre giorni o più attraverso l'Atlante, le kasbah e le gole del Dadès e del Todra, oppure lungo il tragitto tra Marrakech e Fès.",
+        ],
+        highlights: ["Giro in cammello tra le dune", "Tramonto e alba dalle creste", "Una notte in un campo nel deserto", "La strada delle gole del Dadès e del Todra"],
+        bestTime: "Da ottobre ad aprile; le notti sono fredde a dicembre e gennaio e il caldo è estremo da giugno ad agosto.",
+      },
       fr: {
         name: "Merzouga et Erg Chebbi",
         title: "Merzouga et les dunes de l'Erg Chebbi",
@@ -317,6 +377,18 @@ const destinationsRaw: RawPlace[] = [
         ],
         highlights: ["The palm groves and kasbahs of the Draa valley", "The 4×4 track from M’Hamid", "Wild, quiet dunes", "A night in a remote desert camp"],
         bestTime: "October to April; the summer heat is extreme and winter nights are cold.",
+      },
+      it: {
+        name: "Erg Chegaga e Zagora",
+        title: "Erg Chegaga, le dune selvagge oltre Zagora",
+        description: "Erg Chegaga e Zagora: la valle del Draa e i suoi palmeti, le dune selvagge raggiunte in 4×4 da M'Hamid, i campi nel deserto e la stagione migliore per andarci.",
+        lead: "A sud di Zagora, in fondo alla valle del Draa, le dune dell'Erg Chegaga si raggiungono solo con piste in 4×4: un Sahara più selvaggio e tranquillo di Merzouga.",
+        body: [
+          "La strada da Marrakech supera il passo Tichka e segue la valle del Draa, un lungo nastro di palmeti e kasbah, fino a Zagora e M'Hamid. Da lì una pista nel deserto porta alle dune, dove si passa la notte in un campo lontano da tutto.",
+          "Per una fuga più breve, Zagora e le dune vicine si raggiungono in due giorni da Marrakech; per l'Erg Chegaga ne servono tre o più.",
+        ],
+        highlights: ["I palmeti e le kasbah della valle del Draa", "La pista in 4×4 da M'Hamid", "Dune selvagge e silenziose", "Una notte in un campo isolato nel deserto"],
+        bestTime: "Da ottobre ad aprile; il caldo estivo è estremo e le notti invernali sono fredde.",
       },
       fr: {
         name: "Erg Chegaga et Zagora",
@@ -373,6 +445,18 @@ const destinationsRaw: RawPlace[] = [
         highlights: ["The medina and the Skala ramparts", "Blue boats and grilled fish at the harbour", "Argan cooperatives on the way", "Beach rides and water sports"],
         bestTime: "All year; its ocean breeze keeps summer cooler than Marrakech.",
       },
+      it: {
+        name: "Essaouira",
+        title: "Essaouira, il porto ventoso sull'Atlantico",
+        description: "Essaouira, l'antica Mogador: medina patrimonio UNESCO, bastioni e barche blu, pesce in riva all'oceano, spiagge e sport acquatici, in gita da Marrakech.",
+        lead: "Circa tre ore a ovest di Marrakech, Essaouira, l'antica Mogador, è un porto fortificato sull'Atlantico dall'atmosfera rilassata e artistica.",
+        body: [
+          "La sua medina del XVIII secolo, patrimonio mondiale UNESCO, è una griglia di case bianche con le imposte blu, suk, gallerie e botteghe del legno di tuia, chiusa da bastioni affacciati sull'oceano. Nel porto le barche blu scaricano il pesce che viene grigliato a pochi passi.",
+          "Gli alisei costanti fanno di Essaouira una meta amata per il surf, il windsurf e il kitesurf, e la lunga spiaggia è perfetta per una passeggiata in cammello o a cavallo. Lungo la strada da Marrakech si incontrano foreste di argan e cooperative femminili.",
+        ],
+        highlights: ["La medina e i bastioni della Skala", "Barche blu e pesce alla griglia al porto", "Cooperative di argan lungo la strada", "Passeggiate sulla spiaggia e sport acquatici"],
+        bestTime: "Tutto l'anno; la brezza dell'oceano rende l'estate più fresca che a Marrakech.",
+      },
       fr: {
         name: "Essaouira",
         title: "Essaouira, le port venté de l'Atlantique",
@@ -427,6 +511,18 @@ const destinationsRaw: RawPlace[] = [
         ],
         highlights: ["The lanes and souks of Fès el-Bali", "The Chouara tannery", "The medersas and al-Qarawiyyin", "Meknes, Volubilis and the road to the Sahara"],
         bestTime: "March to May and September to November; summer is hot and winter can be cool and rainy.",
+      },
+      it: {
+        name: "Fès",
+        title: "Fès, la più antica delle città imperiali",
+        description: "Fès el-Bali, la più grande medina senza auto del mondo: la conceria Chouara, al-Qarawiyyin, i suk e le madrase, e i tour che collegano Fès al Sahara e a Marrakech.",
+        lead: "Fondata nel IX secolo, Fès è la capitale spirituale e culturale del Marocco, e la sua medina, Fès el-Bali, è una delle più grandi aree urbane senza auto del mondo.",
+        body: [
+          "Dentro le mura, migliaia di vicoli portano a suk divisi per mestiere, madrase scolpite, la moschea e università di al-Qarawiyyin e la conceria Chouara, dove le pelli si tingono in vasche di pietra come secoli fa. Tutta la medina è patrimonio mondiale UNESCO.",
+          "Fès è spesso l'inizio o la fine di un viaggio tra le città imperiali, Meknès e le rovine romane di Volubilis, o di una traversata del Medio Atlante verso le dune di Merzouga.",
+        ],
+        highlights: ["I vicoli e i suk di Fès el-Bali", "La conceria Chouara", "Le madrase e al-Qarawiyyin", "Meknès, Volubilis e la strada per il Sahara"],
+        bestTime: "Da marzo a maggio e da settembre a novembre; l'estate è calda e l'inverno può essere fresco e piovoso.",
       },
       fr: {
         name: "Fès",

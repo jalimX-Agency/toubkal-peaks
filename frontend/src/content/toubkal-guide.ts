@@ -272,6 +272,89 @@ const toubkalGuideRaw: PartialLocales<GuidePage> = {
     ],
     cta: { title: "¿Listo para subir al Toubkal?", text: "Elige una ascensión de dos o tres días, o un trekking más largo alrededor del macizo. Organizamos el guía, las mulas, el refugio y tu traslado desde Marrakech.", button: "Ver los trekkings al Toubkal" },
   },
+  it: {
+    title: "Guida alla salita del Toubkal: percorso, stagioni e consigli pratici",
+    description: "Come salire sul Toubkal (4.167 m): il percorso classico da Imlil, due o tre giorni, la stagione migliore, difficoltà e quota, guide e rifugi, e cosa mettere nello zaino.",
+    eyebrow: "Guida",
+    lead: "Tutto ciò che serve per preparare la salita alla vetta più alta del Nord Africa: il percorso da Imlil, quanti giorni prevedere, quando andare, quanto è impegnativa e cosa portare.",
+    facts: [
+      { label: "Vetta", value: "4.167 m" },
+      { label: "Partenza", value: "Imlil, 1.740 m" },
+      { label: "Rifugio", value: "3.207 m" },
+      { label: "Salita classica", value: "2 giorni" },
+      { label: "Stagioni migliori", value: "Apr–giu, set–ott" },
+      { label: "Guida", value: "Guida autorizzata obbligatoria" },
+    ],
+    sections: [
+      {
+        heading: "Il Toubkal in breve",
+        body: [
+          "Il Jbel Toubkal raggiunge i 4.167 m nel Parco Nazionale del Toubkal, circa 65 km a sud di Marrakech. È la vetta più alta dell'Atlante e del Nord Africa, e una delle alte montagne che regalano di più tra quelle accessibili senza tecnica alpinistica.",
+          "La salita parte da Imlil, un villaggio berbero a 1.740 m, a circa un'ora e mezza di strada da Marrakech. Da lì una mulattiera risale la valle del Mizane fino ai rifugi sotto la cima, e un sentiero sassoso porta in vetta.",
+        ],
+      },
+      {
+        heading: "Il percorso classico, giorno per giorno",
+        body: [
+          "Giorno 1, da Imlil al rifugio (circa 12 km, +1.450 m, 5-6 ore di cammino): il sentiero passa per Aroumd, attraversa la piana alluvionale e sale al santuario di Sidi Chamharouch (2.350 m), un buon posto per un tè alla menta. Poi continua a salire con regolarità fino al rifugio del Toubkal, a 3.207 m, dove si passa la notte. I muli portano i bagagli.",
+          "Giorno 2, vetta e discesa (circa 3-4 ore di salita, poi 5-6 ore di discesa fino a Imlil): si parte presto, spesso verso le 4 o le 5, per arrivare in cima intorno all'alba. Il sentiero risale un ghiaione fino a un colle, poi segue la cresta fino al treppiede della vetta. Nelle giornate limpide la vista spazia dal Sahara alle pianure atlantiche. Quindi si ridiscende a piedi fino a Imlil.",
+        ],
+      },
+      {
+        heading: "Due giorni, tre o di più?",
+        body: [
+          "Due giorni è la salita classica ed è adatta a camminatori allenati. Il secondo giorno è lungo: circa 10 ore di cammino con oltre 900 m di salita e più di 2.400 m di discesa.",
+          "Tre giorni danno al corpo più tempo per adattarsi alla quota: puoi dormire la prima notte più in basso, a Imlil o Aroumd, oppure passare una seconda notte al rifugio dopo la vetta. È la scelta migliore per la prima esperienza in quota, per le famiglie e in inverno.",
+          "I trek più lunghi uniscono il Toubkal alle valli circostanti, come la valle dell'Azzaden o le cime dell'Ouanoukrim, e inseriscono la salita in un viaggio tra i villaggi berberi.",
+        ],
+      },
+      {
+        heading: "Quando salire sul Toubkal",
+        body: [
+          "Da aprile a giugno e da settembre a ottobre sono i mesi migliori: temperature miti, poca o nessuna neve sul sentiero e giornate lunghe.",
+          "A luglio e agosto le valli sono calde, ma la vetta resta fresca; sono possibili temporali pomeridiani, quindi conviene partire presto.",
+          "Da dicembre a marzo la montagna è innevata. Il Toubkal diventa allora una salita invernale che richiede ramponi, piccozza e un po' di esperienza in montagna, con notti sotto zero al rifugio. È bellissimo, ma prevedi un giorno in più e segui le decisioni della tua guida sul meteo.",
+        ],
+      },
+      {
+        heading: "Quanto è difficile? Allenamento e quota",
+        body: [
+          "In estate la salita non è tecnica, ma è fisicamente impegnativa: lunghe giornate su sentieri sassosi e un ripido ghiaione vicino alla cima. Se riesci a camminare da 6 a 8 ore in collina, puoi salire sul Toubkal.",
+          "Sopra i 3.000 m molte persone avvertono la quota: mal di testa, fiato corto, sonno disturbato o inappetenza. Cammina lentamente, bevi molto e di' alla guida come ti senti. Se i sintomi peggiorano, il rimedio è scendere; un programma di tre giorni riduce molto il rischio.",
+        ],
+      },
+      {
+        heading: "Guide, muli e rifugi",
+        body: [
+          "Per salire sul Toubkal è obbligatoria una guida di montagna autorizzata. La tua guida conosce il percorso in ogni stagione, dà il ritmo, controlla il meteo e le condizioni del gruppo e condivide lungo la strada la vita dei villaggi di montagna.",
+          "I mulattieri e i loro muli trasportano bagagli, cibo e attrezzatura da Imlil al rifugio, così cammini solo con uno zaino leggero. Al rifugio si dorme in camerate, con cena e colazione preparate sul posto.",
+        ],
+      },
+      {
+        heading: "Cosa mettere nello zaino",
+        body: ["Anche d'estate, le notti e le prime ore del mattino sono fredde al rifugio e in vetta. Viaggia leggero e vestiti a strati:"],
+        list: [
+          "Scarponi già rodati con una buona suola",
+          "Strati caldi: pile, piumino, berretto e guanti",
+          "Giacca impermeabile e antivento",
+          "Occhiali da sole, crema solare e cappello",
+          "Lampada frontale per la partenza notturna verso la vetta",
+          "Borraccia (1,5-2 litri) e snack",
+          "Sacco lenzuolo per il rifugio; i bastoncini aiutano in discesa",
+          "In inverno: ramponi, piccozza e ghette (la guida ti consiglierà)",
+        ],
+      },
+    ],
+    faqTitle: "Domande sulla salita del Toubkal",
+    faq: [
+      { q: "Un principiante può salire sul Toubkal?", a: "Sì, d'estate, se è in buona forma e abituato alle lunghe camminate. È un trekking, non un'arrampicata. Per la prima volta in quota è consigliato un programma di tre giorni." },
+      { q: "Serve una guida per salire sul Toubkal?", a: "Sì. Per la salita è obbligatoria una guida di montagna autorizzata, che organizza anche i muli, il rifugio e i pasti." },
+      { q: "Quanto dura la salita del Toubkal?", a: "Due giorni per la salita classica da Imlil: circa 5-6 ore fino al rifugio il primo giorno, poi la vetta e la discesa a Imlil il secondo." },
+      { q: "Si può salire sul Toubkal in inverno?", a: "Sì, da dicembre a marzo, come salita alpinistica invernale con ramponi e piccozza. È consigliata un po' di esperienza e il programma dipende dalla neve e dal meteo." },
+      { q: "Dove si dorme durante il trek del Toubkal?", a: "Al rifugio del Toubkal (3.207 m), in camerate con i pasti inclusi. Prima o dopo la salita puoi fermarti a Imlil, al Riad Berber Towers." },
+    ],
+    cta: { title: "Pronto a salire sul Toubkal?", text: "Scegli una salita di due o tre giorni, oppure un trek più lungo intorno al massiccio. Organizziamo la guida, i muli, il rifugio e il trasferimento da Marrakech.", button: "Vedi i trek del Toubkal" },
+  },
   de: {
     title: "Toubkal-Besteigung: Route, Reisezeit und praktische Tipps",
     description: "So besteigen Sie den Toubkal (4.167 m): die klassische Route ab Imlil in zwei oder drei Tagen, die beste Reisezeit, Schwierigkeit und Höhe, Guides und Hütten und die richtige Ausrüstung.",

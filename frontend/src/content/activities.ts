@@ -21,6 +21,18 @@ const activitiesRaw: RawPlace[] = [
         highlights: ["Mount Toubkal, the summit of North Africa", "Berber villages and valleys of the High Atlas", "Remote massifs: M’Goun, Saghro, Sirwa", "Mules carry the luggage"],
         bestTime: "April to June and September to October in the High Atlas; Saghro and the southern slopes are best in winter.",
       },
+      it: {
+        name: "Trekking ed escursioni",
+        title: "Trekking ed escursioni sui monti dell'Atlante",
+        description: "Trekking in Marocco con guide locali: il Toubkal, le valli dell'Atlante e i villaggi berberi, M'Goun, Saghro e Sirwa, dalle gite in giornata ai trek di una settimana con i muli.",
+        lead: "Dalla camminata di un giorno sopra Imlil alla settimana di traversata dell'Atlante, camminare è il modo migliore per incontrare le montagne e i villaggi berberi che le abitano.",
+        body: [
+          "I nostri trek vanno dalla classica salita al Toubkal a valli tranquille come l'Azzaden, gli Ait Bougmez o la valle delle Rose, fino ai massicci del M'Goun, del Saghro e del Sirwa. Le giornate si adattano al tuo passo, con 4-7 ore di cammino sulle mulattiere.",
+          "I muli trasportano i bagagli, così cammini solo con uno zaino leggero. Si dorme in pensioni di villaggio, rifugi di montagna o tende, con pasti preparati dal team.",
+        ],
+        highlights: ["Il Toubkal, il tetto del Nord Africa", "Villaggi e valli berbere dell'Alto Atlante", "Massicci remoti: M'Goun, Saghro, Sirwa", "I muli trasportano i bagagli"],
+        bestTime: "Da aprile a giugno e da settembre a ottobre nell'Alto Atlante; il Saghro e i versanti meridionali danno il meglio in inverno.",
+      },
       fr: {
         name: "Trek et randonnée",
         title: "Trek et randonnée dans l'Atlas",
@@ -75,6 +87,18 @@ const activitiesRaw: RawPlace[] = [
         ],
         highlights: ["The Tizi n’Tamatert pass (2,279 m)", "Descent through the Imnane valley", "Quality bike and helmet provided", "Local mountain biking guide"],
         bestTime: "March to May and September to November; summer middays are hot, and snow can close the high tracks in winter.",
+      },
+      it: {
+        name: "Mountain bike",
+        title: "Mountain bike nell'Alto Atlante",
+        description: "Mountain bike in Marocco partendo da Marrakech: passi dell'Atlante e piste di fondovalle, villaggi berberi, bici e caschi di qualità e una guida locale.",
+        lead: "Passi di montagna, piste di fondovalle e villaggi berberi: l'Alto Atlante intorno a Imlil è un magnifico terreno di gioco per chi ama la mountain bike.",
+        body: [
+          "La nostra uscita di un giorno sale da Imlil al passo Tizi n'Tamatert (2.279 m) e scende la valle dell'Imnane fino ad Asni, con un picnic in riva al fiume. Il percorso è adatto a ciclisti allenati, abituati a lunghe salite e piste sconnesse.",
+          "Forniamo buone mountain bike e caschi, una guida ciclistica locale e un veicolo privato per i trasferimenti, e su richiesta progettiamo uscite più lunghe.",
+        ],
+        highlights: ["Il passo Tizi n'Tamatert (2.279 m)", "Discesa nella valle dell'Imnane", "Bici di qualità e casco forniti", "Guida locale di mountain bike"],
+        bestTime: "Da marzo a maggio e da settembre a novembre; d'estate le ore centrali sono calde e in inverno la neve può chiudere le piste in quota.",
       },
       fr: {
         name: "VTT",
@@ -131,6 +155,18 @@ const activitiesRaw: RawPlace[] = [
         highlights: ["Tracks through the Atlas foothills", "Berber villages and mountain views", "Horses chosen for your level", "Can be combined with other trips"],
         bestTime: "October to May; in summer, rides are best early in the day.",
       },
+      it: {
+        name: "Equitazione",
+        title: "Passeggiate a cavallo ai piedi dell'Atlante",
+        description: "Equitazione vicino a Marrakech: uscite su piste tra le colline dell'Atlante e i villaggi berberi, con una guida locale e cavalli adatti al tuo livello.",
+        lead: "Piste tra le colline dell'Atlante, villaggi e ampie vedute sulle montagne: una giornata a cavallo è un modo diverso di lasciarsi Marrakech alle spalle.",
+        body: [
+          "L'uscita segue piste e sentieri di campagna tra campi, uliveti e villaggi berberi, con l'Alto Atlante all'orizzonte. Indicaci la tua esperienza quando prenoti: cavalli e percorso vengono scelti in base al tuo livello.",
+          "L'equitazione si può anche abbinare a una camminata, a un soggiorno in montagna o a una cavalcata sulla spiaggia di Essaouira.",
+        ],
+        highlights: ["Piste tra le colline dell'Atlante", "Villaggi berberi e panorami di montagna", "Cavalli scelti in base al tuo livello", "Abbinabile ad altri viaggi"],
+        bestTime: "Da ottobre a maggio; d'estate è meglio uscire nelle prime ore del giorno.",
+      },
       fr: {
         name: "Équitation",
         title: "Randonnée à cheval dans les contreforts de l'Atlas",
@@ -186,6 +222,18 @@ const activitiesRaw: RawPlace[] = [
         highlights: ["Sunset ride in the Agafay desert", "The dunes of Merzouga and Erg Chegaga", "Berber cameleers at a gentle pace", "Nights in desert camps"],
         bestTime: "October to April; nights are cold in midwinter and the summer heat is extreme.",
       },
+      it: {
+        name: "Giri in cammello",
+        title: "Giri in cammello e notti nel deserto",
+        description: "Giri in cammello in Marocco: al tramonto nel deserto di Agafay vicino a Marrakech, o tra le dune sahariane di Merzouga, Zagora ed Erg Chegaga con una notte in un campo.",
+        lead: "Entrare tra le dune in cammello nel tardo pomeriggio e poi dormire in un campo sotto le stelle: l'esperienza nel deserto che tutti sognano.",
+        body: [
+          "Vicino a Marrakech, il deserto sassoso di Agafay offre un giro in cammello e una cena al tramonto a un'ora di strada. Per le vere dune del Sahara, calcola da due a quattro giorni per raggiungere Zagora, l'Erg Chegaga o le dune dorate di Merzouga.",
+          "I cammelli sono condotti da cammellieri berberi a passo tranquillo, quindi non serve esperienza. Nei campi si dorme in tende con letti, con la cena intorno al fuoco.",
+        ],
+        highlights: ["Giro al tramonto nel deserto di Agafay", "Le dune di Merzouga ed Erg Chegaga", "Cammellieri berberi a passo tranquillo", "Notti nei campi nel deserto"],
+        bestTime: "Da ottobre ad aprile; in pieno inverno le notti sono fredde e il caldo estivo è estremo.",
+      },
       fr: {
         name: "Balades à dos de dromadaire",
         title: "Balades à dos de dromadaire et nuits dans le désert",
@@ -240,6 +288,18 @@ const activitiesRaw: RawPlace[] = [
         ],
         highlights: ["The slopes of Oukaïmeden", "Ski touring in the Toubkal massif", "Mountain refuges in winter", "Programme adapted to the snow"],
         bestTime: "January to March, depending on the snow.",
+      },
+      it: {
+        name: "Sci e scialpinismo",
+        title: "Sci e scialpinismo nell'Alto Atlante",
+        description: "Sciare in Marocco: le piste di Oukaïmeden vicino a Marrakech e lo scialpinismo nel massiccio del Toubkal, con guide locali, da gennaio a marzo secondo l'innevamento.",
+        lead: "Sì, in Marocco si può sciare: d'inverno l'Alto Atlante sopra Marrakech si copre di neve, dalle piste di Oukaïmeden alle alte cime del massiccio del Toubkal.",
+        body: [
+          "Oukaïmeden, a circa 75 km da Marrakech, è il principale comprensorio sciistico del Marocco, con piste che superano i 3.000 m. Per gli sciatori esperti, lo scialpinismo nel massiccio del Toubkal collega rifugi, colli e vette in un paesaggio che pochi vedono d'inverno.",
+          "L'innevamento cambia di anno in anno, perciò confermiamo il programma con te poco prima della partenza e lo adattiamo alla neve e al meteo.",
+        ],
+        highlights: ["Le piste di Oukaïmeden", "Scialpinismo nel massiccio del Toubkal", "Rifugi di montagna in inverno", "Programma adattato alla neve"],
+        bestTime: "Da gennaio a marzo, secondo l'innevamento.",
       },
       fr: {
         name: "Ski et ski de randonnée",
