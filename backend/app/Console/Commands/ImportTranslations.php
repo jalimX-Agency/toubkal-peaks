@@ -15,7 +15,7 @@ class ImportTranslations extends Command
         {--dir= : Folder holding <locale>.json files (default: database/data/translations)}
         {--force : Also overwrite translations edited by hand (status "reviewed")}';
 
-    protected $description = 'Import translated tour content (FR, ES, DE...) from JSON files, matched to tours by their old WordPress id';
+    protected $description = 'Import translated tour content (FR, ES, DE...) from JSON files, matched to tours by their old WordPress id or their English address';
 
     /** Statuses written by people in the admin: never replaced by an import unless --force. */
     private const PROTECTED = ['reviewed'];
@@ -58,8 +58,11 @@ class ImportTranslations extends Command
         $imported = $kept = $unknown = 0;
         $tourIds = Tour::withTrashed()->pluck('id', 'legacy_wp_id');
 
+        // trips created after the old site have no WordPress id: those entries name the English address ("en_slug")
+        $bySlug = TourTranslation::where('locale', config('locales.fallback'))->pluck('tour_id', 'slug');
+
         foreach ($tours as $item) {
-            $tourId = $tourIds[$item['id']] ?? null;
+            $tourId = isset($item['id']) ? ($tourIds[$item['id']] ?? null) : ($bySlug[$item['en_slug'] ?? ''] ?? null);
             if ($tourId === null) {
                 $unknown++;
 

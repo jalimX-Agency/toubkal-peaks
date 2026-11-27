@@ -138,7 +138,7 @@ class BlogTest extends TestCase
         $this->artisan('toubkal:import-blog')->assertSuccessful();
         $post = BlogPost::firstWhere('slug', 'best-time-to-climb-mount-toubkal');
         $this->assertNotNull($post);
-        $this->assertSame(['en', 'fr', 'es', 'de'], $post->locales());
+        $this->assertSame(['en', 'fr', 'es', 'de', 'it'], $post->locales());
         $this->assertStringContainsString('class="gx-months"', $post->content['fr']);
         $this->assertSame(12, substr_count($post->content['de'], '<li class="is-'));
         $this->assertSame('toubkal', $post->category);
