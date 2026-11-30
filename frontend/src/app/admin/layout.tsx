@@ -3,7 +3,7 @@ import { Cinzel, JetBrains_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import "../globals.css";
 
-const display = Cinzel({ subsets: ["latin"], variable: "--f-display", display: "swap" });
+const display = Cinzel({ subsets: ["latin", "latin-ext"], variable: "--f-display", display: "swap" });
 const body = localFont({
   src: [
     { path: "../fonts/GeneralSans-Regular.woff2", weight: "400" },
@@ -13,7 +13,7 @@ const body = localFont({
   variable: "--f-body",
   display: "swap",
 });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--f-mono", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin", "latin-ext"], variable: "--f-mono", display: "swap" });
 
 export const metadata: Metadata = {
   title: { default: "Admin", template: "%s · Toubkal Peaks admin" },

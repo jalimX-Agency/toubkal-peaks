@@ -21,6 +21,18 @@ const activitiesRaw: RawPlace[] = [
         highlights: ["Mount Toubkal, the summit of North Africa", "Berber villages and valleys of the High Atlas", "Remote massifs: M’Goun, Saghro, Sirwa", "Mules carry the luggage"],
         bestTime: "April to June and September to October in the High Atlas; Saghro and the southern slopes are best in winter.",
       },
+      pl: {
+        name: "Trekking i piesze wędrówki",
+        title: "Trekking i piesze wędrówki w górach Atlas",
+        description: "Trekking w Maroku z lokalnymi przewodnikami: Toubkal, doliny Atlasu i wioski berberyjskie, M’Goun, Saghro i Sirwa, od wycieczek jednodniowych po tygodniowe trekkingi z mułami.",
+        lead: "Od jednodniowego spaceru powyżej Imlil po tygodniowe przejście przez Atlas: pieszo najlepiej poznasz góry i żyjące w nich berberyjskie wioski.",
+        body: [
+          "Nasze trekkingi to zarówno klasyczne wejście na Toubkal, jak i spokojne doliny, takie jak Azzaden, Ait Bougmez czy Dolina Róż, oraz masywy M’Goun, Saghro i Sirwa. Dni układamy pod twoje tempo, z 4 do 7 godzinami marszu po ścieżkach dla mułów.",
+          "Bagaże niosą muły, więc idziesz tylko z małym plecakiem. Nocujesz w wiejskich pensjonatach, górskich schroniskach lub namiotach, a posiłki przygotowuje nasza ekipa.",
+        ],
+        highlights: ["Toubkal, najwyższy szczyt Afryki Północnej", "Berberyjskie wioski i doliny Atlasu Wysokiego", "Odległe masywy: M’Goun, Saghro, Sirwa", "Bagaże niosą muły"],
+        bestTime: "Od kwietnia do czerwca oraz od września do października w Atlasie Wysokim; Saghro i południowe stoki są najlepsze zimą.",
+      },
       it: {
         name: "Trekking ed escursioni",
         title: "Trekking ed escursioni sui monti dell'Atlante",
@@ -87,6 +99,18 @@ const activitiesRaw: RawPlace[] = [
         ],
         highlights: ["The Tizi n’Tamatert pass (2,279 m)", "Descent through the Imnane valley", "Quality bike and helmet provided", "Local mountain biking guide"],
         bestTime: "March to May and September to November; summer middays are hot, and snow can close the high tracks in winter.",
+      },
+      pl: {
+        name: "Kolarstwo górskie",
+        title: "Kolarstwo górskie w Atlasie Wysokim",
+        description: "Kolarstwo górskie w Maroku z Marrakeszu: przełęcze Atlasu i szlaki w dolinach, wioski berberyjskie, dobre rowery i kaski oraz lokalny przewodnik rowerowy.",
+        lead: "Górskie przełęcze, szlaki w dolinach i berberyjskie wioski: Atlas Wysoki wokół Imlil to znakomity teren dla kolarzy górskich.",
+        body: [
+          "Nasza jednodniowa trasa prowadzi z Imlil pod górę na przełęcz Tizi n’Tamatert (2 279 m), a następnie w dół doliną Imnane do Asni, z piknikiem nad rzeką po drodze. Jest przeznaczona dla sprawnych rowerzystów przyzwyczajonych do długich podjazdów i wyboistych szlaków.",
+          "Zapewniamy dobre rowery górskie i kaski, lokalnego przewodnika rowerowego oraz prywatny samochód na transfery, a na życzenie możemy zaplanować dłuższe trasy.",
+        ],
+        highlights: ["Przełęcz Tizi n’Tamatert (2 279 m)", "Zjazd doliną Imnane", "Dobry rower i kask w zestawie", "Lokalny przewodnik kolarstwa górskiego"],
+        bestTime: "Od marca do maja oraz od września do listopada; latem w południe jest gorąco, a zimą śnieg może zamknąć wyżej położone szlaki.",
       },
       it: {
         name: "Mountain bike",
@@ -155,6 +179,18 @@ const activitiesRaw: RawPlace[] = [
         highlights: ["Tracks through the Atlas foothills", "Berber villages and mountain views", "Horses chosen for your level", "Can be combined with other trips"],
         bestTime: "October to May; in summer, rides are best early in the day.",
       },
+      pl: {
+        name: "Jazda konna",
+        title: "Jazda konna u podnóża Atlasu",
+        description: "Jazda konna niedaleko Marrakeszu: przejażdżki szlakami przez pogórze Atlasu i wioski berberyjskie, z lokalnym przewodnikiem i końmi dobranymi do twoich umiejętności.",
+        lead: "Szlaki przez pogórze Atlasu, wioski i rozległe widoki na góry: dzień w siodle to inny sposób, by zostawić Marrakesz za sobą.",
+        body: [
+          "Trasa prowadzi polnymi drogami i ścieżkami między polami, gajami oliwnymi i berberyjskimi wioskami, z Atlasem Wysokim na horyzoncie. Przy rezerwacji napisz nam o swoim doświadczeniu: konie i trasę dobieramy do twojego poziomu.",
+          "Jazdę konną można też połączyć z pieszą wędrówką, pobytem w górach lub przejażdżką po plaży w Essaouirze.",
+        ],
+        highlights: ["Szlaki przez pogórze Atlasu", "Wioski berberyjskie i górskie widoki", "Konie dobrane do twojego poziomu", "Można łączyć z innymi wyprawami"],
+        bestTime: "Od października do maja; latem najlepiej jeździć wcześnie rano.",
+      },
       it: {
         name: "Equitazione",
         title: "Passeggiate a cavallo ai piedi dell'Atlante",
@@ -222,6 +258,18 @@ const activitiesRaw: RawPlace[] = [
         highlights: ["Sunset ride in the Agafay desert", "The dunes of Merzouga and Erg Chegaga", "Berber cameleers at a gentle pace", "Nights in desert camps"],
         bestTime: "October to April; nights are cold in midwinter and the summer heat is extreme.",
       },
+      pl: {
+        name: "Wyprawy na wielbłądach",
+        title: "Wyprawy na wielbłądach i noce na pustyni",
+        description: "Wyprawy na wielbłądach w Maroku: przejażdżka o zachodzie słońca po pustyni Agafay niedaleko Marrakeszu albo saharyjskie wydmy Merzougi, Zagory i Erg Chegaga z noclegiem w obozie.",
+        lead: "Pod koniec popołudnia wjechać na wielbłądzie między wydmy, a potem spać w obozie pod gwiazdami: pustynne przeżycie, o którym marzy każdy.",
+        body: [
+          "Blisko Marrakeszu, w niecałą godzinę jazdy, kamienista pustynia Agafay oferuje przejażdżkę na wielbłądzie i kolację o zachodzie słońca. Na prawdziwe saharyjskie wydmy zaplanuj od dwóch do czterech dni, aby dotrzeć do Zagory, Erg Chegaga lub złotych wydm Merzougi.",
+          "Wielbłądy prowadzą spokojnym krokiem berberyjscy poganiacze, więc nie potrzebujesz żadnego doświadczenia. W obozach śpisz w namiotach z łóżkami, a kolację jesz przy ognisku.",
+        ],
+        highlights: ["Przejażdżka o zachodzie słońca po pustyni Agafay", "Wydmy Merzougi i Erg Chegaga", "Berberyjscy poganiacze i spokojne tempo", "Noce w obozach na pustyni"],
+        bestTime: "Od października do kwietnia; w środku zimy noce są zimne, a letni upał jest skrajny.",
+      },
       it: {
         name: "Giri in cammello",
         title: "Giri in cammello e notti nel deserto",
@@ -288,6 +336,18 @@ const activitiesRaw: RawPlace[] = [
         ],
         highlights: ["The slopes of Oukaïmeden", "Ski touring in the Toubkal massif", "Mountain refuges in winter", "Programme adapted to the snow"],
         bestTime: "January to March, depending on the snow.",
+      },
+      pl: {
+        name: "Narciarstwo i skitury",
+        title: "Narciarstwo i skitury w Atlasie Wysokim",
+        description: "Narty w Maroku: stoki Oukaïmeden niedaleko Marrakeszu i skitury w masywie Toubkala z lokalnymi przewodnikami, od stycznia do marca, zależnie od śniegu.",
+        lead: "Tak, w Maroku można jeździć na nartach: zimą Atlas Wysoki nad Marrakeszem pokrywa śnieg, od stoków Oukaïmeden po wysokie szczyty masywu Toubkala.",
+        body: [
+          "Oukaïmeden, około 75 km od Marrakeszu, to główny ośrodek narciarski Maroka, ze stokami sięgającymi powyżej 3 000 m. Doświadczonym narciarzom skitury w masywie Toubkala pozwalają łączyć schroniska, przełęcze i szczyty w krajobrazie, który zimą ogląda niewiele osób.",
+          "Warunki śniegowe zmieniają się z roku na rok, dlatego potwierdzamy z tobą program krótko przed wyjazdem i dostosowujemy go do śniegu i pogody.",
+        ],
+        highlights: ["Stoki Oukaïmeden", "Skitury w masywie Toubkala", "Górskie schroniska zimą", "Program dostosowany do warunków śniegowych"],
+        bestTime: "Od stycznia do marca, zależnie od śniegu.",
       },
       it: {
         name: "Sci e scialpinismo",

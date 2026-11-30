@@ -148,6 +148,38 @@ const trekkingConditionsRaw: PartialLocales<TrekkingConditions> = {
     acceptRequired: "Accetta le condizioni del trekking per inviare la richiesta.",
     read: "Leggi le condizioni del trekking al Toubkal",
   },
+  pl: {
+    title: "Ważne informacje: warunki trekkingu na Toubkal",
+    intro: "Przed potwierdzeniem rezerwacji trekkingu na Toubkal przeczytaj uważnie poniższe informacje.",
+    sections: [
+      {
+        heading: "Warunki pogodowe i bezpieczeństwo",
+        body: [
+          "Nie możemy zagwarantować zdobycia szczytu Toubkal (4 167 m).",
+          "Warunki pogodowe w Atlasie Wysokim mogą się niespodziewanie zmieniać. W razie załamania pogody, obfitych opadów śniegu, silnego wiatru lub innych niebezpiecznych warunków lokalne władze mogą podjąć decyzję o zamknięciu szlaków trekkingowych, w tym:",
+        ],
+        list: ["Szlaku między Imlil a schroniskiem Toubkal.", "Szlaku między schroniskiem Toubkal a szczytem Toubkal."],
+      },
+      {
+        heading: "Bezpieczeństwo przede wszystkim",
+        body: ["Bezpieczeństwo naszych gości, przewodników i pracowników jest dla nas zawsze najważniejsze. Ściśle przestrzegamy wszystkich decyzji i poleceń wydawanych przez lokalne władze."],
+      },
+      {
+        heading: "Trasa alternatywna i zasady zwrotów",
+        body: [
+          "Jeśli pogoda się pogorszy lub władze zamkną którąkolwiek z tych tras, zastrzegamy sobie prawo do zmiany pierwotnego programu i zorganizowania alternatywnego trekkingu lub innej aktywności, w zależności od warunków pogodowych i bezpieczeństwa.",
+          "Pamiętaj, że dotarcie do schroniska lub na szczyt może okazać się niemożliwe z przyczyn od nas niezależnych. Takie okoliczności nie uprawniają automatycznie uczestników do zwrotu pieniędzy. Zwrot nie przysługuje wyłącznie z powodu niekorzystnych warunków pogodowych, oficjalnego zamknięcia szlaków lub braku możliwości zdobycia szczytu.",
+        ],
+      },
+      {
+        heading: "Potwierdzenie akceptacji",
+        body: ["Potwierdzając rezerwację, oświadczasz, że te warunki trekkingu zostały przez Ciebie przeczytane, zrozumiane i zaakceptowane."],
+      },
+    ],
+    accept: "Znam i akceptuję warunki trekkingu na Toubkal.",
+    acceptRequired: "Aby wysłać zapytanie, zaakceptuj warunki trekkingu.",
+    read: "Przeczytaj warunki trekkingu na Toubkal",
+  },
   de: {
     title: "Wichtige Informationen: Bedingungen für die Toubkal-Trekkingtour",
     intro: "Bitte lesen Sie die folgenden Informationen sorgfältig, bevor Sie Ihre Toubkal-Trekkingtour verbindlich buchen.",

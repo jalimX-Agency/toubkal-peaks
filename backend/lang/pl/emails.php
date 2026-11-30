@@ -1,0 +1,51 @@
+<?php
+
+// Customer emails (the language of the booking). Team emails stay in English.
+
+return [
+    'team' => 'Zespół Toubkal Peaks',
+    'questions' => 'Masz pytanie? Po prostu odpowiedz na tę wiadomość lub napisz do nas na WhatsAppie.',
+    'labels' => [
+        'reference' => 'Numer rezerwacji',
+        'trip' => 'Wyprawa',
+        'date' => 'Data rozpoczęcia',
+        'travellers' => 'Uczestnicy',
+        'estimate' => 'Szacunkowa cena',
+    ],
+    'custom_trip' => 'Wyprawa szyta na miarę',
+    'no_date' => 'Jeszcze nieustalona',
+    'adults' => ':count dorosły|:count dorosłych|:count dorosłych',
+    'children' => ':count dziecko|:count dzieci|:count dzieci',
+    'estimate_value' => ':total (:per za osobę, do potwierdzenia)',
+    'quote' => 'Prześlemy Ci indywidualną wycenę.',
+    'received' => [
+        'subject' => 'Otrzymaliśmy Twoje zapytanie :reference',
+        'preheader' => 'W ciągu 24 godzin odpowiemy w sprawie dostępności i ostatecznej ceny.',
+        'eyebrow' => 'Zapytanie o rezerwację',
+        'title' => 'Dziękujemy, :name',
+        'intro' => 'Otrzymaliśmy Twoje zapytanie. Ktoś z naszego zespołu sprawdzi dostępność i w ciągu 24 godzin odpisze, podając ostateczną cenę. Na tym etapie nic nie płacisz.',
+        'next' => 'Co dalej',
+        'step1' => 'Sprawdzamy dostępność i przesyłamy Ci ostateczną cenę, zwykle w ciągu 24 godzin.',
+        'step2' => 'Aby zagwarantować sobie termin, po naszym potwierdzeniu wpłacasz zaliczkę (PayPal, Wise lub przelew bankowy): prześlemy Ci kwotę i dane do płatności. Zaliczka zostanie odliczona od ceny całkowitej.',
+        'step3' => 'Przygotowujemy Twoją wyprawę i przesyłamy Ci wszystkie praktyczne informacje.',
+    ],
+    'confirmed' => [
+        'intro_no_deposit' => 'Potwierdziliśmy dostępność Twojej wyprawy. Wkrótce skontaktujemy się z Tobą w sprawie kolejnych kroków.',
+        'subject' => 'Twoja wyprawa jest dostępna: :reference',
+        'preheader' => 'Zagwarantuj sobie termin, wpłacając zaliczkę :deposit: PayPal, Wise lub przelew bankowy.',
+        'eyebrow' => 'Dostępność potwierdzona',
+        'title' => 'Dobra wiadomość, :name: Twoja wyprawa jest dostępna',
+        'intro' => 'Potwierdziliśmy dostępność Twojej wyprawy. Aby zagwarantować sobie termin, wpłać zaliczkę w wysokości :deposit. Możesz zapłacić przez PayPal, Wise lub przelewem bankowym: wybierz to, co Ci najbardziej odpowiada.',
+        'button' => 'Zapłać zaliczkę :deposit przez PayPal',
+        'note' => 'W wiadomości do płatności (lub w tytule przelewu) wpisz swój numer rezerwacji :reference. Zaliczka zostanie odliczona od ceny całkowitej. Gdy tylko ją otrzymamy, potwierdzimy rezerwację i prześlemy Ci szczegóły wyprawy.',
+        'wise_title' => 'Lub zapłać przez Wise',
+        'wise_button' => 'Zapłać zaliczkę :deposit przez Wise',
+        'wise_note' => 'Otwórz stronę płatności Wise (lub zeskanuj kod telefonem) i w wiadomości wpisz swój numer rezerwacji :reference.',
+        'bank_title' => 'Lub zapłać przelewem bankowym',
+        'bank_intro' => 'Skorzystaj z poniższych danych i w tytule przelewu wpisz swój numer rezerwacji :reference.',
+        'bank_note' => 'Konto jest prowadzone w dirhamach marokańskich (MAD): Twój bank może przewalutować kwotę i naliczyć własne opłaty.',
+        'bank_labels' => ['bank' => 'Bank', 'holder' => 'Właściciel konta', 'currency' => 'Waluta konta', 'iban' => 'IBAN', 'swift' => 'SWIFT / BIC'],
+        'other' => 'Wolisz zapłacić w inny sposób? Odpowiedz na tę wiadomość, a znajdziemy rozwiązanie.',
+    ],
+    'deposit_link' => 'Link do wpłaty zaliczki przez PayPal',
+];

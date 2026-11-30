@@ -14,6 +14,7 @@ const LOCALES: { code: AdminLocale; label: string }[] = [
   { code: "es", label: "Español" },
   { code: "de", label: "Deutsch" },
   { code: "it", label: "Italiano" },
+  { code: "pl", label: "Polski" },
 ];
 
 const CATEGORY_LABELS: Record<string, string> = { toubkal: "Toubkal", atlas: "Atlas Mountains", desert: "Sahara", cities: "Imperial cities", practical: "Practical tips" };
@@ -24,6 +25,7 @@ const WORDS: Record<AdminLocale, { short: string; tip: string; note: string; faq
   fr: { short: "En bref", tip: "Le conseil de nos guides", note: "Bon à savoir", faq: "Questions fréquentes", enquire: "Préparer mon voyage", trip: "Voir le voyage →" },
   es: { short: "En resumen", tip: "El consejo de nuestros guías", note: "Bueno saber", faq: "Preguntas frecuentes", enquire: "Preparar mi viaje", trip: "Ver el viaje →" },
   de: { short: "Kurz gesagt", tip: "Tipp unserer Guides", note: "Gut zu wissen", faq: "Häufige Fragen", enquire: "Reise planen", trip: "Zur Reise →" },
+  pl: { short: "W skrócie", tip: "Wskazówka naszych przewodników", note: "Warto wiedzieć", faq: "Najczęstsze pytania", enquire: "Zaplanuj podróż", trip: "Zobacz wycieczkę →" },
   it: { short: "In breve", tip: "Il consiglio delle nostre guide", note: "Da sapere", faq: "Domande frequenti", enquire: "Organizza il viaggio", trip: "Vai al viaggio →" },
 };
 

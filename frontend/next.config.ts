@@ -47,7 +47,7 @@ const nextConfig: NextConfig = {
       // after the file system (public files, robots, sitemap, icons): only pages reach these
       afterFiles: [
         { source: "/", destination: "/en" },
-        { source: "/:path((?!fr/|es/|de/|it/|admin|api/|_next/|fr$|es$|de$|it$)[^.]*)", destination: "/en/:path" },
+        { source: "/:path((?!fr/|es/|de/|it/|pl/|admin|api/|_next/|fr$|es$|de$|it$|pl$)[^.]*)", destination: "/en/:path" },
       ],
       fallback: [],
     };

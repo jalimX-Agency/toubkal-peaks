@@ -4,7 +4,7 @@ export type BookingStatus = "pending" | "confirmed" | "paid" | "completed" | "ca
 export type ReviewStatus = "pending" | "published" | "hidden";
 export type TourStatus = "draft" | "published" | "archived";
 export type TranslationStatus = "source" | "machine" | "reviewed" | null;
-export type AdminLocale = "en" | "fr" | "es" | "de" | "it";
+export type AdminLocale = "en" | "fr" | "es" | "de" | "it" | "pl";
 
 export interface AdminUser {
   id: number;

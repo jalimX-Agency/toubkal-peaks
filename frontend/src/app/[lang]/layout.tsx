@@ -18,7 +18,7 @@ import { getSettings } from "@/lib/api";
 import { media, site } from "@/lib/site";
 import "../globals.css";
 
-const display = Cinzel({ subsets: ["latin"], variable: "--f-display", display: "swap" });
+const display = Cinzel({ subsets: ["latin", "latin-ext"], variable: "--f-display", display: "swap" });
 // General Sans (Fontshare, free for commercial use), self-hosted
 const body = localFont({
   src: [
@@ -30,7 +30,7 @@ const body = localFont({
   display: "swap",
 });
 // third voice: altitudes, coordinates, durations
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--f-mono", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin", "latin-ext"], variable: "--f-mono", display: "swap" });
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));

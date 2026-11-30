@@ -126,6 +126,33 @@ const legalRaw: PartialLocales<{ notice: LegalPage; privacy: LegalPage }> = {
       ],
     },
   },
+  pl: {
+    notice: {
+      title: "Nota prawna",
+      description: "Wydawca, rejestracja i hosting strony internetowej Toubkal Peaks Travel.",
+      updated: "Ostatnia aktualizacja: październik 2026",
+      sections: [
+        { heading: "Wydawca", body: ["Toubkal Peaks Travel, organizator wycieczek z siedzibą w Marrakeszu w Maroku.", "E-mail: info@toubkal-peaks.com · Telefon i WhatsApp: +212 670 414 623.", "Biuro: {address}, Maroko.", "Dane rejestrowe firmy: {registration}."] },
+        { heading: "Hosting", body: ["Strona internetowa: Vercel Inc. (vercel.com).", "System rezerwacji i baza danych: 20i Ltd (20i.com).", "Obrazy i multimedia: Cloudflare, Inc. (cloudflare.com)."] },
+        { heading: "Własność intelektualna", body: ["Teksty, logo i własne zdjęcia klienta należą do Toubkal Peaks Travel i nie mogą być ponownie wykorzystywane bez pisemnej zgody.", "Niektóre zdjęcia krajobrazów pochodzą z serwisu Pexels i są wykorzystywane na licencji Pexels."] },
+        { heading: "Ceny i rezerwacje", body: ["Podane ceny dotyczą jednej osoby w przypadku wyjazdów prywatnych i mogą ulec zmianie. Prośba o rezerwację wysłana przez stronę nie jest potwierdzoną rezerwacją: dostępność i ostateczną cenę potwierdzamy e-mailem."] },
+      ],
+    },
+    privacy: {
+      title: "Polityka prywatności",
+      description: "Jakie dane osobowe zbiera strona Toubkal Peaks Travel, w jakim celu i jakie masz prawa.",
+      updated: "Ostatnia aktualizacja: październik 2026",
+      sections: [
+        { heading: "Kto jest administratorem", body: ["Toubkal Peaks Travel, Marrakesz, Maroko (info@toubkal-peaks.com) odpowiada za dane osobowe zbierane na tej stronie.", "Dane rejestrowe firmy: {registration}."] },
+        { heading: "Co zbieramy", body: ["Tylko to, co wyślesz nam przez formularz rezerwacji lub kontaktowy: imię i nazwisko, e-mail, numer telefonu, kraj, preferowane daty, liczbę podróżnych i treść wiadomości.", "Jeśli piszesz do nas na WhatsAppie lub e-mailem, otrzymujemy te informacje, którymi zdecydujesz się tam podzielić."] },
+        { heading: "Dlaczego z nich korzystamy", body: ["Aby odpowiedzieć na Twoje zapytanie, przygotować plan podróży i cenę oraz zorganizować wyjazd, jeśli dokonasz rezerwacji. Nie sprzedajemy Twoich danych i nie wykorzystujemy ich do celów reklamowych.", "Podstawą prawną jest Twoja zgoda wyrażona przy wysyłaniu formularza oraz, jeśli dokonasz rezerwacji, wykonanie umowy o wyjazd."] },
+        { heading: "Kto je otrzymuje", body: ["Nasz zespół oraz dostawcy, którzy obsługują dla nas stronę: Vercel (strona internetowa), 20i (system rezerwacji i baza danych), Resend (wysyłka e-maili) i Cloudflare (multimedia). Przetwarzają dane wyłącznie w celu świadczenia swoich usług.", "Niektórzy z tych dostawców znajdują się poza Marokiem i Unią Europejską; stosują odpowiednie zabezpieczenia przy międzynarodowym przekazywaniu danych."] },
+        { heading: "Jak długo je przechowujemy", body: ["Zapytania, które nie zakończą się rezerwacją, są usuwane po 3 latach. Dokumentację rezerwacji przechowujemy tak długo, jak wymagają tego obowiązki księgowe i podatkowe."] },
+        { heading: "Pliki cookie", body: ["Z pomiarów Google Analytics i Google Ads (pliki cookie i podobne technologie) korzystamy tylko wtedy, gdy zaakceptujesz je w banerze wyświetlanym przy pierwszej wizycie. Dzięki nim wiemy, ile osób odwiedza stronę, z jakiego kraju, które podstrony czytają i czy wizyta prowadzi do prośby o rezerwację, abyśmy mogli ulepszać stronę i nasze reklamy. Google może przetwarzać te dane na serwerach poza Unią Europejską. Bez Twojej zgody nie jest zapisywany żaden analityczny ani reklamowy plik cookie i nic nie jest wysyłane do Google. Swój wybór możesz zmienić w dowolnym momencie za pomocą „Ustawień cookie” w stopce. Nasze formularze rezerwacji korzystają też z Cloudflare Turnstile, czyli kontroli bezpieczeństwa odróżniającej ludzi od programów automatycznych; działa ona tylko wtedy, gdy wyświetlany jest formularz, i nie służy celom reklamowym. Niezależnie od tego wyboru strona anonimowo zlicza wizyty oraz kliknięcia w linki WhatsApp, telefonu i e-maila na potrzeby naszych własnych statystyk: zapisywane są tylko podstrona, język, typ urządzenia, kraj i rodzaj źródła (na przykład wyszukiwarka lub reklama), bez plików cookie, bez adresu IP i bez niczego, co pozwalałoby Cię zidentyfikować."] },
+        { heading: "Twoje prawa", body: ["Możesz zażądać dostępu do swoich danych, ich sprostowania lub usunięcia albo sprzeciwić się ich wykorzystywaniu, pisząc na adres info@toubkal-peaks.com. Prawa te wynikają z marokańskiej ustawy 09-08 (CNDP), a w przypadku odwiedzających z Unii Europejskiej także z RODO. Możesz też złożyć skargę do swojego organu ochrony danych."] },
+      ],
+    },
+  },
   de: {
     notice: {
       title: "Impressum",

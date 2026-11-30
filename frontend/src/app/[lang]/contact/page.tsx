@@ -7,7 +7,7 @@ import { hasLocale, localePath, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { site, whatsappLink, pageHeroes } from "@/lib/site";
 
-const FOLLOW = { en: "Follow us", fr: "Suivez-nous", es: "Síguenos", de: "Folgen Sie uns", it: "Seguici" } as const;
+const FOLLOW = { en: "Follow us", fr: "Suivez-nous", es: "Síguenos", de: "Folgen Sie uns", it: "Seguici", pl: "Obserwuj nas" } as const;
 
 const PATH = "/contact";
 

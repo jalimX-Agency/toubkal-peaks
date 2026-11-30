@@ -355,6 +355,89 @@ const toubkalGuideRaw: PartialLocales<GuidePage> = {
     ],
     cta: { title: "Pronto a salire sul Toubkal?", text: "Scegli una salita di due o tre giorni, oppure un trek più lungo intorno al massiccio. Organizziamo la guida, i muli, il rifugio e il trasferimento da Marrakech.", button: "Vedi i trek del Toubkal" },
   },
+  pl: {
+    title: "Przewodnik po wejściu na Toubkal: trasa, pory roku i praktyczne porady",
+    description: "Jak wejść na Toubkal (4 167 m): klasyczna trasa z Imlil, dwa lub trzy dni, najlepsza pora roku, trudność i wysokość, przewodnicy i schroniska oraz co spakować.",
+    eyebrow: "Przewodnik",
+    lead: "Wszystko, czego potrzebujesz, aby przygotować się do wejścia na najwyższy szczyt Afryki Północnej: trasa z Imlil, ile dni zaplanować, kiedy jechać, jak trudne jest wejście i co zabrać.",
+    facts: [
+      { label: "Szczyt", value: "4 167 m" },
+      { label: "Start", value: "Imlil, 1 740 m" },
+      { label: "Schronisko", value: "3 207 m" },
+      { label: "Klasyczne wejście", value: "2 dni" },
+      { label: "Najlepsze miesiące", value: "kwi–cze, wrz–paź" },
+      { label: "Przewodnik", value: "Wymagany licencjonowany" },
+    ],
+    sections: [
+      {
+        heading: "Toubkal w skrócie",
+        body: [
+          "Dżabal Toubkal wznosi się na 4 167 m w Parku Narodowym Toubkal, około 65 km na południe od Marrakeszu. To najwyższy szczyt Atlasu i Afryki Północnej oraz jedna z najbardziej satysfakcjonujących wysokich gór, na które można wejść bez umiejętności technicznych.",
+          "Wejście zaczyna się w Imlil, berberyjskiej wiosce na wysokości 1 740 m, około 1,5 godziny jazdy z Marrakeszu. Stamtąd ścieżka dla mułów prowadzi w górę doliny Mizane do schronisk pod szczytem, a na sam wierzchołek wiedzie kamienisty szlak.",
+        ],
+      },
+      {
+        heading: "Klasyczna trasa dzień po dniu",
+        body: [
+          "Dzień 1, z Imlil do schroniska (około 12 km, +1 450 m, 5–6 godzin marszu): szlak mija Aroumd, przecina równinę zalewową i wspina się do sanktuarium Sidi Chamharouch (2 350 m), dobrego miejsca na miętową herbatę. Dalej wznosi się równomiernie do schroniska Toubkal na wysokości 3 207 m, gdzie spędzasz noc. Muły niosą bagaże.",
+          "Dzień 2, szczyt i zejście (około 3–4 godzin w górę, potem 5–6 godzin w dół do Imlil): wyruszasz wcześnie, często około 4 lub 5 rano, aby dotrzeć na szczyt w okolicach wschodu słońca. Ścieżka wspina się po piargu na przełęcz, a następnie biegnie granią do trójnogu na szczycie. Przy dobrej pogodzie widok sięga od Sahary po równiny nad Atlantykiem. Potem schodzisz z powrotem do Imlil.",
+        ],
+      },
+      {
+        heading: "Dwa dni, trzy dni czy więcej?",
+        body: [
+          "Dwa dni to klasyczne wejście, odpowiednie dla osób w dobrej formie. Drugi dzień jest długi: około 10 godzin marszu, ponad 900 m podejścia i ponad 2 400 m zejścia.",
+          "Trzy dni dają organizmowi więcej czasu na przystosowanie się do wysokości: pierwszą noc możesz spędzić niżej, w Imlil lub Aroumd, albo po zdobyciu szczytu zostać drugą noc w schronisku. To lepszy wybór na pierwsze doświadczenie z wysokością, dla rodzin i zimą.",
+          "Dłuższe trekkingi łączą Toubkal z okolicznymi dolinami, takimi jak dolina Azzaden, lub ze szczytami Ouanoukrim i sprawiają, że wejście staje się częścią podróży przez berberyjskie wioski.",
+        ],
+      },
+      {
+        heading: "Kiedy wejść na Toubkal",
+        body: [
+          "Najlepsze miesiące to od kwietnia do czerwca oraz wrzesień i październik: łagodne temperatury, mało śniegu lub brak śniegu na szlaku i długie dni.",
+          "W lipcu i sierpniu w dolinach jest gorąco, ale na szczycie pozostaje chłodno; po południu możliwe są burze, więc wyrusz wcześnie.",
+          "Od grudnia do marca góra leży pod śniegiem. Wejście na Toubkal staje się wtedy wspinaczką zimową, która wymaga raków, czekana i pewnego doświadczenia górskiego, a noce w schronisku są mroźne. Jest pięknie, ale zaplanuj dodatkowy dzień i stosuj się do decyzji przewodnika dotyczących pogody.",
+        ],
+      },
+      {
+        heading: "Jak trudne jest wejście? Kondycja i wysokość",
+        body: [
+          "Latem wejście nie jest trudne technicznie, ale wymaga dużego wysiłku fizycznego: to długie dni na kamienistych ścieżkach i strome piargi w pobliżu szczytu. Jeśli potrafisz przejść w górzystym terenie 6–8 godzin, możesz wejść na Toubkal.",
+          "Powyżej 3 000 m wiele osób odczuwa wysokość: ból głowy, duszność, kiepski sen lub brak apetytu. Idź powoli, dużo pij i mów przewodnikowi, jak się czujesz. Jeśli objawy się nasilają, lekarstwem jest zejście niżej; program trzydniowy znacznie zmniejsza ryzyko.",
+        ],
+      },
+      {
+        heading: "Przewodnicy, muły i schroniska",
+        body: [
+          "Do wejścia na Toubkal wymagany jest licencjonowany przewodnik górski. Twój przewodnik zna trasę o każdej porze roku, nadaje tempo, obserwuje pogodę i samopoczucie grupy, a po drodze opowiada o życiu górskich wiosek.",
+          "Mulnicy i ich muły przenoszą bagaże, żywność i sprzęt z Imlil do schroniska, więc idziesz tylko z małym plecakiem. W schronisku śpisz w salach wieloosobowych, a kolacja i śniadanie są przygotowywane na miejscu.",
+        ],
+      },
+      {
+        heading: "Co spakować",
+        body: ["Nawet latem noce i wczesne poranki w schronisku i na szczycie są zimne. Spakuj się lekko i ubieraj warstwowo:"],
+        list: [
+          "Rozchodzone buty trekkingowe z dobrą przyczepnością",
+          "Ciepłe warstwy: polar, kurtka puchowa, czapka i rękawiczki",
+          "Kurtka przeciwdeszczowa i wiatroszczelna",
+          "Okulary przeciwsłoneczne, krem z filtrem i kapelusz przeciwsłoneczny",
+          "Czołówka na wczesne wyjście na szczyt",
+          "Butelka na wodę (1,5–2 litry) i przekąski",
+          "Wkładka do śpiwora do schroniska; kijki trekkingowe pomagają przy zejściu",
+          "Zimą: raki, czekan i stuptuty (przewodnik Ci doradzi)",
+        ],
+      },
+    ],
+    faqTitle: "Pytania o wejście na Toubkal",
+    faq: [
+      { q: "Czy początkujący może wejść na Toubkal?", a: "Tak, latem, jeśli masz dobrą kondycję, a długie wędrówki to dla Ciebie nic nowego. To trekking, a nie wspinaczka skałkowa. Przy pierwszym kontakcie z wysokością zalecamy program trzydniowy." },
+      { q: "Czy potrzebuję przewodnika, aby wejść na Toubkal?", a: "Tak. Do wejścia wymagany jest licencjonowany przewodnik górski, który organizuje też muły, schronisko i posiłki." },
+      { q: "Ile trwa wejście na Toubkal?", a: "Klasyczne wejście z Imlil trwa dwa dni: pierwszego dnia około 5–6 godzin do schroniska, drugiego szczyt i zejście do Imlil." },
+      { q: "Czy można wejść na Toubkal zimą?", a: "Tak, od grudnia do marca, jako zimową wspinaczkę górską z rakami i czekanem. Zalecane jest pewne doświadczenie, a program zależy od śniegu i pogody." },
+      { q: "Gdzie się śpi podczas trekkingu na Toubkal?", a: "W schronisku Toubkal (3 207 m), w salach wieloosobowych z wyżywieniem. Przed wejściem lub po nim możesz zatrzymać się w Imlil, w Riad Berber Towers." },
+    ],
+    cta: { title: "Chcesz wejść na Toubkal?", text: "Wybierz wejście dwu- lub trzydniowe albo dłuższy trekking wokół masywu. Organizujemy przewodnika, muły, schronisko i Twój transfer z Marrakeszu.", button: "Zobacz trekkingi na Toubkal" },
+  },
   de: {
     title: "Toubkal-Besteigung: Route, Reisezeit und praktische Tipps",
     description: "So besteigen Sie den Toubkal (4.167 m): die klassische Route ab Imlil in zwei oder drei Tagen, die beste Reisezeit, Schwierigkeit und Höhe, Guides und Hütten und die richtige Ausrüstung.",

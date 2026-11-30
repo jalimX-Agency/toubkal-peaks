@@ -1,4 +1,4 @@
-export const locales = ["en", "fr", "es", "de", "it"] as const;
+export const locales = ["en", "fr", "es", "de", "it", "pl"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
 
@@ -8,6 +8,7 @@ export const localeNames: Record<Locale, string> = {
   es: "Español",
   de: "Deutsch",
   it: "Italiano",
+  pl: "Polski",
 };
 
 export const hasLocale = (value: string): value is Locale =>
