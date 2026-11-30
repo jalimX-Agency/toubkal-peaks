@@ -34,14 +34,19 @@ class TourController extends Controller
         return TourCardResource::collection($query->paginate($perPage)->withQueryString());
     }
 
-    /** One published tour by its URL slug. Falls back to the English content when the locale is not translated yet. */
+    /**
+     * One published tour by its URL slug. Falls back to the English content when the locale is not translated yet.
+     * A slug of another language also finds the tour: that is the address the language switcher builds, and the
+     * website then moves the visitor to this language's own address (from "alternates" / "path").
+     */
     public function show(Request $request, string $slug)
     {
         $locale = Locales::fromRequest($request);
 
         $translation = TourTranslation::where('slug', $slug)
-            ->whereIn('locale', [$locale, config('locales.fallback')])
             ->orderByRaw('locale = ? desc', [$locale])
+            ->orderByRaw('locale = ? desc', [config('locales.fallback')])
+            ->orderBy('id')
             ->first();
 
         $tour = $translation
