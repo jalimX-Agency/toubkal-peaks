@@ -44,4 +44,6 @@
 toubkal:import-translations --locale=pl
 toubkal:import-team --add-locale=pl
 toubkal:import-blog --add-locale=pl
+# and typos and clear errors in some trip texts (only the wrong words are replaced).
+toubkal:apply-corrections --set=typos
 toubkal:revalidate

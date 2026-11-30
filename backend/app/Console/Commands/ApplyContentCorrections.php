@@ -11,6 +11,7 @@ class ApplyContentCorrections extends Command
     protected $signature = 'toubkal:apply-corrections
         {--file= : Corrections file (default: database/data/corrections/en.json)}
         {--locale= : Use database/data/corrections/{locale}.json (fr, es, de...) instead of --file}
+        {--set= : Use database/data/corrections/{set}.json, a named set such as "typos"}
         {--dry-run : Report what would change without saving}';
 
     protected $description = 'Fix known errors in the imported tour content; a field is only replaced while it still holds the original text';
@@ -29,12 +30,26 @@ class ApplyContentCorrections extends Command
 
             return self::FAILURE;
         }
+        $set = $this->option('set');
+        if ($set !== null) {
+            $file = database_path('data/corrections/'.basename($set).'.json');
+            if (! is_file($file)) {
+                $this->error("File not found: {$file}");
+
+                return self::FAILURE;
+            }
+        }
         $data = json_decode(file_get_contents($file), true, 512, JSON_THROW_ON_ERROR);
         $locale = $data['locale'] ?? config('locales.fallback');
         $tourIds = Tour::withTrashed()->pluck('id', 'legacy_wp_id');
 
         $counts = ['applied' => 0, 'already done' => 0, 'edited since (kept)' => 0, 'unknown tour' => 0];
         foreach ($data['corrections'] ?? [] as $c) {
+            if (isset($c['replace'])) {
+                $counts[$this->replaceText($c)]++;
+
+                continue;
+            }
             if ($c['field'] === 'prices') {
                 $counts[$this->correctPrices($tourIds[$c['id']] ?? null, $c)]++;
 
@@ -72,6 +87,47 @@ class ApplyContentCorrections extends Command
         $this->table(array_keys($counts), [array_values($counts)]);
 
         return self::SUCCESS;
+    }
+
+    /**
+     * A small fix inside a text field: each [wrong, right] pair is replaced wherever the wrong words still are, so the
+     * rest of the field (including edits made in the admin) stays. The trip is named by its English address.
+     */
+    private function replaceText(array $c): string
+    {
+        $tourId = TourTranslation::where(['locale' => config('locales.fallback'), 'slug' => $c['en_slug']])->value('tour_id');
+        $translation = $tourId ? TourTranslation::where(['tour_id' => $tourId, 'locale' => $c['locale']])->first() : null;
+        if ($translation === null) {
+            return 'unknown tour';
+        }
+
+        $changed = false;
+        $fix = function ($value) use (&$fix, &$changed, $c) {
+            if (is_array($value)) {
+                return array_map($fix, $value);
+            }
+            if (! is_string($value)) {
+                return $value;
+            }
+            foreach ($c['replace'] as [$wrong, $right]) {
+                if (str_contains($value, $wrong)) {
+                    $value = str_replace($wrong, $right, $value);
+                    $changed = true;
+                }
+            }
+
+            return $value;
+        };
+        $new = $fix($translation->{$c['field']});
+        if (! $changed) {
+            $this->line("Nothing to change: {$c['locale']} {$c['en_slug']} {$c['field']}");
+
+            return 'already done';
+        }
+        $translation->{$c['field']} = $new;
+        $this->option('dry-run') || $translation->save();
+
+        return 'applied';
     }
 
     /**

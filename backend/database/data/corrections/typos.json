@@ -1,0 +1,295 @@
+{
+ "corrections": [
+  {
+   "locale": "en",
+   "en_slug": "full-day-horse-back-riding",
+   "field": "included",
+   "replace": [
+    [
+     "with hamlets",
+     "with helmets"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "full-day-horse-back-riding",
+   "field": "itinerary",
+   "replace": [
+    [
+     "So if you like we to arrange your hotel in the aerial please feel free to contact or give us call!",
+     "If you would like us to arrange your hotel in the area, please feel free to contact us or give us a call!"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "agafay-desert-trip-camel-ride-dinner-under-the-stars",
+   "field": "itinerary",
+   "replace": [
+    [
+     "southeast of the city",
+     "southwest of the city"
+    ]
+   ]
+  },
+  {
+   "locale": "fr",
+   "en_slug": "agafay-desert-trip-camel-ride-dinner-under-the-stars",
+   "field": "itinerary",
+   "replace": [
+    [
+     "au sud-est de la ville",
+     "au sud-ouest de la ville"
+    ]
+   ]
+  },
+  {
+   "locale": "es",
+   "en_slug": "agafay-desert-trip-camel-ride-dinner-under-the-stars",
+   "field": "itinerary",
+   "replace": [
+    [
+     "al sureste de la ciudad",
+     "al suroeste de la ciudad"
+    ]
+   ]
+  },
+  {
+   "locale": "de",
+   "en_slug": "agafay-desert-trip-camel-ride-dinner-under-the-stars",
+   "field": "itinerary",
+   "replace": [
+    [
+     "südöstlich der Stadt",
+     "südwestlich der Stadt"
+    ]
+   ]
+  },
+  {
+   "locale": "it",
+   "en_slug": "agafay-desert-trip-camel-ride-dinner-under-the-stars",
+   "field": "itinerary",
+   "replace": [
+    [
+     "a sud-est della città",
+     "a sud-ovest della città"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "marrakech-private-guided-tour-explore-the-red-city",
+   "field": "itinerary",
+   "replace": [
+    [
+     "colored read.",
+     "colored red."
+    ],
+    [
+     "Marrakech MedinaIt is",
+     "Marrakech is"
+    ],
+    [
+     "The city has a wonder climate with shimmering white snowy winters and warm humid summers.",
+     "The city has a wonderful climate, with mild winters under snow-capped Atlas peaks and hot, dry summers."
+    ],
+    [
+     "called the one of the pearls",
+     "called one of the pearls"
+    ]
+   ]
+  },
+  {
+   "locale": "it",
+   "en_slug": "marrakech-private-guided-tour-explore-the-red-city",
+   "field": "itinerary",
+   "replace": [
+    [
+     "con inverni dal bianco scintillante della neve ed estati calde e umide",
+     "con inverni miti sotto le cime innevate dell’Atlante ed estati calde e secche"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "7-days-morocco-beach-relaxing-marrakech-read-city-plus-atlas-mountain-fresh-air",
+   "field": "included",
+   "replace": [
+    [
+     "x dinners & 6 breakfasts",
+     "Dinners as per the itinerary & 6 breakfasts"
+    ]
+   ]
+  },
+  {
+   "locale": "it",
+   "en_slug": "7-days-morocco-beach-relaxing-marrakech-read-city-plus-atlas-mountain-fresh-air",
+   "field": "included",
+   "replace": [
+    [
+     "x cene e 6 colazioni",
+     "Cene secondo il programma e 6 colazioni"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "tour-from-casablanca-morocco-city-to-city-13days-12nights",
+   "field": "itinerary",
+   "replace": [
+    [
+     "20mi to Marrakech airport",
+     "20 min to Marrakech airport"
+    ]
+   ]
+  },
+  {
+   "locale": "it",
+   "en_slug": "tour-from-casablanca-morocco-city-to-city-13days-12nights",
+   "field": "itinerary",
+   "replace": [
+    [
+     "20mi per",
+     "20 min per"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "2-days-fez-to-marrakech-via-erg-chebbi-sahara-desert-tour",
+   "field": "itinerary",
+   "replace": [
+    [
+     "sund dunes",
+     "sand dunes"
+    ],
+    [
+     "attempt to sing alone",
+     "attempt to sing along"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "2-days-fez-to-marrakech-via-erg-chebbi-sahara-desert-tour",
+   "field": "included",
+   "replace": [
+    [
+     "1 diner &",
+     "1 dinner &"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "6-days-tour-from-marrakech-the-real-sahara-desert-safaris-gold-sand-dunes-by-camel-riding",
+   "field": "itinerary",
+   "replace": [
+    [
+     "Enesco",
+     "UNESCO"
+    ],
+    [
+     "Erg Chehbi",
+     "Erg Chebbi"
+    ],
+    [
+     "meant tea",
+     "mint tea"
+    ],
+    [
+     "after the sunshine",
+     "after sunrise"
+    ],
+    [
+     "trough our website",
+     "through our website"
+    ],
+    [
+     "a honest option",
+     "a good option"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "5-days-dades-valley-trek",
+   "field": "itinerary",
+   "replace": [
+    [
+     "Enesco",
+     "UNESCO"
+    ],
+    [
+     "Erg Chehbi",
+     "Erg Chebbi"
+    ],
+    [
+     "meant tea",
+     "mint tea"
+    ],
+    [
+     "after the sunshine",
+     "after sunrise"
+    ],
+    [
+     "trough our website",
+     "through our website"
+    ],
+    [
+     "a honest option",
+     "a good option"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "6-days-roses-valley-trek",
+   "field": "summary",
+   "replace": [
+    [
+     "De Jemma el Fna",
+     "Jemaa el-Fna"
+    ],
+    [
+     "medina’s and souks",
+     "medinas and souks"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "6-days-roses-valley-trek",
+   "field": "itinerary",
+   "replace": [
+    [
+     "high atals mountains",
+     "the High Atlas mountains"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "6-days-roses-valley-trek",
+   "field": "packing",
+   "replace": [
+    [
+     "Goves",
+     "Gloves"
+    ]
+   ]
+  },
+  {
+   "locale": "en",
+   "en_slug": "6-days-mt-toubkal-sahara-desert-adventure",
+   "field": "itinerary",
+   "replace": [
+    [
+     "Mouly Brahim",
+     "Moulay Brahim"
+    ]
+   ]
+  }
+ ]
+}
