@@ -144,16 +144,17 @@ export function MobileBookBar({ tour, lang, trip }: { tour: TourDetail; lang: Lo
   const { pricing } = tour;
   return (
     <div data-mobile-bar className="fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-4 border-t border-line bg-white/95 px-4 py-3 backdrop-blur lg:hidden">
-      <p className="text-xs text-muted">
-        {pricing.mode === "tiers" && pricing.from_price ? (
-          <>
-            {trip.priceFrom} <span className="text-lg font-semibold text-navy">{formatPrice(pricing.from_price, pricing.currency, lang)}</span>
-            <span className="block">{trip.perPerson}</span>
-          </>
-        ) : (
-          <span className="text-sm font-semibold text-navy">{trip.onRequest}</span>
-        )}
-      </p>
+      {pricing.mode === "tiers" && pricing.from_price ? (
+        <a href="#prices" className="text-xs text-muted">
+          {trip.priceFrom} <span className="text-lg font-semibold text-navy">{formatPrice(pricing.from_price, pricing.currency, lang)}</span>
+          <span className="block">{trip.perPerson}</span>
+          {pricing.tiers.filter((t) => t.price_per_person !== null).length > 1 && (
+            <span className="block font-semibold text-gold underline underline-offset-2">{trip.seePrices}</span>
+          )}
+        </a>
+      ) : (
+        <p className="text-sm font-semibold text-navy">{trip.onRequest}</p>
+      )}
       <Link href={bookHref(tour, lang)} className="btn-gold !px-5 !py-3">
         {trip.request}
       </Link>

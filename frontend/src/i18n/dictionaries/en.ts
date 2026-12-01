@@ -334,6 +334,7 @@ const en = {
     personsPlus: "{min}+ people",
     onRequest: "Price on request",
     priceNote: "Private trip. The price per person goes down as the group grows.",
+    seePrices: "See prices by group",
     request: "Request this trip",
     whatsapp: "Ask on WhatsApp",
     facts: {

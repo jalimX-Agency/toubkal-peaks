@@ -336,6 +336,7 @@ const pl: Dictionary = {
     personsPlus: "Osoby: {min}+",
     onRequest: "Cena na zapytanie",
     priceNote: "Wycieczka prywatna. Im większa grupa, tym niższa cena za osobę.",
+    seePrices: "Zobacz ceny dla grup",
     request: "Zapytaj o wycieczkę",
     whatsapp: "Zapytaj na WhatsApp",
     facts: {

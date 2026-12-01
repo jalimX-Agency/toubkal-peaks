@@ -66,6 +66,10 @@ export function TripPage({ tour, lang, dict }: { tour: TourDetail; lang: Locale;
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-12 md:px-8 md:py-16 lg:grid-cols-12 lg:gap-14">
         <div className="space-y-14 lg:col-span-8">
           <Facts tour={tour} trip={dict.trip} />
+          {/* phones: the side column is hidden, so the prices per group size come here, before the programme */}
+          <section id="prices" aria-label={dict.trip.pricePerPerson} className="scroll-mt-24 lg:hidden">
+            <PriceCard tour={tour} lang={lang} trip={dict.trip} />
+          </section>
           <Highlights tour={tour} trip={dict.trip} />
           <AltitudeProfile tour={tour} trip={dict.trip} camps={dict.ruler.camps} />
           <Itinerary tour={tour} trip={dict.trip} />
