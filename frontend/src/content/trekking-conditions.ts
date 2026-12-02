@@ -180,6 +180,38 @@ const trekkingConditionsRaw: PartialLocales<TrekkingConditions> = {
     acceptRequired: "Aby wysłać zapytanie, zaakceptuj warunki trekkingu.",
     read: "Przeczytaj warunki trekkingu na Toubkal",
   },
+  sv: {
+    title: "Viktig information: villkor för vandring till Toubkal",
+    intro: "Läs följande information noggrant innan du bekräftar din bokning av vandringen till Toubkal.",
+    sections: [
+      {
+        heading: "Väderförhållanden och säkerhet",
+        body: [
+          "Att nå toppen av Toubkal (4 167 m) kan inte garanteras.",
+          "Vädret i Höga Atlas kan förändras oväntat. Vid oväder, kraftigt snöfall, hård vind eller andra osäkra förhållanden kan de lokala myndigheterna besluta att stänga vandringsllederna, bland annat:",
+        ],
+        list: ["Leden mellan Imlil och Toubkal-bergsstugan.", "Leden mellan Toubkal-bergsstugan och toppen av Toubkal."],
+      },
+      {
+        heading: "Säkerheten först",
+        body: ["Våra gästers, guiders och medarbetares säkerhet är alltid vår högsta prioritet. Vi respekterar strikt alla beslut och anvisningar från de lokala myndigheterna."],
+      },
+      {
+        heading: "Alternativ resrutt och återbetalning",
+        body: [
+          "Om vädret försämras eller myndigheterna stänger någon av dessa rutter förbehåller vi oss rätten att ändra den ursprungliga resplanen och ordna en alternativ vandring eller aktivitet, beroende på väder och säkerhet.",
+          "Observera att det kan bli omöjligt att nå bergsstugan eller toppen av skäl som vi inte råder över. Sådana omständigheter ger inte automatiskt deltagarna rätt till återbetalning. Ingen återbetalning sker enbart på grund av dåligt väder, officiella avstängningar av leder eller att toppen inte kan nås.",
+        ],
+      },
+      {
+        heading: "Bekräftelse av överenskommelse",
+        body: ["Genom att bekräfta din bokning intygar du att du har läst, förstått och godtagit dessa vandringsvillkor."],
+      },
+    ],
+    accept: "Jag har läst och godtar villkoren för vandring till Toubkal.",
+    acceptRequired: "Godkänn vandringsvillkoren för att skicka din förfrågan.",
+    read: "Läs villkoren för vandring till Toubkal",
+  },
   de: {
     title: "Wichtige Informationen: Bedingungen für die Toubkal-Trekkingtour",
     intro: "Bitte lesen Sie die folgenden Informationen sorgfältig, bevor Sie Ihre Toubkal-Trekkingtour verbindlich buchen.",

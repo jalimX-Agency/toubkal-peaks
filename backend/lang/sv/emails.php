@@ -1,0 +1,51 @@
+<?php
+
+// Customer emails (the language of the booking). Team emails stay in English.
+
+return [
+    'team' => 'Teamet på Toubkal Peaks',
+    'questions' => 'Har du någon fråga? Svara bara på det här mejlet eller skriv till oss på WhatsApp.',
+    'labels' => [
+        'reference' => 'Referens',
+        'trip' => 'Resa',
+        'date' => 'Startdatum',
+        'travellers' => 'Resenärer',
+        'estimate' => 'Beräknat pris',
+    ],
+    'custom_trip' => 'Skräddarsydd resa',
+    'no_date' => 'Inte bestämt ännu',
+    'adults' => '{1} :count vuxen|[2,*] :count vuxna',
+    'children' => '{1} :count barn|[2,*] :count barn',
+    'estimate_value' => ':total (:per per person, bekräftas senare)',
+    'quote' => 'Vi skickar dig en personlig offert.',
+    'received' => [
+        'subject' => 'Vi har tagit emot din förfrågan :reference',
+        'preheader' => 'Vi svarar inom 24 timmar med tillgänglighet och slutpris.',
+        'eyebrow' => 'Bokningsförfrågan',
+        'title' => 'Tack, :name',
+        'intro' => 'Vi har tagit emot din förfrågan. En i vårt team kontrollerar tillgängligheten och svarar inom 24 timmar med slutpriset. Inget dras från dig i det här skedet.',
+        'next' => 'Så här går det vidare',
+        'step1' => 'Vi kontrollerar tillgängligheten och skickar dig slutpriset, vanligtvis inom 24 timmar.',
+        'step2' => 'För att säkra dina datum betalar du en handpenning när vi har bekräftat (PayPal, Wise eller banköverföring): vi skickar dig beloppet och uppgifterna. Den dras av från totalpriset.',
+        'step3' => 'Vi förbereder din resa och skickar dig alla praktiska detaljer.',
+    ],
+    'confirmed' => [
+        'intro_no_deposit' => 'Vi har bekräftat tillgängligheten för din resa. Vi hör av oss inom kort med nästa steg.',
+        'subject' => 'Din resa är tillgänglig: :reference',
+        'preheader' => 'Säkra dina datum med en handpenning på :deposit: PayPal, Wise eller banköverföring.',
+        'eyebrow' => 'Tillgänglighet bekräftad',
+        'title' => 'Goda nyheter, :name: din resa är tillgänglig',
+        'intro' => 'Vi har bekräftat tillgängligheten för din resa. För att säkra dina datum ber vi dig betala en handpenning på :deposit. Du kan betala med PayPal, Wise eller banköverföring: välj det som passar dig bäst.',
+        'button' => 'Betala handpenningen på :deposit med PayPal',
+        'note' => 'Skriv din referens :reference i betalningsmeddelandet (eller i överföringens meddelandefält). Handpenningen dras av från totalpriset. Så fort vi har fått den bekräftar vi din bokning och skickar dig detaljerna om din resa.',
+        'wise_title' => 'Eller betala med Wise',
+        'wise_button' => 'Betala handpenningen på :deposit med Wise',
+        'wise_note' => 'Öppna betalningssidan hos Wise (eller skanna koden med mobilen) och skriv din referens :reference i meddelandet.',
+        'bank_title' => 'Eller betala via banköverföring',
+        'bank_intro' => 'Använd de här uppgifterna och skriv din referens :reference i överföringens meddelandefält.',
+        'bank_note' => 'Det här kontot förs i marockanska dirham (MAD): din bank kan växla om beloppet och ta ut egna avgifter.',
+        'bank_labels' => ['bank' => 'Bank', 'holder' => 'Kontoinnehavare', 'currency' => 'Kontovaluta', 'iban' => 'IBAN', 'swift' => 'SWIFT / BIC'],
+        'other' => 'Vill du hellre betala på ett annat sätt? Svara på det här mejlet så hittar vi en lösning.',
+    ],
+    'deposit_link' => 'Länk till handpenning via PayPal',
+];

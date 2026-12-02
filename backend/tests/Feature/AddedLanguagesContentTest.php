@@ -16,6 +16,7 @@ class AddedLanguagesContentTest extends TestCase
 
     #[\PHPUnit\Framework\Attributes\TestWith(['it'])]
     #[\PHPUnit\Framework\Attributes\TestWith(['pl'])]
+    #[\PHPUnit\Framework\Attributes\TestWith(['sv'])]
     public function test_every_translated_trip_finds_its_trip_by_the_english_address(string $locale): void
     {
         $file = json_decode(file_get_contents(database_path("data/translations/{$locale}.json")), true);
@@ -33,6 +34,7 @@ class AddedLanguagesContentTest extends TestCase
 
     #[\PHPUnit\Framework\Attributes\TestWith(['it'])]
     #[\PHPUnit\Framework\Attributes\TestWith(['pl'])]
+    #[\PHPUnit\Framework\Attributes\TestWith(['sv'])]
     public function test_a_new_language_is_added_to_the_existing_team_and_article_without_touching_the_others(string $locale): void
     {
         Storage::fake('public');
