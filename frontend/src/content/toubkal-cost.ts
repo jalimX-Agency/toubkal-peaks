@@ -59,6 +59,15 @@ export const toubkalCost: Record<Locale, { heading: string; intro: string; trip:
     a: "Nasze prywatne wejścia z przewodnikiem kosztują od {price} za osobę ({trip}). To cena dla największych grup; dla jednej lub dwóch osób jest wyższa. Strona wycieczki podaje cenę dla każdej wielkości grupy.",
     season: "Czytaj dalej: kiedy najlepiej wejść na Toubkal, miesiąc po miesiącu",
   },
+  no: {
+    heading: "Hva koster det å bestige Toubkal?",
+    intro: "Hos oss starter en privat, guidet bestigning på {price} per person. Det er prisen for de største gruppene: jo færre dere er, desto høyere blir prisen per person. Hver turside viser prisen for alle gruppestørrelser og hva som er inkludert.",
+    trip: "Privat, guidet bestigning", days: "Dager", from: "Fra, per person",
+    note: "Priser per person for en privat tur, hentet fra tursidene våre.",
+    q: "Hva koster det å bestige Toubkal med guide?",
+    a: "De private, guidede bestigningene våre starter på {price} per person ({trip}). Dette er prisen for de største gruppene; den er høyere for én eller to personer. Tursiden viser prisen for hver gruppestørrelse.",
+    season: "Les videre: den beste tiden å bestige Toubkal, måned for måned",
+  },
   sv: {
     heading: "Vad kostar det att bestiga Toubkal?",
     intro: "Hos oss kostar en privat guidad bestigning från {price} per person. Det är priset för de största grupperna: ju färre ni är, desto högre blir priset per person. Varje resesida visar priset för varje gruppstorlek och vad som ingår.",

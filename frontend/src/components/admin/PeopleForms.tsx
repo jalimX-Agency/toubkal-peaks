@@ -15,6 +15,7 @@ const LOCALES: { code: AdminLocale; label: string }[] = [
   { code: "it", label: "Italiano" },
   { code: "pl", label: "Polski" },
   { code: "sv", label: "Svenska" },
+  { code: "no", label: "Norsk" },
 ];
 
 /** The people of the page, in their order. Moving, hiding and deleting show at once; the server follows. */

@@ -136,9 +136,10 @@ class BlogTest extends TestCase
     public function test_the_import_adds_the_first_article_once_and_keeps_admin_edits(): void
     {
         $this->artisan('toubkal:import-blog')->assertSuccessful();
+        $articles = BlogPost::count();
         $post = BlogPost::firstWhere('slug', 'best-time-to-climb-mount-toubkal');
         $this->assertNotNull($post);
-        $this->assertSame(['en', 'fr', 'es', 'de', 'it', 'pl', 'sv'], $post->locales());
+        $this->assertSame(['en', 'fr', 'es', 'de', 'it', 'pl', 'sv', 'no'], $post->locales());
         $this->assertStringContainsString('class="gx-months"', $post->content['fr']);
         $this->assertSame(12, substr_count($post->content['de'], '<li class="is-'));
         $this->assertSame('toubkal', $post->category);
@@ -147,7 +148,7 @@ class BlogTest extends TestCase
         $post->update(['title' => ['en' => 'Edited in the admin'] + $post->title]);
         $this->artisan('toubkal:import-blog')->assertSuccessful();
         $this->assertSame('Edited in the admin', $post->fresh()->title['en']);
-        $this->assertDatabaseCount('blog_posts', 1);
+        $this->assertDatabaseCount('blog_posts', $articles);
     }
 
     public function test_the_review_import_validates_dedupes_and_publishes(): void

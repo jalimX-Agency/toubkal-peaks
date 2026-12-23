@@ -180,6 +180,38 @@ const trekkingConditionsRaw: PartialLocales<TrekkingConditions> = {
     acceptRequired: "Aby wysłać zapytanie, zaakceptuj warunki trekkingu.",
     read: "Przeczytaj warunki trekkingu na Toubkal",
   },
+  no: {
+    title: "Viktig informasjon: vilkår for turer til Toubkal",
+    intro: "Les følgende informasjon nøye før du bekrefter bookingen av turen til Toubkal.",
+    sections: [
+      {
+        heading: "Værforhold og sikkerhet",
+        body: [
+          "Vi kan ikke garantere at du når toppen av Toubkal (4167 m).",
+          "Været i Høye Atlas kan endre seg uventet. Ved uvær, kraftig snøfall, sterk vind eller andre utrygge forhold kan de lokale myndighetene bestemme seg for å stenge stiene, blant annet:",
+        ],
+        list: ["Stien mellom Imlil og Toubkal-hytta.", "Stien mellom Toubkal-hytta og toppen av Toubkal."],
+      },
+      {
+        heading: "Sikkerheten først",
+        body: ["Sikkerheten til gjestene, guidene og de ansatte er alltid vår høyeste prioritet. Vi følger alle avgjørelser og pålegg fra de lokale myndighetene til punkt og prikke."],
+      },
+      {
+        heading: "Alternativt opplegg og refusjon",
+        body: [
+          "Hvis været blir dårligere eller myndighetene stenger en av disse rutene, forbeholder vi oss retten til å endre det opprinnelige opplegget og arrangere en alternativ fottur eller aktivitet, avhengig av værforhold og sikkerhet.",
+          "Vær klar over at det kan bli umulig å nå hytta eller toppen av grunner vi ikke rår over. Slike omstendigheter gir ikke automatisk deltakerne rett til refusjon. Det gis ingen refusjon utelukkende på grunn av dårlig vær, offisielt stengte stier eller fordi toppen ikke kunne nås.",
+        ],
+      },
+      {
+        heading: "Bekreftelse",
+        body: ["Ved å bekrefte bookingen erklærer du at du har lest, forstått og godtatt disse vilkårene."],
+      },
+    ],
+    accept: "Jeg har lest og godtar vilkårene for turer til Toubkal.",
+    acceptRequired: "Du må godta vilkårene for å sende forespørselen.",
+    read: "Les vilkårene for turer til Toubkal",
+  },
   sv: {
     title: "Viktig information: villkor för vandring till Toubkal",
     intro: "Läs följande information noggrant innan du bekräftar din bokning av vandringen till Toubkal.",

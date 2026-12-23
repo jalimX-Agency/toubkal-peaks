@@ -21,6 +21,18 @@ const activitiesRaw: RawPlace[] = [
         highlights: ["Mount Toubkal, the summit of North Africa", "Berber villages and valleys of the High Atlas", "Remote massifs: M’Goun, Saghro, Sirwa", "Mules carry the luggage"],
         bestTime: "April to June and September to October in the High Atlas; Saghro and the southern slopes are best in winter.",
       },
+      no: {
+        name: "Fotturer og vandring",
+        title: "Fotturer og vandring i Atlasfjellene",
+        description: "Fotturer i Marokko med lokale guider: Toubkal, dalene i Atlas og berberlandsbyene, M’Goun, Saghro og Sirwa, fra dagsturer til ukelange turer med muldyr.",
+        lead: "Fra en dagstur ovenfor Imlil til en uke på tvers av Atlas: å gå er den beste måten å møte fjellene og berberlandsbyene som lever der.",
+        body: [
+          "Turene våre spenner fra den klassiske bestigningen av Toubkal til stille daler som Azzaden, Ait Bougmez og Rosedalen, og til massivene M’Goun, Saghro og Sirwa. Dagene formes etter ditt tempo, med 4 til 7 timers gange på muldyrstier.",
+          "Muldyr bærer bagasjen, så du går bare med dagstursekk. Nettene tilbringes i gjestehus i landsbyene, på fjellhytter eller i telt, med måltider laget av teamet.",
+        ],
+        highlights: ["Toubkal, Nord-Afrikas høyeste topp", "Berberlandsbyer og daler i Høye Atlas", "Avsidesliggende massiver: M’Goun, Saghro, Sirwa", "Muldyr bærer bagasjen"],
+        bestTime: "April til juni og september til oktober i Høye Atlas; Saghro og de sørlige skråningene er best om vinteren.",
+      },
       sv: {
         name: "Trekking & vandring",
         title: "Trekking och vandring i Atlasbergen",
@@ -111,6 +123,18 @@ const activitiesRaw: RawPlace[] = [
         ],
         highlights: ["The Tizi n’Tamatert pass (2,279 m)", "Descent through the Imnane valley", "Quality bike and helmet provided", "Local mountain biking guide"],
         bestTime: "March to May and September to November; summer middays are hot, and snow can close the high tracks in winter.",
+      },
+      no: {
+        name: "Terrengsykling",
+        title: "Terrengsykling i Høye Atlas",
+        description: "Terrengsykling i Marokko fra Marrakech: fjellpass og dalveier i Atlas, berberlandsbyer, gode sykler og hjelmer, og en lokal sykkelguide.",
+        lead: "Fjellpass, dalveier og berberlandsbyer: Høye Atlas rundt Imlil er en fantastisk lekeplass for terrengsyklister.",
+        body: [
+          "Dagsturen vår går fra Imlil opp til passet Tizi n’Tamatert (2279 m) og ned Imnane-dalen til Asni, med piknik ved elven underveis. Ruten passer for syklister i god form som er vant til lange stigninger og ujevne veier.",
+          "Vi stiller med gode terrengsykler og hjelmer, en lokal sykkelguide og privat bil til transporten, og vi kan lage lengre turer på forespørsel.",
+        ],
+        highlights: ["Passet Tizi n’Tamatert (2279 m)", "Nedkjøring gjennom Imnane-dalen", "God sykkel og hjelm inkludert", "Lokal guide for terrengsykling"],
+        bestTime: "Mars til mai og september til november; det er varmt midt på dagen om sommeren, og snø kan stenge de høye veiene om vinteren.",
       },
       sv: {
         name: "Mountainbike",
@@ -203,6 +227,18 @@ const activitiesRaw: RawPlace[] = [
         highlights: ["Tracks through the Atlas foothills", "Berber villages and mountain views", "Horses chosen for your level", "Can be combined with other trips"],
         bestTime: "October to May; in summer, rides are best early in the day.",
       },
+      no: {
+        name: "Ridning",
+        title: "Ridning ved foten av Atlas",
+        description: "Ridning nær Marrakech: turer på stier ved foten av Atlas og gjennom berberlandsbyer, med lokal guide og hester tilpasset nivået ditt.",
+        lead: "Stier ved foten av Atlas, landsbyer og vid utsikt mot fjellene: en dag på hesteryggen er en annerledes måte å legge Marrakech bak seg på.",
+        body: [
+          "Rideturen følger landeveier og stier mellom åkrer, olivenlunder og berberlandsbyer, med Høye Atlas i horisonten. Fortell oss om erfaringen din når du bestiller: hestene og ruten velges etter nivået ditt.",
+          "Ridning kan også kombineres med en fottur, et opphold i fjellet eller en ridetur på stranden i Essaouira.",
+        ],
+        highlights: ["Stier ved foten av Atlas", "Berberlandsbyer og fjellutsikt", "Hester valgt etter nivået ditt", "Kan kombineres med andre turer"],
+        bestTime: "Oktober til mai; om sommeren er det best å ri tidlig på dagen.",
+      },
       sv: {
         name: "Ridning",
         title: "Ridning i Atlas förberg",
@@ -294,6 +330,18 @@ const activitiesRaw: RawPlace[] = [
         highlights: ["Sunset ride in the Agafay desert", "The dunes of Merzouga and Erg Chegaga", "Berber cameleers at a gentle pace", "Nights in desert camps"],
         bestTime: "October to April; nights are cold in midwinter and the summer heat is extreme.",
       },
+      no: {
+        name: "Kamelturer",
+        title: "Kamelturer og netter i ørkenen",
+        description: "Kamelturer i Marokko: en ridetur ved solnedgang i Agafay-ørkenen nær Marrakech, eller sanddynene i Merzouga, Zagora og Erg Chegaga med en natt i ørkenleir.",
+        lead: "Å ri på kamel inn i sanddynene sent på ettermiddagen og deretter sove i en leir under stjernene: ørkenopplevelsen alle drømmer om.",
+        body: [
+          "Nær Marrakech byr den steinete Agafay-ørkenen på en kameltur og middag ved solnedgang innen en times kjøring. For ekte sanddyner i Sahara bør du sette av to til fire dager for å nå Zagora, Erg Chegaga eller de gylne dynene i Merzouga.",
+          "Kamelene ledes av berbiske kameldrivere i rolig tempo, så du trenger ingen erfaring. I leirene sover du i telt med senger, med middag rundt bålet.",
+        ],
+        highlights: ["Kameltur ved solnedgang i Agafay-ørkenen", "Sanddynene i Merzouga og Erg Chegaga", "Berbiske kameldrivere i rolig tempo", "Netter i ørkenleir"],
+        bestTime: "Oktober til april; nettene er kalde midt på vinteren, og sommervarmen er ekstrem.",
+      },
       sv: {
         name: "Kameltrekking",
         title: "Kameltrekking och nätter i öknen",
@@ -384,6 +432,18 @@ const activitiesRaw: RawPlace[] = [
         ],
         highlights: ["The slopes of Oukaïmeden", "Ski touring in the Toubkal massif", "Mountain refuges in winter", "Programme adapted to the snow"],
         bestTime: "January to March, depending on the snow.",
+      },
+      no: {
+        name: "Ski og topptur på ski",
+        title: "Ski og toppturer på ski i Høye Atlas",
+        description: "Ski i Marokko: bakkene i Oukaïmeden nær Marrakech og toppturer på ski i Toubkal-massivet, med lokale guider, fra januar til mars avhengig av snøen.",
+        lead: "Ja, du kan gå på ski i Marokko: om vinteren er Høye Atlas ovenfor Marrakech dekket av snø, fra bakkene i Oukaïmeden til de høye toppene i Toubkal-massivet.",
+        body: [
+          "Oukaïmeden, omtrent 75 km fra Marrakech, er Marokkos viktigste skiområde, med bakker som når over 3000 m. For erfarne skiløpere binder toppturer i Toubkal-massivet sammen hytter, skar og topper i et landskap få ser om vinteren.",
+          "Snøforholdene varierer fra år til år, så vi bekrefter programmet med deg kort tid før avreise og tilpasser det til snøen og været.",
+        ],
+        highlights: ["Bakkene i Oukaïmeden", "Toppturer på ski i Toubkal-massivet", "Fjellhytter om vinteren", "Program tilpasset snøen"],
+        bestTime: "Januar til mars, avhengig av snøen.",
       },
       sv: {
         name: "Skidåkning & toppturer",

@@ -438,6 +438,89 @@ const toubkalGuideRaw: PartialLocales<GuidePage> = {
     ],
     cta: { title: "Chcesz wejść na Toubkal?", text: "Wybierz wejście dwu- lub trzydniowe albo dłuższy trekking wokół masywu. Organizujemy przewodnika, muły, schronisko i Twój transfer z Marrakeszu.", button: "Zobacz trekkingi na Toubkal" },
   },
+  no: {
+    title: "Guide til bestigning av Toubkal: rute, sesonger og praktiske råd",
+    description: "Slik bestiger du Toubkal (4167 m): den klassiske ruten fra Imlil, to eller tre dager, beste sesong, vanskelighetsgrad og høyde, guider og fjellhytter, og hva du bør pakke.",
+    eyebrow: "Guide",
+    lead: "Alt du trenger for å forberede bestigningen av Nord-Afrikas høyeste fjell: ruten fra Imlil, hvor mange dager du bør sette av, når du bør reise, hvor krevende det er og hva du bør ta med.",
+    facts: [
+      { label: "Toppen", value: "4167 m" },
+      { label: "Start", value: "Imlil, 1740 m" },
+      { label: "Fjellhytta", value: "3207 m" },
+      { label: "Klassisk tur", value: "2 dager" },
+      { label: "Beste sesonger", value: "Apr.–juni, sep.–okt." },
+      { label: "Guide", value: "Autorisert guide påkrevd" },
+    ],
+    sections: [
+      {
+        heading: "Toubkal i korte trekk",
+        body: [
+          "Jbel Toubkal rager 4167 m over havet i Toubkal nasjonalpark, omtrent 65 km sør for Marrakech. Det er det høyeste fjellet i Atlas og i Nord-Afrika, og et av de mest givende høyfjellene du kan bestige uten tekniske ferdigheter.",
+          "Turen starter i Imlil, en berberlandsby på 1740 m, omtrent halvannen times kjøring fra Marrakech. Derfra går en muldyrsti opp Mizane-dalen til hyttene under toppen, og en steinete sti fører videre helt opp.",
+        ],
+      },
+      {
+        heading: "Den klassiske ruten, dag for dag",
+        body: [
+          "Dag 1, fra Imlil til fjellhytta (omtrent 12 km, +1450 m, 5–6 timers gange): stien går forbi Aroumd, krysser elvesletten og stiger til helligdommen Sidi Chamharouch (2350 m), et fint sted for en myntete. Deretter går det jevnt oppover til Toubkal-hytta på 3207 m, der du overnatter. Muldyr bærer bagasjen.",
+          "Dag 2, toppen og nedstigningen (omtrent 3–4 timer opp, deretter 5–6 timer ned til Imlil): starten er tidlig, ofte rundt klokken 4 eller 5, for å nå toppen rundt soloppgang. Stien går opp en steinur til et skar og følger så ryggen til metallpyramiden på toppen. På en klar dag strekker utsikten seg fra Sahara til slettene mot Atlanterhavet. Deretter går du ned igjen til Imlil.",
+        ],
+      },
+      {
+        heading: "To dager, tre dager eller mer?",
+        body: [
+          "To dager er den klassiske turen og passer for folk i god form. Den andre dagen er lang: rundt 10 timers gange med mer enn 900 m stigning og over 2400 m nedstigning.",
+          "Tre dager gir kroppen mer tid til å venne seg til høyden: du kan sove den første natten lavere nede, i Imlil eller Aroumd, eller ta en ekstra natt på hytta etter toppen. Det er det beste valget for den første erfaringen i høyden, for familier og om vinteren.",
+          "Lengre turer kombinerer Toubkal med dalene rundt, som Azzaden-dalen eller Ouanoukrim-toppene, og gjør bestigningen til en del av en reise gjennom berberlandsbyer.",
+        ],
+      },
+      {
+        heading: "Når bør du bestige Toubkal?",
+        body: [
+          "April til juni og september til oktober er de beste månedene: milde temperaturer, lite eller ingen snø på stien og lange dager.",
+          "I juli og august er dalene varme, men toppen er fortsatt kjølig; tordenvær om ettermiddagen er mulig, så start tidlig.",
+          "Fra desember til mars er fjellet dekket av snø. Da blir Toubkal en vinterbestigning som krever stegjern, isøks og litt fjellerfaring, med kuldegrader om natten på hytta. Det er vakkert, men sett av en ekstra dag og følg guidens avgjørelser om været.",
+        ],
+      },
+      {
+        heading: "Hvor krevende er det? Form og høyde",
+        body: [
+          "Om sommeren er turen ikke teknisk, men den er fysisk krevende: lange dager på steinete stier og en bratt steinur nær toppen. Hvis du kan gå 6 til 8 timer i fjellet, kan du bestige Toubkal.",
+          "Over 3000 m merker mange høyden: hodepine, kortpustethet, dårlig søvn eller manglende matlyst. Gå sakte, drikk mye og si fra til guiden om hvordan du føler deg. Hvis symptomene blir verre, er det å gå ned som hjelper; et tredagersprogram reduserer risikoen mye.",
+        ],
+      },
+      {
+        heading: "Guider, muldyr og fjellhytter",
+        body: [
+          "En autorisert fjellguide er påkrevd for å bestige Toubkal. Guiden kjenner ruten i alle årstider, bestemmer tempoet, følger med på været og hvordan gruppen har det, og deler livet i fjellandsbyene med deg underveis.",
+          "Muldyrdrivere og muldyrene deres bærer bagasje, mat og utstyr fra Imlil til hytta, så du går bare med dagstursekk. På hytta sover du på sovesal, med middag og frokost laget der.",
+        ],
+      },
+      {
+        heading: "Hva du bør pakke",
+        body: ["Selv om sommeren er netter og tidlige morgener kalde på hytta og på toppen. Pakk lett, med flere lag:"],
+        list: [
+          "Innagåtte fjellstøvler med godt grep",
+          "Varme lag: fleece, dunjakke, lue og hansker",
+          "Vann- og vindtett jakke",
+          "Solbriller, solkrem og solhatt",
+          "Hodelykt til den tidlige starten mot toppen",
+          "Vannflaske (1,5–2 liter) og snacks",
+          "Lakenpose til hytta; staver er til god hjelp på vei ned",
+          "Om vinteren: stegjern, isøks og gamasjer (guiden gir deg råd)",
+        ],
+      },
+    ],
+    faqTitle: "Spørsmål om å bestige Toubkal",
+    faq: [
+      { q: "Kan en nybegynner bestige Toubkal?", a: "Ja, om sommeren, hvis du er i god form og vant til lange turer. Det er en fottur, ikke klatring. Et tredagersprogram anbefales første gang du er i høyden." },
+      { q: "Trenger jeg guide for å bestige Toubkal?", a: "Ja. En autorisert fjellguide er påkrevd for bestigningen, og guiden ordner også muldyr, hytte og måltider." },
+      { q: "Hvor lang tid tar det å bestige Toubkal?", a: "To dager for den klassiske turen fra Imlil: omtrent 5–6 timer til hytta den første dagen, deretter toppen og nedstigningen til Imlil den andre." },
+      { q: "Kan jeg bestige Toubkal om vinteren?", a: "Ja, fra desember til mars, som en alpin vinterbestigning med stegjern og isøks. Litt erfaring anbefales, og programmet avhenger av snøen og været." },
+      { q: "Hvor sover man på turen til Toubkal?", a: "På Toubkal-hytta (3207 m), på sovesal med måltider inkludert. Før eller etter turen kan du bo i Imlil, på Riad Berber Towers." },
+    ],
+    cta: { title: "Klar for å bestige Toubkal?", text: "Velg en tur på to eller tre dager, eller en lengre fottur rundt massivet. Vi ordner guide, muldyr, fjellhytte og transport fra Marrakech.", button: "Se turene til Toubkal" },
+  },
   sv: {
     title: "Guide för bestigning av Toubkal: rutt, årstider och praktiska råd",
     description: "Så bestiger du Toubkal (4 167 m): den klassiska rutten från Imlil, två eller tre dagar, bästa årstid, svårighetsgrad och höjd, guider och bergsstugor samt vad du ska packa.",

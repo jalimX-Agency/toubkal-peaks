@@ -9,7 +9,7 @@ export const instant = false;
 
 export const metadata: Metadata = { title: "Blog" };
 
-const LOCALES = ["en", "fr", "es", "de", "it", "pl", "sv"] as const;
+const LOCALES = ["en", "fr", "es", "de", "it", "pl", "sv", "no"] as const;
 
 export default async function BlogAdminPage() {
   const { data: posts } = await adminApi<{ data: AdminBlogPost[] }>("/blog-posts");

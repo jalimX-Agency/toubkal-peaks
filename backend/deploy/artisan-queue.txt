@@ -48,7 +48,12 @@
 # ran: toubkal:apply-corrections --set=typos
 # ran: toubkal:revalidate
 # Then: Swedish, the 60 trips, the team bios and the blog article (only the missing language is added).
-toubkal:import-translations --locale=sv
-toubkal:import-team --add-locale=sv
-toubkal:import-blog --add-locale=sv
+# ran: toubkal:import-translations --locale=sv
+# ran: toubkal:import-team --add-locale=sv
+# ran: toubkal:import-blog --add-locale=sv
+# ran: toubkal:revalidate
+# Then: Norwegian, the 60 trips, the team bios and the two blog articles (only the missing language is added).
+toubkal:import-translations --locale=no
+toubkal:import-team --add-locale=no
+toubkal:import-blog --add-locale=no
 toubkal:revalidate

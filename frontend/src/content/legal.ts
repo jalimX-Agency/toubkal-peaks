@@ -153,6 +153,33 @@ const legalRaw: PartialLocales<{ notice: LegalPage; privacy: LegalPage }> = {
       ],
     },
   },
+  no: {
+    notice: {
+      title: "Juridisk informasjon",
+      description: "Utgiver, registrering og drift av nettstedet til Toubkal Peaks Travel.",
+      updated: "Sist oppdatert: oktober 2026",
+      sections: [
+        { heading: "Utgiver", body: ["Toubkal Peaks Travel, turoperatør med base i Marrakech, Marokko.", "E-post: info@toubkal-peaks.com · Telefon og WhatsApp: +212 670 414 623.", "Kontor: {address}, Marokko.", "Foretaksregistrering: {registration}."] },
+        { heading: "Drift", body: ["Nettsted: Vercel Inc. (vercel.com).", "Bookingsystem og database: 20i Ltd (20i.com).", "Bilder og medier: Cloudflare, Inc. (cloudflare.com)."] },
+        { heading: "Immaterielle rettigheter", body: ["Tekster, logo og kundens egne fotografier tilhører Toubkal Peaks Travel og kan ikke gjenbrukes uten skriftlig tillatelse.", "Noen landskapsbilder kommer fra Pexels og brukes i henhold til Pexels-lisensen."] },
+        { heading: "Priser og booking", body: ["Prisene som vises, er per person for private turer og kan endres. En bookingforespørsel sendt via nettstedet er ikke en bekreftet booking: ledighet og endelig pris bekreftes på e-post."] },
+      ],
+    },
+    privacy: {
+      title: "Personvernerklæring",
+      description: "Hvilke personopplysninger nettstedet til Toubkal Peaks Travel samler inn, hvorfor, og hvilke rettigheter du har.",
+      updated: "Sist oppdatert: oktober 2026",
+      sections: [
+        { heading: "Hvem er ansvarlig", body: ["Toubkal Peaks Travel, Marrakech, Marokko (info@toubkal-peaks.com) er ansvarlig for personopplysningene som samles inn på dette nettstedet.", "Foretaksregistrering: {registration}."] },
+        { heading: "Hva vi samler inn", body: ["Bare det du sender oss via booking- eller kontaktskjemaet: for- og etternavn, e-post, telefonnummer, land, ønskede datoer, antall reisende og meldingen din.", "Hvis du skriver til oss på WhatsApp eller e-post, mottar vi opplysningene du velger å dele der."] },
+        { heading: "Hvorfor vi bruker det", body: ["For å svare på forespørselen din, forberede reiseopplegg og pris, og organisere turen hvis du bestiller. Vi selger ikke opplysningene dine, og vi bruker dem ikke til reklame.", "Det rettslige grunnlaget er samtykket ditt når du sender skjemaet og, hvis du bestiller, oppfyllelsen av reiseavtalen."] },
+        { heading: "Hvem som mottar det", body: ["Teamet vårt og leverandørene som driver nettstedet for oss: Vercel (nettsted), 20i (bookingsystem og database), Resend (utsending av e-post) og Cloudflare (medier). De behandler opplysningene bare for å levere tjenesten sin.", "Noen av disse leverandørene holder til utenfor Marokko og EU; de bruker egnede sikkerhetstiltak for internasjonale overføringer."] },
+        { heading: "Hvor lenge vi lagrer det", body: ["Forespørsler som ikke blir til en booking, slettes etter 3 år. Bookingopplysninger lagres så lenge regnskaps- og skatteregler krever det."] },
+        { heading: "Informasjonskapsler", body: ["Vi bruker Google Analytics og måling fra Google Ads (informasjonskapsler og lignende teknologi) bare hvis du godtar det i banneret som vises ved første besøk. De forteller oss hvor mange som besøker nettstedet, fra hvilket land, hvilke sider de leser og om et besøk fører til en bookingforespørsel, slik at vi kan forbedre nettstedet og annonseringen vår. Google kan behandle disse opplysningene på servere utenfor EU. Uten samtykket ditt settes ingen informasjonskapsler for analyse eller annonsering, og ingenting sendes til Google. Du kan endre valget ditt når som helst med «Cookie-innstillinger» nederst på siden. Bookingskjemaene våre bruker også Cloudflare Turnstile, en sikkerhetssjekk som skiller mennesker fra automatiske programmer; den kjører bare når et skjema vises, og brukes ikke til annonsering. Uavhengig av dette valget teller nettstedet besøk og klikk på lenkene til WhatsApp, telefon og e-post anonymt for vår egen statistikk: bare siden, språket, enhetstypen, landet og typen kilde (for eksempel søkemotor eller annonse) lagres, uten informasjonskapsler, uten IP-adresse og uten noe som identifiserer deg."] },
+        { heading: "Dine rettigheter", body: ["Du kan be om innsyn i, retting eller sletting av opplysningene dine, eller protestere mot bruken av dem, ved å skrive til info@toubkal-peaks.com. Disse rettighetene følger av den marokkanske loven 09-08 (CNDP) og, for besøkende i EU, av GDPR. Du kan også klage til datatilsynsmyndigheten der du bor."] },
+      ],
+    },
+  },
   sv: {
     notice: {
       title: "Juridisk information",

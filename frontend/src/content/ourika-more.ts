@@ -81,6 +81,19 @@ export const ourikaMore: Record<Locale, PlaceMore> = {
       { q: "Kiedy lepiej unikać doliny Ourika?", a: "Podczas burz i silnych opadów, bo rzeka może szybko wezbrać. W letnie weekendy przy wodospadach jest też bardzo tłoczno." },
     ],
   },
+  no: {
+    sections: [
+      { heading: "Slik kommer du til Ourika-dalen fra Marrakech", body: ["Dalen begynner omtrent 35 km sør for Marrakech, og veien følger elven opp til Setti Fatma, omtrent 65 km fra byen. Regn med omtrent 1 time til de første landsbyene og 1,5 timer til Setti Fatma. Med privat bil kan du stoppe hvor du vil: et utsiktspunkt, et argankooperativ, et berberhus eller en kafé ved vannet."] },
+      { heading: "Fossene ved Setti Fatma: slik er turen", body: ["Setti Fatma ligger på omtrent 1500 m. Fra landsbyen krysser du elven på små gangbruer og går opp en steinete sti til den første fossen, omtrent 30 minutter unna. Ovenfor er stien brattere, med steiner der du må bruke hendene. Den første fossen passer for de fleste i god form; de høyere er for dem som er trygge i ujevnt terreng."], list: ["Bruk lukkede sko med godt grep: steinene er ofte våte", "Ta med vann, hodeplagg og et varmt plagg om vinteren", "Start om morgenen om sommeren og i helgene, når det blir mye folk på stien"] },
+      { heading: "Hva du kan se langs dalen", body: ["Tnine Ourika, ved inngangen til dalen, har ukentlig souk på mandager. Lenger opp klamrer leirlandsbyer seg til skråningene over terrasseåkrer og valnøttrær. Hvis du heller vil gå enn å se severdigheter, er nabodalene og landsbyene ovenfor veien langt roligere enn fossene."] },
+    ],
+    faq: [
+      { q: "Hvor langt er det fra Marrakech til Ourika-dalen?", a: "Dalen begynner omtrent 35 km sør for Marrakech, omtrent 1 times kjøring. Setti Fatma, innerst i dalen, ligger omtrent 65 km unna, eller omtrent 1,5 timer." },
+      { q: "Hvor lang tid tar turen til Ourika-fossene?", a: "Omtrent 30 minutter fra Setti Fatma til den første fossen, på en steinete sti. De høyere fossene tar lengre tid og krever litt klyving." },
+      { q: "Er én dag nok for Ourika-dalen?", a: "Ja. En dagstur fra Marrakech gir tid til en berberlandsby, den første fossen og lunsj ved elven. Bli lenger hvis du vil gå mellom landsbyene." },
+      { q: "Når bør du unngå Ourika-dalen?", a: "Ved uvær eller kraftig regn, fordi elven kan stige raskt. I helgene om sommeren er det også svært mye folk rundt fossene." },
+    ],
+  },
   sv: {
     sections: [
       { heading: "Så tar du dig till Ourikadalen från Marrakech", body: ["Dalen börjar cirka 35 km söder om Marrakech och vägen följer floden upp till Setti Fatma, cirka 65 km från staden. Räkna med ungefär 1 timme till de första byarna och 1,5 timme till Setti Fatma. Med privat bil stannar du där du vill: vid en utsiktsplats, ett argankooperativ, ett berbiskt hem eller ett kafé vid vattnet."] },
