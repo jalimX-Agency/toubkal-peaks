@@ -16,6 +16,7 @@ const LOCALES: { code: AdminLocale; label: string }[] = [
   { code: "pl", label: "Polski" },
   { code: "sv", label: "Svenska" },
   { code: "no", label: "Norsk" },
+  { code: "da", label: "Dansk" },
 ];
 const MAX_BYTES = 2 * 1024 * 1024;
 const RECOMMENDED = 6;

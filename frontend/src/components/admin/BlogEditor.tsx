@@ -17,6 +17,7 @@ const LOCALES: { code: AdminLocale; label: string }[] = [
   { code: "pl", label: "Polski" },
   { code: "sv", label: "Svenska" },
   { code: "no", label: "Norsk" },
+  { code: "da", label: "Dansk" },
 ];
 
 const CATEGORY_LABELS: Record<string, string> = { toubkal: "Toubkal", atlas: "Atlas Mountains", desert: "Sahara", cities: "Imperial cities", practical: "Practical tips" };
@@ -27,6 +28,7 @@ const WORDS: Record<AdminLocale, { short: string; tip: string; note: string; faq
   fr: { short: "En bref", tip: "Le conseil de nos guides", note: "Bon à savoir", faq: "Questions fréquentes", enquire: "Préparer mon voyage", trip: "Voir le voyage →" },
   es: { short: "En resumen", tip: "El consejo de nuestros guías", note: "Bueno saber", faq: "Preguntas frecuentes", enquire: "Preparar mi viaje", trip: "Ver el viaje →" },
   de: { short: "Kurz gesagt", tip: "Tipp unserer Guides", note: "Gut zu wissen", faq: "Häufige Fragen", enquire: "Reise planen", trip: "Zur Reise →" },
+  da: { short: "Kort fortalt", tip: "Tips fra vores guider", note: "Godt at vide", faq: "Ofte stillede spørgsmål", enquire: "Planlæg rejsen", trip: "Se turen →" },
   no: { short: "Kort fortalt", tip: "Tips fra guidene våre", note: "Greit å vite", faq: "Vanlige spørsmål", enquire: "Planlegg reisen", trip: "Se turen →" },
   sv: { short: "I korthet", tip: "Våra guiders tips", note: "Bra att veta", faq: "Vanliga frågor", enquire: "Planera din resa", trip: "Se resan →" },
   pl: { short: "W skrócie", tip: "Wskazówka naszych przewodników", note: "Warto wiedzieć", faq: "Najczęstsze pytania", enquire: "Zaplanuj podróż", trip: "Zobacz wycieczkę →" },

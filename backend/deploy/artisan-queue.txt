@@ -53,7 +53,12 @@
 # ran: toubkal:import-blog --add-locale=sv
 # ran: toubkal:revalidate
 # Then: Norwegian, the 60 trips, the team bios and the two blog articles (only the missing language is added).
-toubkal:import-translations --locale=no
-toubkal:import-team --add-locale=no
-toubkal:import-blog --add-locale=no
+# ran: toubkal:import-translations --locale=no
+# ran: toubkal:import-team --add-locale=no
+# ran: toubkal:import-blog --add-locale=no
+# ran: toubkal:revalidate
+# Then: Danish, the 60 trips, the team bios and the two blog articles (only the missing language is added).
+toubkal:import-translations --locale=da
+toubkal:import-team --add-locale=da
+toubkal:import-blog --add-locale=da
 toubkal:revalidate

@@ -1,0 +1,51 @@
+<?php
+
+// Customer emails (the language of the booking). Team emails stay in English.
+
+return [
+    'team' => 'Teamet hos Toubkal Peaks',
+    'questions' => 'Har du spørgsmål? Svar bare på denne e-mail, eller skriv til os på WhatsApp.',
+    'labels' => [
+        'reference' => 'Reference',
+        'trip' => 'Tur',
+        'date' => 'Startdato',
+        'travellers' => 'Rejsende',
+        'estimate' => 'Anslået pris',
+    ],
+    'custom_trip' => 'Skræddersyet tur',
+    'no_date' => 'Ikke fastlagt endnu',
+    'adults' => '{1} :count voksen|[2,*] :count voksne',
+    'children' => '{1} :count barn|[2,*] :count børn',
+    'estimate_value' => ':total (:per pr. person, bekræftes senere)',
+    'quote' => 'Vi sender dig et personligt tilbud.',
+    'received' => [
+        'subject' => 'Vi har modtaget din forespørgsel :reference',
+        'preheader' => 'Vi svarer inden for 24 timer om ledige pladser og endelig pris.',
+        'eyebrow' => 'Bookingforespørgsel',
+        'title' => 'Tak, :name',
+        'intro' => 'Vi har modtaget din forespørgsel. En fra vores team tjekker, om der er plads, og svarer inden for 24 timer med den endelige pris. Du betaler ikke noget på dette tidspunkt.',
+        'next' => 'Hvad sker der nu',
+        'step1' => 'Vi tjekker ledige pladser og sender dig den endelige pris, normalt inden for 24 timer.',
+        'step2' => 'For at sikre datoerne betaler du et depositum, når vi har bekræftet (PayPal, Wise eller bankoverførsel): vi sender dig beløbet og oplysningerne. Det trækkes fra den samlede pris.',
+        'step3' => 'Vi forbereder turen og sender dig al praktisk information.',
+    ],
+    'confirmed' => [
+        'intro_no_deposit' => 'Vi har bekræftet, at der er plads på din tur. Vi kontakter dig snart om de næste trin.',
+        'subject' => 'Der er plads på din tur: :reference',
+        'preheader' => 'Sikr datoerne med et depositum på :deposit: PayPal, Wise eller bankoverførsel.',
+        'eyebrow' => 'Ledig plads bekræftet',
+        'title' => 'Gode nyheder, :name: der er plads på din tur',
+        'intro' => 'Vi har bekræftet, at der er plads på din tur. For at sikre datoerne beder vi dig betale et depositum på :deposit. Du kan betale med PayPal, Wise eller bankoverførsel: vælg det, der passer dig bedst.',
+        'button' => 'Betal depositummet på :deposit med PayPal',
+        'note' => 'Skriv din reference :reference i betalingsbeskeden (eller i meddelelsesfeltet på overførslen). Depositummet trækkes fra den samlede pris. Så snart vi modtager det, bekræfter vi bookingen og sender dig detaljerne om turen.',
+        'wise_title' => 'Eller betal med Wise',
+        'wise_button' => 'Betal depositummet på :deposit med Wise',
+        'wise_note' => 'Åbn betalingssiden hos Wise (eller scan koden med telefonen), og skriv din reference :reference i beskeden.',
+        'bank_title' => 'Eller betal med bankoverførsel',
+        'bank_intro' => 'Brug disse oplysninger, og skriv din reference :reference i meddelelsesfeltet på overførslen.',
+        'bank_note' => 'Denne konto føres i marokkanske dirham (MAD): din bank kan veksle beløbet og opkræve egne gebyrer.',
+        'bank_labels' => ['bank' => 'Bank', 'holder' => 'Kontohaver', 'currency' => 'Kontovaluta', 'iban' => 'IBAN', 'swift' => 'SWIFT / BIC'],
+        'other' => 'Vil du hellere betale på en anden måde? Svar på denne e-mail, så finder vi en løsning.',
+    ],
+    'deposit_link' => 'Link til PayPal-depositum',
+];

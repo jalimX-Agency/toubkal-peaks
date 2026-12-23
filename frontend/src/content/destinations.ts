@@ -51,6 +51,18 @@ const destinationsRaw: RawPlace[] = [
         highlights: ["Jemaa el-Fna square at dusk", "The souks and craftsmen of the medina", "The Koutoubia minaret", "Day trips to the Atlas, Agafay and Essaouira"],
         bestTime: "March to May and October to November; summer is very hot, winter days are mild and sunny.",
       },
+      da: {
+        name: "Marrakech",
+        title: "Marrakech, den røde by og porten til Atlas",
+        description: "Oplev Marrakech: medinaen, Jemaa el-Fna, Koutoubia, souker og haver, den bedste tid at besøge byen, og de dagsture og rundrejser, der starter fra den røde by.",
+        lead: "Marrakech blev grundlagt i 1000-tallet ved foden af Høje Atlas. Her begynder de fleste rejser i det sydlige Marokko, og her henter vi dig til alle vores ture.",
+        body: [
+          "Medinaen, som står på UNESCOs verdensarvsliste, er en labyrint af souker, riader og værksteder omkring Jemaa el-Fna, pladsen med historiefortællere, musikere og madboder, der vågner til live i skumringen. Over den rejser Koutoubia-minareten sig, et vartegn, der kan ses på lang afstand.",
+          "Haver og paladser giver ro mellem to ture i soukerne: Majorelle-haven, Bahia-paladset, de saadiske grave. Og på en time eller to når du dalene i Atlas, Agafay-ørkenen eller vejen mod Sahara.",
+        ],
+        highlights: ["Jemaa el-Fna i skumringen", "Soukerne og håndværkerne i medinaen", "Koutoubia-minareten", "Dagsture til Atlas, Agafay og Essaouira"],
+        bestTime: "Marts til maj og oktober til november; sommeren er meget varm, vinterdagene er milde og solrige.",
+      },
       no: {
         name: "Marrakech",
         title: "Marrakech, den røde byen og porten til Atlas",
@@ -153,6 +165,18 @@ const destinationsRaw: RawPlace[] = [
         ],
         highlights: ["The ascent of Mount Toubkal (4,167 m)", "Aroumd and the villages of the Mizane valley", "The Tizi n’Tamatert pass and the Imnane valley", "Nights at Riad Berber Towers"],
         bestTime: "April to October for walking and the summit; December to March for snowy landscapes and winter climbs.",
+      },
+      da: {
+        name: "Imlil og Toubkal Nationalpark",
+        title: "Imlil, landsbyen ved foden af Toubkal",
+        description: "Imlil (1740 m), porten til Toubkal Nationalpark: berberlandsbyer, valnøddelunde, muldyrstier og bestigningen af Nordafrikas højeste bjerg.",
+        lead: "I 1740 meters højde, omkring 65 km syd for Marrakech, er Imlil udgangspunktet for bestigningen af Toubkal og for utallige ture i Høje Atlas. Det er også vores hjemdal.",
+        body: [
+          "Landsbyen ligger i en grøn dal med valnødde- og æbletræer, terrassemarker og stenhuse, omgivet af toppe, der er hvide til langt hen på foråret. Muldyrstier fører til Aroumd, Tamatert og Imnane-dalen eller op til hytterne under Toubkal.",
+          "Du kan komme på dagstur fra Marrakech, gå nogle dage fra landsby til landsby eller bestige Toubkal (4167 m) på to eller tre dage. Riad Berber Towers, vores riad i Imlil, er den perfekte base før og efter turen.",
+        ],
+        highlights: ["Bestigningen af Toubkal (4167 m)", "Aroumd og landsbyerne i Mizane-dalen", "Passet Tizi n’Tamatert og Imnane-dalen", "Nætter på Riad Berber Towers"],
+        bestTime: "April til oktober til vandreture og toppen; december til marts til snedækkede landskaber og vinterbestigninger.",
       },
       no: {
         name: "Imlil og Toubkal nasjonalpark",
@@ -258,6 +282,18 @@ const destinationsRaw: RawPlace[] = [
         highlights: ["The waterfalls above Setti Fatma", "Mint tea in a Berber home", "Lunch by the river", "Crafts and argan cooperatives"],
         bestTime: "All year; spring for the greenest landscapes and summer for a cool escape from Marrakech. Avoid stormy days, when the river can rise quickly.",
       },
+      da: {
+        name: "Ourika-dalen",
+        title: "Ourika-dalen, vandfald og berberlandsbyer nær Marrakech",
+        description: "Ourika-dalen, en time fra Marrakech: berberlandsbyer, vandfaldene ved Setti Fatma, frokost ved floden og lette ture i Høje Atlas.",
+        lead: "Mindre end en time fra Marrakech skærer Ourika-floden en grøn dal ind i Høje Atlas: den nemmeste måde at opleve bjergene og livet i berberlandsbyerne på én dag.",
+        body: [
+          "Vejen følger floden forbi lerlandsbyer, terrassehaver og små restauranter ved vandet. Inderst i dalen er Setti Fatma udgangspunktet for en tur op til en række vandfald, hvor du må bruge hænderne lidt for at nå de øverste.",
+          "Undervejs kan du gøre stop i et berberhus og drikke myntete, besøge kooperativer for arganolie og lokalt håndværk og spise frokost med fødderne næsten i floden.",
+        ],
+        highlights: ["Vandfaldene over Setti Fatma", "Myntete hjemme hos en berberfamilie", "Frokost ved floden", "Håndværk og argankooperativer"],
+        bestTime: "Hele året; foråret til de grønneste landskaber og sommeren til en sval udflugt fra Marrakech. Undgå dage med uvejr, hvor floden kan stige hurtigt.",
+      },
       no: {
         name: "Ourika-dalen",
         title: "Ourika-dalen, fosser og berberlandsbyer nær Marrakech",
@@ -360,6 +396,18 @@ const destinationsRaw: RawPlace[] = [
         ],
         highlights: ["The Tizi n’Tichka pass over the High Atlas", "The ksar of Aït Benhaddou", "The Taourirt kasbah in Ouarzazate", "The road of the kasbahs towards the Sahara"],
         bestTime: "October to May; summer days are very hot, and the Tichka pass can see snow in winter.",
+      },
+      da: {
+        name: "Aït Benhaddou og Ouarzazate",
+        title: "Aït Benhaddou, lerbyen på karavanevejen",
+        description: "Aït Benhaddou, UNESCO-listet ksar på den gamle karavanerute mellem Sahara og Marrakech, Ouarzazate og passet Tizi n’Tichka: hvad du kan se, og de ture, der går dertil.",
+        lead: "På den anden side af passet Tizi n’Tichka, på den gamle karavanevej mellem Sahara og Marrakech, rejser ksaren Aït Benhaddou sig over floden Ounila: en af de smukkeste lerlandsbyer i Marokko.",
+        body: [
+          "De befæstede huse af rødt ler, som står på UNESCOs verdensarvsliste, kravler op ad højen til et gammelt kornlager med udsigt over dalen. Ksaren har været kulisse for mange film og serier, og nogle få familier bor der stadig.",
+          "I nærheden er Ouarzazate porten til syden, med Taourirt-kasbahen og filmstudierne. Aït Benhaddou er en lang dagstur fra Marrakech eller det første stop på vejen mod Dadès-dalen og Sahara.",
+        ],
+        highlights: ["Passet Tizi n’Tichka over Høje Atlas", "Ksaren Aït Benhaddou", "Taourirt-kasbahen i Ouarzazate", "Kasbahvejen mod Sahara"],
+        bestTime: "Oktober til maj; sommerdagene er meget varme, og der kan falde sne på Tichka-passet om vinteren.",
       },
       no: {
         name: "Aït Benhaddou og Ouarzazate",
@@ -464,6 +512,18 @@ const destinationsRaw: RawPlace[] = [
         highlights: ["Camel trek into the dunes", "Sunset and sunrise from the crests", "A night in a desert camp", "The road through the Dades and Todra gorges"],
         bestTime: "October to April; nights are cold in December and January, and the heat is extreme from June to August.",
       },
+      da: {
+        name: "Merzouga og Erg Chebbi",
+        title: "Merzouga og klitterne i Erg Chebbi",
+        description: "Merzouga og Erg Chebbi, Marokkos mest berømte sandklitter i Sahara: kamelture, nætter i ørkenlejr, solopgang over klitterne og bedste rejsetid.",
+        lead: "I udkanten af Sahara, nær grænsen til Algeriet, rejser de gyldne klitter i Erg Chebbi sig over landsbyen Merzouga: det klassiske billede af den marokkanske ørken.",
+        body: [
+          "Sandhavet strækker sig over mere end 20 km, med klitter på et godt stykke over 100 m, der skifter farve fra orange til rosa i løbet af dagen. Du rider på kamel ind i klitterne sidst på eftermiddagen, ser solnedgangen fra en sandkam og sover i en ørkenlejr under stjernerne.",
+          "Merzouga ligger langt fra Marrakech, så man rejser normalt dertil på en tur på tre dage eller mere gennem Atlas, forbi kasbaherne og kløfterne Dadès og Todra, eller på vejen mellem Marrakech og Fès.",
+        ],
+        highlights: ["Kameltur ind i klitterne", "Solnedgang og solopgang fra sandkammene", "En nat i ørkenlejr", "Vejen gennem kløfterne Dadès og Todra"],
+        bestTime: "Oktober til april; nætterne er kolde i december og januar, og varmen er ekstrem fra juni til august.",
+      },
       no: {
         name: "Merzouga og Erg Chebbi",
         title: "Merzouga og sanddynene i Erg Chebbi",
@@ -566,6 +626,18 @@ const destinationsRaw: RawPlace[] = [
         ],
         highlights: ["The palm groves and kasbahs of the Draa valley", "The 4×4 track from M’Hamid", "Wild, quiet dunes", "A night in a remote desert camp"],
         bestTime: "October to April; the summer heat is extreme and winter nights are cold.",
+      },
+      da: {
+        name: "Erg Chegaga og Zagora",
+        title: "Erg Chegaga, de vilde klitter bag Zagora",
+        description: "Erg Chegaga og Zagora: Draa-dalen og palmelundene, de vilde klitter, du når med 4×4 fra M’Hamid, ørkenlejre og bedste rejsetid.",
+        lead: "Syd for Zagora, hvor Draa-dalen slutter, ligger klitterne i Erg Chegaga, som kun kan nås ad 4×4-spor: et vildere og mere stille Sahara end Merzouga.",
+        body: [
+          "Vejen fra Marrakech krydser Tichka-passet og følger Draa-dalen, et langt bånd af palmelunde og kasbaher, til Zagora og M’Hamid. Derfra fører et ørkenspor til klitterne, hvor du overnatter i en lejr langt fra alt.",
+          "På en kortere tur kan du nå Zagora og klitterne i nærheden på to dage fra Marrakech; Erg Chegaga kræver tre dage eller mere.",
+        ],
+        highlights: ["Palmelundene og kasbaherne i Draa-dalen", "4×4-sporet fra M’Hamid", "Vilde, stille klitter", "En nat i en afsidesliggende ørkenlejr"],
+        bestTime: "Oktober til april; sommervarmen er ekstrem, og vinternætterne er kolde.",
       },
       no: {
         name: "Erg Chegaga og Zagora",
@@ -670,6 +742,18 @@ const destinationsRaw: RawPlace[] = [
         highlights: ["The medina and the Skala ramparts", "Blue boats and grilled fish at the harbour", "Argan cooperatives on the way", "Beach rides and water sports"],
         bestTime: "All year; its ocean breeze keeps summer cooler than Marrakech.",
       },
+      da: {
+        name: "Essaouira",
+        title: "Essaouira, vindens havn ved Atlanterhavet",
+        description: "Essaouira, det tidligere Mogador: UNESCO-listet medina, bymure og blå fiskerbåde, fisk og skaldyr ved havet, strande og vandsport, en dagstur fra Marrakech.",
+        lead: "Omkring tre timer vest for Marrakech ligger Essaouira, det tidligere Mogador, en befæstet havneby ved Atlanterhavet med en afslappet, kunstnerisk stemning.",
+        body: [
+          "Medinaen fra 1700-tallet, som står på UNESCOs verdensarvsliste, er et net af hvidkalkede huse med blå skodder, souker, gallerier og værksteder for thujatræ, omkranset af bymure mod havet. I havnen kommer blå fiskerbåde ind med den fisk, der grilles få skridt derfra.",
+          "De jævne passatvinde gør Essaouira til et yndet sted til surfing, windsurfing og kitesurfing, og den lange strand er perfekt til en tur på kamel- eller hesteryg. På vejen fra Marrakech ligger skove af argantræer og kvindekooperativer.",
+        ],
+        highlights: ["Medinaen og Skala-murene", "Blå både og grillet fisk i havnen", "Argankooperativer undervejs", "Rideture på stranden og vandsport"],
+        bestTime: "Hele året; havbrisen gør sommeren svalere end i Marrakech.",
+      },
       no: {
         name: "Essaouira",
         title: "Essaouira, vindens havn ved Atlanterhavet",
@@ -772,6 +856,18 @@ const destinationsRaw: RawPlace[] = [
         ],
         highlights: ["The lanes and souks of Fès el-Bali", "The Chouara tannery", "The medersas and al-Qarawiyyin", "Meknes, Volubilis and the road to the Sahara"],
         bestTime: "March to May and September to November; summer is hot and winter can be cool and rainy.",
+      },
+      da: {
+        name: "Fès",
+        title: "Fès, den ældste af kongebyerne",
+        description: "Fès el-Bali, verdens største bilfri medina: Chouara-garveriet, al-Qarawiyyin, soukerne og medersaerne, og de rundrejser, der forbinder Fès med Sahara og Marrakech.",
+        lead: "Fès blev grundlagt i 800-tallet og er Marokkos åndelige og kulturelle hovedstad. Medinaen, Fès el-Bali, er et af de største bilfri byområder i verden.",
+        body: [
+          "Bag murene fører tusindvis af gyder til souker ordnet efter håndværk, udskårne medersaer, moskeen og universitetet al-Qarawiyyin og Chouara-garveriet, hvor skind farves i stenkar, som de er blevet det i århundreder. Hele medinaen står på UNESCOs verdensarvsliste.",
+          "Fès er ofte starten eller slutningen på en rejse gennem kongebyerne, Meknès og de romerske ruiner i Volubilis eller på en rejse over Mellematlas til klitterne i Merzouga.",
+        ],
+        highlights: ["Gyderne og soukerne i Fès el-Bali", "Chouara-garveriet", "Medersaerne og al-Qarawiyyin", "Meknès, Volubilis og vejen til Sahara"],
+        bestTime: "Marts til maj og september til november; sommeren er varm, og vinteren kan være kølig og regnfuld.",
       },
       no: {
         name: "Fès",

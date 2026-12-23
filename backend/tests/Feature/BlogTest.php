@@ -139,7 +139,7 @@ class BlogTest extends TestCase
         $articles = BlogPost::count();
         $post = BlogPost::firstWhere('slug', 'best-time-to-climb-mount-toubkal');
         $this->assertNotNull($post);
-        $this->assertSame(['en', 'fr', 'es', 'de', 'it', 'pl', 'sv', 'no'], $post->locales());
+        $this->assertSame(['en', 'fr', 'es', 'de', 'it', 'pl', 'sv', 'no', 'da'], $post->locales());
         $this->assertStringContainsString('class="gx-months"', $post->content['fr']);
         $this->assertSame(12, substr_count($post->content['de'], '<li class="is-'));
         $this->assertSame('toubkal', $post->category);
