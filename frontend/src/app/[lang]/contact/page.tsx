@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { POSTAL_ADDRESS } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { SocialLinks } from "@/components/SocialLinks";
 import { BookingForm } from "@/components/trip/BookingForm";
@@ -49,7 +50,7 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
       name: site.name,
       email: [site.email, site.reservationsEmail],
       telephone: site.phones,
-      address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.city, addressRegion: site.address.region, postalCode: site.address.postalCode, addressCountry: site.country },
+      address: POSTAL_ADDRESS,
     },
   }).replace(/</g, "\\u003c");
 

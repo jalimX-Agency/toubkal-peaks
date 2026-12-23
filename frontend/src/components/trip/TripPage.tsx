@@ -20,6 +20,7 @@ import { TOUBKAL_CATEGORY } from "@/content/trekking-conditions";
 import { localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import { hubTitle } from "@/lib/hubs";
+import { ORGANIZATION_ID, tripDescription } from "@/lib/seo";
 import { site } from "@/lib/site";
 import type { TourDetail } from "@/lib/types";
 
@@ -29,7 +30,8 @@ function structuredData(tour: TourDetail, lang: Locale, dict: Dictionary, catego
     "@context": "https://schema.org",
     "@type": "TouristTrip",
     name: tour.title,
-    description: tour.seo.description,
+    description: tripDescription(tour, lang, dict.trip),
+    inLanguage: tour.locale,
     url,
     image: tour.images.hero?.url,
     touristType: tour.categories.some((k) => k.startsWith("treks")) ? "Trekking" : undefined,
@@ -40,7 +42,7 @@ function structuredData(tour: TourDetail, lang: Locale, dict: Dictionary, catego
       tour.pricing.mode === "tiers" && tour.pricing.from_price
         ? { "@type": "Offer", price: tour.pricing.from_price, priceCurrency: tour.pricing.currency, availability: "https://schema.org/InStock", url }
         : undefined,
-    provider: { "@type": "TravelAgency", name: site.name, url: site.url, telephone: site.phones[0], email: site.email },
+    provider: { "@type": "TravelAgency", "@id": ORGANIZATION_ID, name: site.name, url: site.url, telephone: site.phones[0], email: site.email },
   };
   const breadcrumbs = {
     "@context": "https://schema.org",

@@ -139,7 +139,8 @@ export interface TourDetail {
   images: { hero: ApiImage | null; gallery: ApiImage[] };
   reviews: { summary: ReviewSummary; latest: Review[] };
   related: TourCard[];
-  seo: { title: string; description: string };
+  /** custom: the description was written by the team in the admin (otherwise the website composes one) */
+  seo: { title: string; description: string; custom?: boolean };
   alternates: { locale: string; path: string }[];
   updated_at: string | null;
 }

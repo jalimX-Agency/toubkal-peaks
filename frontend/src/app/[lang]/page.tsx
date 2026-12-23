@@ -19,6 +19,7 @@ import { hasLocale, localePath, locales } from "@/i18n/config";
 import { explore } from "@/content/explore";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getReviews, getTeam, getTours } from "@/lib/api";
+import { ORGANIZATION_ID, POSTAL_ADDRESS } from "@/lib/seo";
 import { media, site } from "@/lib/site";
 import type { TourCard as Tour } from "@/lib/types";
 
@@ -65,6 +66,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
   const organization = {
     "@context": "https://schema.org",
     "@type": "TravelAgency",
+    "@id": ORGANIZATION_ID,
     name: site.name,
     alternateName: site.shortName,
     url: site.url,
@@ -73,7 +75,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
     email: site.email,
     telephone: site.phones[0],
     description: dict.meta.homeDescription,
-    address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.city, addressRegion: site.address.region, postalCode: site.address.postalCode, addressCountry: site.country },
+    address: POSTAL_ADDRESS,
     areaServed: "Morocco",
     sameAs: Object.values(site.social).filter(Boolean),
     knowsLanguage: locales,
@@ -82,9 +84,11 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
       : {}),
   };
 
+  const website = { "@context": "https://schema.org", "@type": "WebSite", name: site.name, alternateName: site.shortName, url: site.url, inLanguage: locales, publisher: { "@id": ORGANIZATION_ID } };
+
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([organization, website]).replace(/</g, "\\u003c") }} />
       <TopoHero lang={lang} dict={dict.hero} camps={dict.ruler.camps} />
       <TrustStrip dict={dict.trust} tripCount={tours.data.length} />
       <Pillars lang={lang} dict={dict.pillars} counts={counts} />

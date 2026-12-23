@@ -65,6 +65,7 @@ class BlogPost extends Model
             'category' => $this->category,
             'is_featured' => $this->is_featured,
             'published_at' => $this->published_at?->toIso8601String(),
+            'updated_at' => $this->updated_at?->toIso8601String(),
             'reading_minutes' => $this->readingMinutes($locale),
         ];
     }
@@ -74,7 +75,6 @@ class BlogPost extends Model
         return $this->toCardArray($locale) + [
             'content' => (string) $this->localized('content', $locale),
             'author' => $this->author ?: self::AUTHOR,
-            'updated_at' => $this->updated_at?->toIso8601String(),
             'locales' => $this->locales(),
         ];
     }

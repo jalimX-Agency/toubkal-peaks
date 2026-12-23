@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Admin;
 use App\Http\Controllers\Api\BlogPostController;
+use App\Http\Controllers\Api\BlogTopicController;
 use App\Http\Controllers\Api\BookingController;
 use App\Http\Controllers\Api\CategoryController;
 use App\Http\Controllers\Api\RedirectController;
@@ -17,7 +18,11 @@ use Illuminate\Support\Facades\Route;
 Route::get('/health', fn () => response()->json(['ok' => true]));
 
 // Blog publishing for scripts and scheduled writing sessions (bearer BLOG_API_KEY; 404 while unset).
-Route::post('/blog-posts', [PublishBlogPostController::class, 'store'])->middleware('blog.key');
+Route::middleware('blog.key')->group(function () {
+    Route::post('/blog-posts', [PublishBlogPostController::class, 'store']);
+    Route::get('/blog-topics/next', [BlogTopicController::class, 'next']);
+    Route::post('/blog-topics/report', [BlogTopicController::class, 'report']);
+});
 
 Route::prefix('v1')->group(function () {
     Route::get('/health', fn () => response()->json(['status' => 'ok', 'time' => now()->toIso8601String()]));
@@ -76,6 +81,12 @@ Route::prefix('v1')->group(function () {
             Route::post('/reviews', [Admin\ReviewController::class, 'store']);
             Route::patch('/reviews/{review}', [Admin\ReviewController::class, 'update']);
             Route::delete('/reviews/{review}', [Admin\ReviewController::class, 'destroy']);
+
+            Route::get('/blog-topics', [Admin\BlogTopicController::class, 'index']);
+            Route::post('/blog-topics', [Admin\BlogTopicController::class, 'store']);
+            Route::patch('/blog-topics/{topic}', [Admin\BlogTopicController::class, 'update']);
+            Route::post('/blog-topics/{topic}/move', [Admin\BlogTopicController::class, 'move']);
+            Route::delete('/blog-topics/{topic}', [Admin\BlogTopicController::class, 'destroy']);
 
             Route::get('/blog-posts', [Admin\BlogPostController::class, 'index']);
             Route::post('/blog-posts', [Admin\BlogPostController::class, 'store']);

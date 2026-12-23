@@ -6,9 +6,11 @@ import { CtaBand } from "@/components/home/CtaBand";
 import { Arrow } from "@/components/ui/Arrow";
 import { HeroBackdrop } from "@/components/ui/HeroBackdrop";
 import { explore } from "@/content/explore";
+import { toubkalCost } from "@/content/toubkal-cost";
 import { toubkalGuide } from "@/content/toubkal-guide";
 import { hasLocale, localePath, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
+import { formatPrice } from "@/lib/format";
 import { getTours } from "@/lib/api";
 import { TRIPS, site } from "@/lib/site";
 
@@ -37,6 +39,12 @@ export default async function ToubkalGuidePage({ params }: PageProps<"/[lang]/to
   const [dict, tours] = await Promise.all([getDictionary(lang), getTours({ locale: lang, category: "treks.toubkal", perPage: 8 })]);
   const guide = toubkalGuide[lang];
   const words = explore[lang];
+  const costText = toubkalCost[lang];
+  const priced = tours.data.filter((t) => t.price_mode === "tiers" && t.from_price).sort((a, b) => (a.duration_days ?? 0) - (b.duration_days ?? 0) || a.from_price! - b.from_price!);
+  const cheapest = priced.reduce<(typeof priced)[number] | undefined>((min, t) => (!min || t.from_price! < min.from_price! ? t : min), undefined);
+  // no price can be read: the section and its question are left out rather than shown without amounts
+  const fill = (s: string) => s.replace("{price}", formatPrice(cheapest!.from_price!, cheapest!.currency, lang)).replace("{trip}", cheapest!.title);
+  const faq = cheapest ? [...guide.faq, { q: costText.q, a: fill(costText.a) }] : guide.faq;
   const url = `${site.url}${localePath(lang, PATH)}`;
 
   const jsonLd = JSON.stringify([
@@ -55,7 +63,7 @@ export default async function ToubkalGuidePage({ params }: PageProps<"/[lang]/to
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      mainEntity: guide.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
     },
   ]).replace(/</g, "\\u003c");
 
@@ -109,10 +117,39 @@ export default async function ToubkalGuidePage({ params }: PageProps<"/[lang]/to
           </section>
         ))}
 
+        {cheapest && (
+          <section className="mb-12 mt-12">
+            <h2 className="heading text-[clamp(1.5rem,2.6vw,2rem)]">{costText.heading}</h2>
+            <p className="mt-4 text-lg leading-relaxed text-ink">{fill(costText.intro)}</p>
+            <div className="mt-6 overflow-x-auto rounded-sm border border-line bg-white">
+              <table className="w-full text-left text-sm">
+                <thead className="mono text-muted">
+                  <tr>
+                    <th scope="col" className="px-4 py-3 font-medium">{costText.trip}</th>
+                    <th scope="col" className="px-4 py-3 font-medium">{costText.days}</th>
+                    <th scope="col" className="px-4 py-3 text-right font-medium">{costText.from}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {priced.map((t) => (
+                    <tr key={t.id} className="border-t border-line">
+                      <td className="px-4 py-3"><Link href={localePath(lang, t.path)} className="font-semibold text-navy underline-offset-2 hover:text-gold hover:underline">{t.title}</Link></td>
+                      <td className="px-4 py-3 text-ink">{t.duration_days}</td>
+                      <td className="whitespace-nowrap px-4 py-3 text-right font-semibold text-navy">{formatPrice(t.from_price!, t.currency, lang)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-sm text-muted">{costText.note}</p>
+          </section>
+        )}
+        <p><Link href={localePath(lang, "/blog/best-time-to-climb-mount-toubkal")} className="font-semibold text-navy underline decoration-gold underline-offset-4 hover:text-gold">{costText.season} →</Link></p>
+
         <section className="mt-14 border-t border-line pt-10">
           <h2 className="heading text-[clamp(1.5rem,2.6vw,2rem)]">{guide.faqTitle}</h2>
           <div className="mt-4 divide-y divide-line border-y border-line">
-            {guide.faq.map((f) => (
+            {faq.map((f) => (
               <details key={f.q} className="group py-1">
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-4 font-semibold text-navy [&::-webkit-details-marker]:hidden">
                   {f.q}

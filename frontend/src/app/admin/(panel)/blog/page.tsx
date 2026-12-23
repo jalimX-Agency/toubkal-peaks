@@ -17,7 +17,10 @@ export default async function BlogAdminPage() {
   return (
     <>
       <PageHeader title="Blog" subtitle="Articles in every language. Drafts are not on the website."
-        actions={<Link href="/admin/blog/new" className="rounded-md bg-navy px-4 py-2.5 text-sm font-semibold text-white">+ New article</Link>} />
+        actions={<div className="flex gap-2">
+          <Link href="/admin/blog/calendar" className="rounded-md border border-line bg-white px-4 py-2.5 text-sm font-semibold text-navy">Calendar</Link>
+          <Link href="/admin/blog/new" className="rounded-md bg-navy px-4 py-2.5 text-sm font-semibold text-white">+ New article</Link>
+        </div>} />
       <div className="space-y-3 p-4 md:p-8">
         {posts.length === 0 ? <Empty>No articles yet.</Empty> : (
           <ul className="divide-y divide-line rounded-lg border border-line bg-white">
@@ -42,7 +45,7 @@ export default async function BlogAdminPage() {
             })}
           </ul>
         )}
-        <p className="text-xs text-muted">EN FR ES DE: languages the article is written in; a dash means the English text is shown in that language.</p>
+        <p className="text-xs text-muted">EN FR ES DE IT PL SV: languages the article is written in; a dash means the English text is shown in that language.</p>
       </div>
     </>
   );

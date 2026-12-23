@@ -197,6 +197,35 @@ export async function getTour(slug: string, locale: string): Promise<TourDetail 
   }
 }
 
+export type SitemapEntry = { key: string; locale: string; path: string; updated: string | null };
+
+/**
+ * Trips and articles of every language for the sitemap, read from the API in one step. Built on the page helpers
+ * above, the sitemap kept their old answers: a language added in the admin stayed out of it for days.
+ */
+export async function getSitemapEntries(locales: readonly string[]): Promise<{ trips: SitemapEntry[]; articles: SitemapEntry[] }> {
+  "use cache";
+  cacheTag("tours", "blog");
+  const trips: SitemapEntry[] = [];
+  const articles: SitemapEntry[] = [];
+  try {
+    for (const locale of locales) {
+      const [tours, posts] = await Promise.all([
+        request<Paginated<TourCard & { updated_at?: string | null }>>(`/tours?${new URLSearchParams({ locale, per_page: "100" })}`),
+        request<{ data: (BlogCard & { updated_at?: string | null })[] }>(`/blog-posts?locale=${locale}&per_page=100`),
+      ]);
+      // only the languages a trip or an article is really written in
+      for (const t of tours.data) if (t.locale === locale) trips.push({ key: String(t.id), locale, path: `/${t.path}`, updated: t.updated_at ?? null });
+      for (const p of posts.data) if (p.locale === locale) articles.push({ key: p.slug, locale, path: `/blog/${p.slug}`, updated: p.updated_at ?? p.published_at });
+    }
+    cacheLife({ stale: 3600, revalidate: 24 * 3600, expire: 30 * 24 * 3600 });
+  } catch (error) {
+    console.error("[api] sitemap failed:", describe(error));
+    cacheLife({ stale: 30, revalidate: 300, expire: 3600 });
+  }
+  return { trips, articles };
+}
+
 /** Every published article, newest first (the blog index filters by topic in the page). */
 export async function getBlogPosts(locale: string): Promise<BlogCard[]> {
   "use cache";

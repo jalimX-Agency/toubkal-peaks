@@ -221,6 +221,17 @@ export interface AdminTeamMember {
 }
 
 /** A blog article in the admin: every language, draft when published_at is null. */
+export interface AdminBlogTopic {
+  id: number;
+  slug: string;
+  title: string;
+  category: string | null;
+  notes: string | null;
+  status: "planned" | "published" | "failed" | "skipped";
+  last_report: string | null;
+  last_run_at: string | null;
+}
+
 export interface AdminBlogPost {
   id: number;
   slug: string;

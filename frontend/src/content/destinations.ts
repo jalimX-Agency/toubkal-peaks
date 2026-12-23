@@ -1,3 +1,4 @@
+import { ourikaMore } from "@/content/ourika-more";
 import { fillLocales, type Locale, type PartialLocales } from "@/i18n/config";
 
 export interface PlaceText {
@@ -11,6 +12,12 @@ export interface PlaceText {
   bestTime: string;
 }
 
+/** Longer, practical part of a place page: questions people search for, answered. */
+export interface PlaceMore {
+  sections: { heading: string; body: string[]; list?: string[] }[];
+  faq: { q: string; a: string }[];
+}
+
 export interface RawPlace extends Omit<Place, "text"> {
   text: PartialLocales<PlaceText>;
 }
@@ -22,6 +29,7 @@ export interface Place {
   /** which trips go there: matched on the English trip address and title, or the trip's category */
   match: { words?: RegExp; categories?: string[] };
   text: Record<Locale, PlaceText>;
+  more?: Record<Locale, PlaceMore>;
 }
 
 /** The places our trips go to (/destinations/[slug]), each with the trips that pass through it. */
@@ -210,6 +218,7 @@ const destinationsRaw: RawPlace[] = [
   },
   {
     slug: "ourika-valley",
+    more: ourikaMore,
     image: "o99-the-ourika-valley.jpg",
     match: { words: /ourika|3-valle/ },
     text: {

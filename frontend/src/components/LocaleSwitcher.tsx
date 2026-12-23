@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { localeNames, locales, localePath, stripLocale, type Locale } from "@/i18n/config";
 
+type Addresses = Partial<Record<Locale, string>>;
 type Props = { current: Locale; label: string; className?: string; tone?: "dark" | "light"; variant?: "links" | "select" };
 
 /**
@@ -12,7 +13,7 @@ type Props = { current: Locale; label: string; className?: string; tone?: "dark"
  * language code, chevron) opening the list of languages in the style of the other menus. The entries are
  * ordinary links, so they work as such for crawlers and before the page is interactive.
  */
-function Dropdown({ current, label, className = "", tone = "dark", pathname }: Props & { pathname: string }) {
+function Dropdown({ current, label, className = "", tone = "dark", pathname, addresses }: Props & { pathname: string; addresses?: Addresses }) {
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const color = tone === "dark" ? "text-navy hover:text-gold" : "text-white hover:text-gold-light";
@@ -53,7 +54,7 @@ function Dropdown({ current, label, className = "", tone = "dark", pathname }: P
           {locales.map((locale) => (
             <li key={locale}>
               <Link
-                href={localePath(locale, pathname)}
+                href={addresses?.[locale] ?? localePath(locale, pathname)}
                 hrefLang={locale}
                 lang={locale}
                 aria-current={locale === current ? "true" : undefined}
@@ -71,7 +72,7 @@ function Dropdown({ current, label, className = "", tone = "dark", pathname }: P
   );
 }
 
-function Links({ current, label, className = "", tone = "dark", pathname }: Props & { pathname: string }) {
+function Links({ current, label, className = "", tone = "dark", pathname, addresses }: Props & { pathname: string; addresses?: Addresses }) {
   const idle = tone === "dark" ? "text-muted hover:text-navy" : "text-white/60 hover:text-white";
   const active = tone === "dark" ? "text-navy border-gold" : "text-white border-gold";
 
@@ -80,7 +81,7 @@ function Links({ current, label, className = "", tone = "dark", pathname }: Prop
       {locales.map((locale) => (
         <Link
           key={locale}
-          href={localePath(locale, pathname)}
+          href={addresses?.[locale] ?? localePath(locale, pathname)}
           hrefLang={locale}
           lang={locale}
           title={localeNames[locale]}
@@ -94,9 +95,33 @@ function Links({ current, label, className = "", tone = "dark", pathname }: Prop
   );
 }
 
+/**
+ * The page's own addresses in the other languages, as its hreflang tags give them: a trip has a different address in
+ * each language. Until they are read, the links keep this page's address (the website redirects it to the right one).
+ */
+function useAddresses(pathname: string): Addresses | undefined {
+  const [found, setFound] = useState<{ pathname: string; addresses: Addresses }>();
+  useEffect(() => {
+    // the tags of a page opened by a link arrive a moment after it
+    const timers = [0, 1000].map((delay) => setTimeout(() => {
+      const addresses: Addresses = {};
+      document.querySelectorAll<HTMLLinkElement>('link[rel="alternate"][hreflang]').forEach((tag) => {
+        const locale = locales.find((l) => l === tag.hreflang);
+        if (locale) addresses[locale] = new URL(tag.href).pathname;
+      });
+      setFound({ pathname, addresses });
+    }, delay));
+    return () => timers.forEach(clearTimeout);
+  }, [pathname]);
+  return found?.pathname === pathname ? found.addresses : undefined;
+}
+
 function CurrentPageLinks(props: Props) {
-  const pathname = stripLocale(usePathname() || "/");
-  return props.variant === "select" ? <Dropdown {...props} pathname={pathname} /> : <Links {...props} pathname={pathname} />;
+  // on a trip page the server gives the address with its inner slashes encoded (treks%2Ftoubkal%2F...)
+  const current = (usePathname() || "/").replace(/%2F/gi, "/");
+  const addresses = useAddresses(current);
+  const pathname = stripLocale(current);
+  return props.variant === "select" ? <Dropdown {...props} pathname={pathname} addresses={addresses} /> : <Links {...props} pathname={pathname} addresses={addresses} />;
 }
 
 /**

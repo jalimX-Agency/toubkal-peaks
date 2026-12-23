@@ -40,6 +40,7 @@ class TourCardResource extends JsonResource
             'currency' => $this->currency,
             'price_basis' => $this->price_basis,
             'is_featured' => $this->is_featured,
+            'updated_at' => $this->updated_at?->toIso8601String(),
             'hero' => $this->media($this->hero, $locale),
             // a few more photos for the card's small carousel (the website loads them only when needed)
             'photos' => $this->whenLoaded('media', fn () => $this->media

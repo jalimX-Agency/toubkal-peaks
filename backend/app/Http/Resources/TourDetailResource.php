@@ -79,6 +79,8 @@ class TourDetailResource extends JsonResource
             'seo' => [
                 'title' => $t->seo_title ?: $t->title.' | Toubkal Peaks',
                 'description' => $description,
+                // written by the team: the website shows it as it is instead of composing one
+                'custom' => filled($t->seo_description),
             ],
             'alternates' => $this->translations->map(fn ($tr) => [
                 'locale' => $tr->locale,

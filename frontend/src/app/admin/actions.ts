@@ -280,6 +280,24 @@ export async function deleteBlogPost(id: number): Promise<ActionState> {
   return result;
 }
 
+/** The calendar of the weekly articles. */
+export async function addBlogTopic(_prev: ActionState, form: FormData): Promise<ActionState> {
+  const payload = { title: text(form, "title"), slug: text(form, "slug"), notes: nullable(form, "notes") };
+  return attempt(() => adminApi("/blog-topics", { method: "POST", body: JSON.stringify(payload) }), "Added");
+}
+
+export async function moveBlogTopic(id: number, direction: "up" | "down"): Promise<ActionState> {
+  return attempt(() => adminApi(`/blog-topics/${id}/move`, { method: "POST", body: JSON.stringify({ direction }) }), "Moved");
+}
+
+export async function setBlogTopicStatus(id: number, status: "planned" | "skipped"): Promise<ActionState> {
+  return attempt(() => adminApi(`/blog-topics/${id}`, { method: "PATCH", body: JSON.stringify({ status }) }), "Saved");
+}
+
+export async function deleteBlogTopic(id: number): Promise<ActionState> {
+  return attempt(() => adminApi(`/blog-topics/${id}`, { method: "DELETE" }), "Deleted");
+}
+
 // --- trip photos ------------------------------------------------------------------
 
 /** One photo per call: the website's server limits the size of a request. */

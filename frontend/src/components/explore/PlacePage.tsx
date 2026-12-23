@@ -19,6 +19,7 @@ export function PlacePage({ place, kind, lang, dict, tours }: {
   tours: Tour[];
 }) {
   const text = place.text[lang];
+  const more = place.more?.[lang];
   const words = explore[lang];
   const base = kind === "destination" ? "/destinations" : "/activities";
   const url = `${site.url}${localePath(lang, `${base}/${place.slug}`)}`;
@@ -45,6 +46,7 @@ export function PlacePage({ place, kind, lang, dict, tours }: {
         { "@type": "ListItem", position: 3, name: text.name, item: url },
       ],
     },
+    ...(more ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: more.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
   ]).replace(/</g, "\\u003c");
 
   return (
@@ -108,6 +110,38 @@ export function PlacePage({ place, kind, lang, dict, tours }: {
           <p className="mt-4 text-muted">{words.noTrips}</p>
         )}
       </section>
+
+      {more && (
+        <section className="bg-cream">
+          <div className="mx-auto max-w-3xl px-4 py-14 md:px-8 md:py-20">
+            {more.sections.map((s) => (
+              <section key={s.heading} className="mb-12">
+                <h2 className="heading text-[clamp(1.5rem,2.6vw,2rem)]">{s.heading}</h2>
+                <div className="mt-4 space-y-4 text-lg leading-relaxed text-ink">{s.body.map((p) => <p key={p}>{p}</p>)}</div>
+                {s.list && (
+                  <ul className="mt-4 space-y-2.5">
+                    {s.list.map((item) => (
+                      <li key={item} className="flex gap-3 text-ink">
+                        <span aria-hidden="true" className="mt-2 h-2 w-2 shrink-0 rotate-45 bg-gold" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+            ))}
+            <h2 className="heading border-t border-line pt-10 text-[clamp(1.5rem,2.6vw,2rem)]">{dict.faq.title}</h2>
+            <dl className="mt-6 space-y-6">
+              {more.faq.map((f) => (
+                <div key={f.q}>
+                  <dt className="font-semibold text-navy">{f.q}</dt>
+                  <dd className="mt-2 leading-relaxed text-ink">{f.a}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
 
       <CtaBand lang={lang} dict={dict.cta} message={dict.whatsapp.message} />
     </>

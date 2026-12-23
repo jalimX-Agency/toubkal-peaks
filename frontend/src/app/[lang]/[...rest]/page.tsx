@@ -6,6 +6,7 @@ import { hasLocale, localePath, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getRedirects, getTour, getTours } from "@/lib/api";
 import { HUBS, hubByPath } from "@/lib/hubs";
+import { tripDescription, tripTitle } from "@/lib/seo";
 import { media, pageHeroes } from "@/lib/site";
 
 // Hubs are prerendered; each trip renders on its first request, then stays cached.
@@ -67,16 +68,18 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/[...rest]"
   const { tour } = page;
   // until a trip is translated, the other languages show the English text: point search engines at the English page
   const canonical = localePath(tour.locale === lang ? lang : "en", tour.path);
+  const description = tripDescription(tour, lang, dict.trip);
+  const addresses = Object.fromEntries(tour.alternates.filter((a) => hasLocale(a.locale)).map((a) => [a.locale, localePath(a.locale as Locale, a.path)]));
   return {
-    title: { absolute: tour.seo.title },
-    description: tour.seo.description,
+    title: { absolute: tripTitle(tour.seo.title) },
+    description,
     alternates: {
       canonical,
-      languages: Object.fromEntries(tour.alternates.filter((a) => hasLocale(a.locale)).map((a) => [a.locale, localePath(a.locale as Locale, a.path)])),
+      languages: addresses.en ? { ...addresses, "x-default": addresses.en } : addresses,
     },
     openGraph: {
       title: tour.title,
-      description: tour.seo.description,
+      description,
       url: canonical,
       images: tour.images.hero ? [{ url: tour.images.hero.url, alt: tour.images.hero.alt || tour.title }] : undefined,
     },

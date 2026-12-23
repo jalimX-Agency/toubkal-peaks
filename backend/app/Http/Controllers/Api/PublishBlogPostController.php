@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
 use App\Models\BlogPost;
+use App\Models\BlogTopic;
 use App\Support\BlogPostInput;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
@@ -55,6 +56,8 @@ class PublishBlogPostController extends Controller
         $post = BlogPost::create(BlogPostInput::clean($validator->validated()) + [
             'published_at' => ($body['published'] ?? true) ? now() : null,
         ]);
+        // the article is saved: a problem with the calendar must not look like a failed publication
+        rescue(fn () => BlogTopic::syncWithArticles());
         $site = rtrim(trim(explode(',', (string) config('services.frontend.url'))[0]), '/');
 
         return response()->json(['id' => $post->id, 'slug' => $post->slug, 'url' => "{$site}/blog/{$post->slug}"], 201);
