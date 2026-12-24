@@ -90,7 +90,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
  * wait for that: Laravel revalidates the matching tag at once (FrontendCache). A shorter refresh only
  * multiplied the requests to the API host, which then rate-limits the site.
  */
-const KEEP = { stale: 3600, revalidate: 7 * 24 * 3600, expire: 30 * 24 * 3600 };
+export const KEEP = { stale: 3600, revalidate: 7 * 24 * 3600, expire: 30 * 24 * 3600 };
 
 /**
  * Cached read helpers. A failing API must not break the build or a page: they return an empty

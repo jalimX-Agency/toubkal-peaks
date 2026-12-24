@@ -8,12 +8,16 @@ import { localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import { destinationBySlug } from "@/content/destinations";
 import { explore } from "@/content/explore";
+import { KEEP } from "@/lib/api";
 import { depositLink, media, site, whatsappLink } from "@/lib/site";
 
-/** The current year, cached: reading the clock directly would make the whole footer dynamic. */
+/**
+ * The current year, cached: reading the clock directly would make the whole footer dynamic. The footer is on every
+ * page, and a page refreshes as often as its shortest-lived part: a daily year rewrote the whole site every day.
+ */
 async function currentYear() {
   "use cache";
-  cacheLife("days");
+  cacheLife(KEEP);
   return new Date().getFullYear();
 }
 
